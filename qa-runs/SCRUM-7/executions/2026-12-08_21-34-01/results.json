@@ -1,0 +1,940 @@
+{
+  "config": {
+    "argv": [
+      "/home/paragithape/.nvm/versions/node/v24.12.0/bin/node",
+      "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/node_modules/.bin/playwright",
+      "test",
+      "--grep",
+      "@SCRUM-7\\b",
+      "--retries=0"
+    ],
+    "configFile": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/playwright.config.ts",
+    "rootDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "snapshotDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://eventhub.rahulshettyacademy.com",
+          "headless": true,
+          "actionTimeout": 15000,
+          "navigationTimeout": 30000,
+          "screenshot": "only-on-failure",
+          "video": "retain-on-failure",
+          "trace": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "playwright-report"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "test-results/junit.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "api/events.spec.ts",
+      "file": "api/events.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Events API",
+          "file": "api/events.spec.ts",
+          "line": 29,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Valid scenarios",
+              "file": "api/events.spec.ts",
+              "line": 34,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-EVENTHUB-011 Cleanup deletes the created event through the API",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-7"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 2444,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "Precondition: create an event (Workshop, Pune, future date, 20 seats) with POST /events.",
+                              "duration": 757
+                            },
+                            {
+                              "title": "1. Send DELETE /events/{id} for the created event with the test account's token.",
+                              "duration": 109
+                            }
+                          ],
+                          "startTime": "2026-12-08T16:04:06.175Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "3d517f509f377792225a-4e595f26e04ac731b603",
+                  "file": "api/events.spec.ts",
+                  "line": 36,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ui/events.spec.ts",
+      "file": "ui/events.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Events",
+          "file": "ui/events.spec.ts",
+          "line": 83,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Valid scenarios",
+              "file": "ui/events.spec.ts",
+              "line": 84,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-EVENTHUB-001 New Event form shows all fields",
+                  "ok": false,
+                  "tags": [
+                    "ui",
+                    "SCRUM-7"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 18164,
+                          "error": {
+                            "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '+ Add Event' }).or(getByRole('button', { name: 'Sign In' })).first() to be visible\u001b[22m\n",
+                            "stack": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '+ Add Event' }).or(getByRole('button', { name: 'Sign In' })).first() to be visible\u001b[22m\n\n    at AdminEventsPage.waitForReady (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:26:46)\n    at AdminEventsPage.goto (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:15:16)\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:90:9\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:89:7",
+                            "location": {
+                              "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts",
+                              "column": 46,
+                              "line": 26
+                            },
+                            "snippet": "\u001b[90m   at \u001b[39m../pages/BasePage.ts:26\n\n \u001b[90m 24 |\u001b[39m     \u001b[90m// The app redirects after load, so wait for either this page or the login form, then check which one it was.\u001b[39m\n \u001b[90m 25 |\u001b[39m     \u001b[36mconst\u001b[39m loginForm \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Sign In'\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 26 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mready()\u001b[33m.\u001b[39mor(loginForm)\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mwaitFor({ state\u001b[33m:\u001b[39m \u001b[32m'visible'\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mnew\u001b[39m \u001b[33mURL\u001b[39m(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39murl())\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m'/login'\u001b[39m) {\n \u001b[90m 28 |\u001b[39m       \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`Expected ${this.path} but was redirected to /login (no session).`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m     }"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts",
+                                "column": 46,
+                                "line": 26
+                              },
+                              "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '+ Add Event' }).or(getByRole('button', { name: 'Sign In' })).first() to be visible\u001b[22m\n\n\n\u001b[90m   at \u001b[39m../pages/BasePage.ts:26\n\n \u001b[90m 24 |\u001b[39m     \u001b[90m// The app redirects after load, so wait for either this page or the login form, then check which one it was.\u001b[39m\n \u001b[90m 25 |\u001b[39m     \u001b[36mconst\u001b[39m loginForm \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Sign In'\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 26 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mready()\u001b[33m.\u001b[39mor(loginForm)\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mwaitFor({ state\u001b[33m:\u001b[39m \u001b[32m'visible'\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mnew\u001b[39m \u001b[33mURL\u001b[39m(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39murl())\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m'/login'\u001b[39m) {\n \u001b[90m 28 |\u001b[39m       \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`Expected ${this.path} but was redirected to /login (no session).`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m     }\n\u001b[2m    at AdminEventsPage.waitForReady (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:26:46)\u001b[22m\n\u001b[2m    at AdminEventsPage.goto (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:15:16)\u001b[22m\n\u001b[2m    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:90:9\u001b[22m\n\u001b[2m    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:89:7\u001b[22m"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open Admin > Manage Events (/admin/events).",
+                              "duration": 17022,
+                              "error": {
+                                "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '+ Add Event' }).or(getByRole('button', { name: 'Sign In' })).first() to be visible\u001b[22m\n",
+                                "stack": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '+ Add Event' }).or(getByRole('button', { name: 'Sign In' })).first() to be visible\u001b[22m\n\n    at AdminEventsPage.waitForReady (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:26:46)\n    at AdminEventsPage.goto (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:15:16)\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:90:9\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:89:7",
+                                "location": {
+                                  "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts",
+                                  "column": 46,
+                                  "line": 26
+                                },
+                                "snippet": "\u001b[90m   at \u001b[39m../pages/BasePage.ts:26\n\n \u001b[90m 24 |\u001b[39m     \u001b[90m// The app redirects after load, so wait for either this page or the login form, then check which one it was.\u001b[39m\n \u001b[90m 25 |\u001b[39m     \u001b[36mconst\u001b[39m loginForm \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Sign In'\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 26 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mready()\u001b[33m.\u001b[39mor(loginForm)\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mwaitFor({ state\u001b[33m:\u001b[39m \u001b[32m'visible'\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mnew\u001b[39m \u001b[33mURL\u001b[39m(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39murl())\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m'/login'\u001b[39m) {\n \u001b[90m 28 |\u001b[39m       \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`Expected ${this.path} but was redirected to /login (no session).`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m     }"
+                              }
+                            }
+                          ],
+                          "startTime": "2026-12-08T16:04:08.716Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-events-Events-Valid-sce-769fc-Event-form-shows-all-fields-chromium/test-failed-1.png"
+                            },
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-events-Events-Valid-sce-769fc-Event-form-shows-all-fields-chromium/test-failed-2.png"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-events-Events-Valid-sce-769fc-Event-form-shows-all-fields-chromium/error-context.md"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-events-Events-Valid-sce-769fc-Event-form-shows-all-fields-chromium/trace.zip"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts",
+                            "column": 46,
+                            "line": 26
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-d1909fb35a791e5545ec",
+                  "file": "ui/events.spec.ts",
+                  "line": 86,
+                  "column": 5
+                },
+                {
+                  "title": "TC-EVENTHUB-004 Valid event is created and listed with seats 20/20",
+                  "ok": false,
+                  "tags": [
+                    "ui",
+                    "SCRUM-7",
+                    "exclusive",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 19831,
+                          "error": {
+                            "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '+ Add Event' }).or(getByRole('button', { name: 'Sign In' })).first() to be visible\u001b[22m\n",
+                            "stack": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '+ Add Event' }).or(getByRole('button', { name: 'Sign In' })).first() to be visible\u001b[22m\n\n    at AdminEventsPage.waitForReady (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:26:46)\n    at AdminEventsPage.goto (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:15:16)\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:117:9\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:116:7",
+                            "location": {
+                              "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts",
+                              "column": 46,
+                              "line": 26
+                            },
+                            "snippet": "\u001b[90m   at \u001b[39m../pages/BasePage.ts:26\n\n \u001b[90m 24 |\u001b[39m     \u001b[90m// The app redirects after load, so wait for either this page or the login form, then check which one it was.\u001b[39m\n \u001b[90m 25 |\u001b[39m     \u001b[36mconst\u001b[39m loginForm \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Sign In'\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 26 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mready()\u001b[33m.\u001b[39mor(loginForm)\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mwaitFor({ state\u001b[33m:\u001b[39m \u001b[32m'visible'\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mnew\u001b[39m \u001b[33mURL\u001b[39m(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39murl())\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m'/login'\u001b[39m) {\n \u001b[90m 28 |\u001b[39m       \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`Expected ${this.path} but was redirected to /login (no session).`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m     }"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts",
+                                "column": 46,
+                                "line": 26
+                              },
+                              "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '+ Add Event' }).or(getByRole('button', { name: 'Sign In' })).first() to be visible\u001b[22m\n\n\n\u001b[90m   at \u001b[39m../pages/BasePage.ts:26\n\n \u001b[90m 24 |\u001b[39m     \u001b[90m// The app redirects after load, so wait for either this page or the login form, then check which one it was.\u001b[39m\n \u001b[90m 25 |\u001b[39m     \u001b[36mconst\u001b[39m loginForm \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Sign In'\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 26 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mready()\u001b[33m.\u001b[39mor(loginForm)\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mwaitFor({ state\u001b[33m:\u001b[39m \u001b[32m'visible'\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mnew\u001b[39m \u001b[33mURL\u001b[39m(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39murl())\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m'/login'\u001b[39m) {\n \u001b[90m 28 |\u001b[39m       \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`Expected ${this.path} but was redirected to /login (no session).`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m     }\n\u001b[2m    at AdminEventsPage.waitForReady (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:26:46)\u001b[22m\n\u001b[2m    at AdminEventsPage.goto (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:15:16)\u001b[22m\n\u001b[2m    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:117:9\u001b[22m\n\u001b[2m    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:116:7\u001b[22m"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/events.",
+                              "duration": 18667,
+                              "error": {
+                                "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '+ Add Event' }).or(getByRole('button', { name: 'Sign In' })).first() to be visible\u001b[22m\n",
+                                "stack": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '+ Add Event' }).or(getByRole('button', { name: 'Sign In' })).first() to be visible\u001b[22m\n\n    at AdminEventsPage.waitForReady (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:26:46)\n    at AdminEventsPage.goto (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:15:16)\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:117:9\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:116:7",
+                                "location": {
+                                  "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts",
+                                  "column": 46,
+                                  "line": 26
+                                },
+                                "snippet": "\u001b[90m   at \u001b[39m../pages/BasePage.ts:26\n\n \u001b[90m 24 |\u001b[39m     \u001b[90m// The app redirects after load, so wait for either this page or the login form, then check which one it was.\u001b[39m\n \u001b[90m 25 |\u001b[39m     \u001b[36mconst\u001b[39m loginForm \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Sign In'\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 26 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mready()\u001b[33m.\u001b[39mor(loginForm)\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mwaitFor({ state\u001b[33m:\u001b[39m \u001b[32m'visible'\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mnew\u001b[39m \u001b[33mURL\u001b[39m(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39murl())\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m'/login'\u001b[39m) {\n \u001b[90m 28 |\u001b[39m       \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`Expected ${this.path} but was redirected to /login (no session).`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m     }"
+                              }
+                            }
+                          ],
+                          "startTime": "2026-12-08T16:04:33.060Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-events-Events-Valid-sce-b0593-and-listed-with-seats-20-20-chromium/test-failed-1.png"
+                            },
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-events-Events-Valid-sce-b0593-and-listed-with-seats-20-20-chromium/test-failed-2.png"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-events-Events-Valid-sce-b0593-and-listed-with-seats-20-20-chromium/error-context.md"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-events-Events-Valid-sce-b0593-and-listed-with-seats-20-20-chromium/trace.zip"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts",
+                            "column": 46,
+                            "line": 26
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-e450a7666f580151813f",
+                  "file": "ui/events.spec.ts",
+                  "line": 112,
+                  "column": 5
+                },
+                {
+                  "title": "TC-EVENTHUB-005 Search by part of the title shows only that event",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-7",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 2,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 7421,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /events.",
+                              "duration": 4281
+                            },
+                            {
+                              "title": "2. Type part of the event's unique title into \"Search events, venues…\".",
+                              "duration": 43
+                            },
+                            {
+                              "title": "3. Wait for the results to update (about 300 ms after typing stops).",
+                              "duration": 424
+                            }
+                          ],
+                          "startTime": "2026-12-08T16:04:58.923Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-871324d3eb4d37c445ba",
+                  "file": "ui/events.spec.ts",
+                  "line": 138,
+                  "column": 5
+                },
+                {
+                  "title": "TC-EVENTHUB-006 Search plus Category Workshop and City Pune still shows the event",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-7",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 2,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 10354,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /events and type part of the unique title into \"Search events, venues…\".",
+                              "duration": 4264
+                            },
+                            {
+                              "title": "2. Select Category Workshop and wait for the URL to update.",
+                              "duration": 259
+                            },
+                            {
+                              "title": "3. Select City Pune and wait for the URL to update.",
+                              "duration": 245
+                            }
+                          ],
+                          "startTime": "2026-12-08T16:05:11.147Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-4c5f264764fb9834f937",
+                  "file": "ui/events.spec.ts",
+                  "line": 161,
+                  "column": 5
+                },
+                {
+                  "title": "TC-EVENTHUB-008 Filters are kept in the URL and survive a reload",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-7",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 2,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 7630,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /events and type part of the unique title into \"Search events, venues…\".",
+                              "duration": 4468
+                            },
+                            {
+                              "title": "2. Select Category Workshop and wait for the URL to update, then select City Pune and wait for the URL to update.",
+                              "duration": 394
+                            },
+                            {
+                              "title": "3. Check the URL.",
+                              "duration": 75
+                            },
+                            {
+                              "title": "4. Reload the page.",
+                              "duration": 366
+                            }
+                          ],
+                          "startTime": "2026-12-08T16:05:21.520Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-3471c170cb9a5900014c",
+                  "file": "ui/events.spec.ts",
+                  "line": 187,
+                  "column": 5
+                },
+                {
+                  "title": "TC-EVENTHUB-009 \"Clear filters\" brings back the full list",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-7",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 2,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 6616,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /events and note the full list.",
+                              "duration": 3599
+                            },
+                            {
+                              "title": "2. Type part of the unique title into \"Search events, venues…\" so only the created event is shown.",
+                              "duration": 846
+                            },
+                            {
+                              "title": "3. Click \"Clear filters\".",
+                              "duration": 55
+                            }
+                          ],
+                          "startTime": "2026-12-08T16:05:29.168Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-bdaaf7c0230c2f2cc454",
+                  "file": "ui/events.spec.ts",
+                  "line": 223,
+                  "column": 5
+                },
+                {
+                  "title": "TC-EVENTHUB-010 Event details match the created event",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-7",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 2,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 9727,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /events and search for the created event.",
+                              "duration": 5758
+                            },
+                            {
+                              "title": "2. Open the event (/events/{id}).",
+                              "duration": 433
+                            }
+                          ],
+                          "startTime": "2026-12-08T16:05:35.801Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-e6007b382a5b2e5ce703",
+                  "file": "ui/events.spec.ts",
+                  "line": 249,
+                  "column": 5
+                }
+              ]
+            },
+            {
+              "title": "Invalid scenarios",
+              "file": "ui/events.spec.ts",
+              "line": 532,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-EVENTHUB-002 Empty form shows the required-field messages",
+                  "ok": false,
+                  "tags": [
+                    "ui",
+                    "SCRUM-7"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 2,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 19028,
+                          "error": {
+                            "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '+ Add Event' }).or(getByRole('button', { name: 'Sign In' })).first() to be visible\u001b[22m\n",
+                            "stack": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '+ Add Event' }).or(getByRole('button', { name: 'Sign In' })).first() to be visible\u001b[22m\n\n    at AdminEventsPage.waitForReady (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:26:46)\n    at AdminEventsPage.goto (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:15:16)\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:538:9\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:537:7",
+                            "location": {
+                              "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts",
+                              "column": 46,
+                              "line": 26
+                            },
+                            "snippet": "\u001b[90m   at \u001b[39m../pages/BasePage.ts:26\n\n \u001b[90m 24 |\u001b[39m     \u001b[90m// The app redirects after load, so wait for either this page or the login form, then check which one it was.\u001b[39m\n \u001b[90m 25 |\u001b[39m     \u001b[36mconst\u001b[39m loginForm \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Sign In'\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 26 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mready()\u001b[33m.\u001b[39mor(loginForm)\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mwaitFor({ state\u001b[33m:\u001b[39m \u001b[32m'visible'\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mnew\u001b[39m \u001b[33mURL\u001b[39m(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39murl())\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m'/login'\u001b[39m) {\n \u001b[90m 28 |\u001b[39m       \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`Expected ${this.path} but was redirected to /login (no session).`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m     }"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts",
+                                "column": 46,
+                                "line": 26
+                              },
+                              "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '+ Add Event' }).or(getByRole('button', { name: 'Sign In' })).first() to be visible\u001b[22m\n\n\n\u001b[90m   at \u001b[39m../pages/BasePage.ts:26\n\n \u001b[90m 24 |\u001b[39m     \u001b[90m// The app redirects after load, so wait for either this page or the login form, then check which one it was.\u001b[39m\n \u001b[90m 25 |\u001b[39m     \u001b[36mconst\u001b[39m loginForm \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Sign In'\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 26 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mready()\u001b[33m.\u001b[39mor(loginForm)\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mwaitFor({ state\u001b[33m:\u001b[39m \u001b[32m'visible'\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mnew\u001b[39m \u001b[33mURL\u001b[39m(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39murl())\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m'/login'\u001b[39m) {\n \u001b[90m 28 |\u001b[39m       \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`Expected ${this.path} but was redirected to /login (no session).`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m     }\n\u001b[2m    at AdminEventsPage.waitForReady (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:26:46)\u001b[22m\n\u001b[2m    at AdminEventsPage.goto (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:15:16)\u001b[22m\n\u001b[2m    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:538:9\u001b[22m\n\u001b[2m    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:537:7\u001b[22m"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/events.",
+                              "duration": 17747,
+                              "error": {
+                                "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '+ Add Event' }).or(getByRole('button', { name: 'Sign In' })).first() to be visible\u001b[22m\n",
+                                "stack": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '+ Add Event' }).or(getByRole('button', { name: 'Sign In' })).first() to be visible\u001b[22m\n\n    at AdminEventsPage.waitForReady (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:26:46)\n    at AdminEventsPage.goto (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:15:16)\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:538:9\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:537:7",
+                                "location": {
+                                  "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts",
+                                  "column": 46,
+                                  "line": 26
+                                },
+                                "snippet": "\u001b[90m   at \u001b[39m../pages/BasePage.ts:26\n\n \u001b[90m 24 |\u001b[39m     \u001b[90m// The app redirects after load, so wait for either this page or the login form, then check which one it was.\u001b[39m\n \u001b[90m 25 |\u001b[39m     \u001b[36mconst\u001b[39m loginForm \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Sign In'\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 26 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mready()\u001b[33m.\u001b[39mor(loginForm)\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mwaitFor({ state\u001b[33m:\u001b[39m \u001b[32m'visible'\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mnew\u001b[39m \u001b[33mURL\u001b[39m(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39murl())\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m'/login'\u001b[39m) {\n \u001b[90m 28 |\u001b[39m       \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`Expected ${this.path} but was redirected to /login (no session).`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m     }"
+                              }
+                            }
+                          ],
+                          "startTime": "2026-12-08T16:05:45.543Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-events-Events-Invalid-s-dafa6-the-required-field-messages-chromium/test-failed-1.png"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-events-Events-Invalid-s-dafa6-the-required-field-messages-chromium/error-context.md"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-events-Events-Invalid-s-dafa6-the-required-field-messages-chromium/trace.zip"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts",
+                            "column": 46,
+                            "line": 26
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-8cdad841204e5c75ad9b",
+                  "file": "ui/events.spec.ts",
+                  "line": 534,
+                  "column": 5
+                },
+                {
+                  "title": "TC-EVENTHUB-003 Past date shows \"Must be a future date\"",
+                  "ok": false,
+                  "tags": [
+                    "ui",
+                    "SCRUM-7"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 3,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 18134,
+                          "error": {
+                            "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '+ Add Event' }).or(getByRole('button', { name: 'Sign In' })).first() to be visible\u001b[22m\n",
+                            "stack": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '+ Add Event' }).or(getByRole('button', { name: 'Sign In' })).first() to be visible\u001b[22m\n\n    at AdminEventsPage.waitForReady (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:26:46)\n    at AdminEventsPage.goto (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:15:16)\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:558:9\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:557:7",
+                            "location": {
+                              "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts",
+                              "column": 46,
+                              "line": 26
+                            },
+                            "snippet": "\u001b[90m   at \u001b[39m../pages/BasePage.ts:26\n\n \u001b[90m 24 |\u001b[39m     \u001b[90m// The app redirects after load, so wait for either this page or the login form, then check which one it was.\u001b[39m\n \u001b[90m 25 |\u001b[39m     \u001b[36mconst\u001b[39m loginForm \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Sign In'\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 26 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mready()\u001b[33m.\u001b[39mor(loginForm)\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mwaitFor({ state\u001b[33m:\u001b[39m \u001b[32m'visible'\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mnew\u001b[39m \u001b[33mURL\u001b[39m(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39murl())\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m'/login'\u001b[39m) {\n \u001b[90m 28 |\u001b[39m       \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`Expected ${this.path} but was redirected to /login (no session).`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m     }"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts",
+                                "column": 46,
+                                "line": 26
+                              },
+                              "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '+ Add Event' }).or(getByRole('button', { name: 'Sign In' })).first() to be visible\u001b[22m\n\n\n\u001b[90m   at \u001b[39m../pages/BasePage.ts:26\n\n \u001b[90m 24 |\u001b[39m     \u001b[90m// The app redirects after load, so wait for either this page or the login form, then check which one it was.\u001b[39m\n \u001b[90m 25 |\u001b[39m     \u001b[36mconst\u001b[39m loginForm \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Sign In'\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 26 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mready()\u001b[33m.\u001b[39mor(loginForm)\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mwaitFor({ state\u001b[33m:\u001b[39m \u001b[32m'visible'\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mnew\u001b[39m \u001b[33mURL\u001b[39m(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39murl())\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m'/login'\u001b[39m) {\n \u001b[90m 28 |\u001b[39m       \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`Expected ${this.path} but was redirected to /login (no session).`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m     }\n\u001b[2m    at AdminEventsPage.waitForReady (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:26:46)\u001b[22m\n\u001b[2m    at AdminEventsPage.goto (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:15:16)\u001b[22m\n\u001b[2m    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:558:9\u001b[22m\n\u001b[2m    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:557:7\u001b[22m"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/events.",
+                              "duration": 16944,
+                              "error": {
+                                "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '+ Add Event' }).or(getByRole('button', { name: 'Sign In' })).first() to be visible\u001b[22m\n",
+                                "stack": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '+ Add Event' }).or(getByRole('button', { name: 'Sign In' })).first() to be visible\u001b[22m\n\n    at AdminEventsPage.waitForReady (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:26:46)\n    at AdminEventsPage.goto (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:15:16)\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:558:9\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:557:7",
+                                "location": {
+                                  "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts",
+                                  "column": 46,
+                                  "line": 26
+                                },
+                                "snippet": "\u001b[90m   at \u001b[39m../pages/BasePage.ts:26\n\n \u001b[90m 24 |\u001b[39m     \u001b[90m// The app redirects after load, so wait for either this page or the login form, then check which one it was.\u001b[39m\n \u001b[90m 25 |\u001b[39m     \u001b[36mconst\u001b[39m loginForm \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Sign In'\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 26 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mready()\u001b[33m.\u001b[39mor(loginForm)\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mwaitFor({ state\u001b[33m:\u001b[39m \u001b[32m'visible'\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mnew\u001b[39m \u001b[33mURL\u001b[39m(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39murl())\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m'/login'\u001b[39m) {\n \u001b[90m 28 |\u001b[39m       \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`Expected ${this.path} but was redirected to /login (no session).`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m     }"
+                              }
+                            }
+                          ],
+                          "startTime": "2026-12-08T16:06:05.661Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-events-Events-Invalid-s-24454-hows-Must-be-a-future-date--chromium/test-failed-1.png"
+                            },
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-events-Events-Invalid-s-24454-hows-Must-be-a-future-date--chromium/test-failed-2.png"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-events-Events-Invalid-s-24454-hows-Must-be-a-future-date--chromium/error-context.md"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-events-Events-Invalid-s-24454-hows-Must-be-a-future-date--chromium/trace.zip"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts",
+                            "column": 46,
+                            "line": 26
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-d375071288f001f0bb3e",
+                  "file": "ui/events.spec.ts",
+                  "line": 553,
+                  "column": 5
+                },
+                {
+                  "title": "TC-EVENTHUB-007 Non-matching filters show \"No events found\"",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-7",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 4,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 5812,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /events and type part of the unique title into \"Search events, venues…\".",
+                              "duration": 3700
+                            },
+                            {
+                              "title": "2. Select a city that doesn't match the event (for example Mumbai) and wait for the URL to update.",
+                              "duration": 153
+                            }
+                          ],
+                          "startTime": "2026-12-08T16:06:29.505Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-95164fcf13908c82c54b",
+                  "file": "ui/events.spec.ts",
+                  "line": 578,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-08T16:04:04.814Z",
+    "duration": 156046.584,
+    "expected": 7,
+    "skipped": 0,
+    "unexpected": 4,
+    "flaky": 0
+  }
+}

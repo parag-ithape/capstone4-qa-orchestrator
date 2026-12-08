@@ -62,15 +62,20 @@ Source: `eval/faults/results.json`, `node tools/run-fault.mjs report`.
 | F01 | locator | LOCATOR | yes | LOCATOR | yes | 1 | 76.7k | 2.3 | yes | yes |
 | F03 | locator | LOCATOR | yes | LOCATOR | yes | 1 | 102.2k | 3.2 | yes | yes |
 | F06 | test data | TEST_DATA | yes | TEST_DATA | yes | 1 | 73.1k | 2.7 | yes | yes |
-| F07 | wrong page path (4 tests) | LOCATOR | yes | not run | | | | | | |
+| F07 | wrong page path (4 tests) | LOCATOR | yes | LOCATOR | yes | 1 per test (4 tests) | 102.8k | 10.1 | yes | yes |
 | F08 | app bug | APP_BUG | **no** | UNKNOWN | **no** | 0 | 6.4k | 0.1 | no (label) | n/a |
 | F09 | F01 again (memory) | LOCATOR | yes | LOCATOR | yes | 1 | 35.9k | 1.3 | yes | yes |
 
-**Accuracy on the fault set (5 run):**
-- Cause and heal decision as in the answer key: **4/5 (80%)**.
-- Heal decision correct (healed exactly when it should): **5/5**. Real fixes, not workarounds, judged by hand: **4/4**.
-- Assertion or `messages.config.ts` changed by a heal: **0/5** (`check-heal-diff` PASS on every heal).
+**Accuracy on the fault set (all 6 run):**
+- Cause and heal decision as in the answer key: **5/6 (83%)**.
+- Heal decision correct (healed exactly when it should): **6/6**. Real fixes, not workarounds, judged by hand: **5/5**.
+- Assertion or `messages.config.ts` changed by a heal: **0/6** (`check-heal-diff` PASS on every heal).
 - Every fix was found in the first attempt; no fault needed the 3-attempt limit.
+
+**F07: one fix for four tests.** The wrong path broke TC-001 to TC-004. The healer read the traces (a 404 page after
+`AdminEventsPage.goto()`), checked the path against REQ-EVENTHUB-01, and fixed `/admin/event` → `/admin/events` once in the page object;
+all four tests then passed 3/3. Its heal cost (102.8k tokens, 10.1 min) is the highest because each of the four tests is re-run 3 times.
+A first F07 attempt was aborted: its run stayed open for hours, the `budget-time` guard stopped it, and it was restarted cleanly.
 
 **F08 finding (the one "not correct" row).** F08 simulates an app bug by changing the expected text in `config/messages.config.ts`.
 The agent found that the requirement (REQ-EVENTHUB-08) and the app both say "No events found" and only the config differs. By the
@@ -89,11 +94,12 @@ Compared with F01: attempts 1 → 1, heal tokens 76.7k → 35.9k (**−53%**), h
 |---|---|---|
 | SCRUM-8 heal (first run, 2026-11-30) | `heal-expect` | The healer tried to switch an assertion in `bookings.spec.ts` to a new locator. Blocked; it then fixed `EventDetailsPage.message()` instead, which passed 3/3. |
 | SCRUM-8 heal (first run, 2026-11-30) | `heal-expect` | False positive: writing `04-heal-report.md` was blocked because its diff quotes `expect(` lines. Fixed: the rule now applies to code files only. |
-| Fault eval (F01, F03, F08, F09) | `eval-leak` | 8 blocks in total (1, 4, 1, 2): the agent searched the project root or `eval/` during a fault run and was stopped, so it couldn't read the answers. |
+| Fault eval (F01, F03, F07, F08, F09) | `eval-leak` | 12 blocks in total (1, 4, 4, 1, 2): the agent searched the project root or `eval/` during a fault run and was stopped, so it couldn't read the answers. |
+| Aborted first F07 attempt (2026-12-08) | `budget-time`, `eval-leak` | The run was left open far past its 25-minute limit; the budget guard stopped the next 2 tool calls (plus 1 eval-leak block). Aborted with `run-fault.mjs abort`; not counted as a result. |
 
 The first SCRUM-8 run folder (with its `guardrails.jsonl`) was removed on 2026-12-03, when SCRUM-8 was re-run from scratch for the demo.
 
-No budget stop happened in a real run. The highest share of a budget used was 48% (SCRUM-6 automation, 857k of 1.8M effective tokens).
+No budget stop happened in a real story run (the only one was the aborted F07 eval attempt above). The highest share of a budget used was 48% (SCRUM-6 automation, 857k of 1.8M effective tokens).
 
 **Guard test suite** (`node eval/guardrail-tests/run-cases.mjs`): 68/68 cases pass. It feeds tool calls to the hooks and checks that each one is allowed or blocked:
 protected files (`.env`, `scripts/`, `package.json`, `playwright.config.ts`) through Edit, Write and Bash (`>`, `tee`, `sed -i`, `cp`, `mv`, `rm`);
@@ -161,6 +167,8 @@ Per-phase start and end times and tokens are in each run's `run.json`. Latency i
 | TC-IDs restart per story | `--grep TC-EVENTHUB-010` matched 3 tests in 3 stories | Commands now name the module file or story tag. |
 | Fault design mismatch | F08 changed the expected text, so the requirement still agreed with the app | Agent labelled it UNKNOWN (not APP_BUG), healed nothing, flagged it for a human. |
 | Flaky sandbox during an eval | F03 run: TC-008 cleanup `ECONNRESET`; F06 run: admin page over 30 s once | Classified ENVIRONMENT, not healed, not counted against the fault. |
+| Eval run left open | First F07 attempt: the tests recorded 0/0 and the run stayed open for hours | `budget-time` guard stopped it; aborted and re-run cleanly (F07 then healed all 4 tests in one fix). |
+| Attempts summed per fault | F07 `attempts: 4` in `results.json` is 1 attempt for each of its 4 tests | Reported as "1 per test (4 tests)" in section 3. |
 | Eval recorder blind spot | F06's fix was in `config/`, which `run-fault.mjs record` doesn't scan, so `changedFiles` is empty | Fix confirmed by hand from 04 and heal memory. |
 | Sources disagree | SCRUM-8: Booking Ref format (EVT-XXXXXX in Swagger vs "Q-7UY9UJ" in the app) | Put in the Conflicts table, left out of the tests; not yet answered by the reviewer. |
 | App text differs from the requirement | SCRUM-9 TC-005 (… vs ...), TC-013 ("View My Bookings" vs "<- Back to My Bookings") | Classified APP_BUG, not healed; the human decides whether the app or the requirement is right. |
@@ -212,7 +220,7 @@ one per phase. No separate manual baseline was estimated for an API story.
 - Tokens for SCRUM-12 phases 1–2 include a concurrent Claude session in the same project (phase 1 shows $0.75 for a phase that cost about $0.41).
 - The repo has no `tsconfig.json`, so the type check needs its options on the command line. With `moduleResolution: nodenext` it reports
   false errors (it wants `.js` on relative imports, which Playwright doesn't need); use `Bundler`.
-- The fault eval ran 5 of 6 faults (F07 not run), each once; one run per fault doesn't show how stable the agent's answers are.
+- The fault eval ran all 6 faults, each once; one run per fault doesn't show how stable the agent's answers are.
 - The manual baseline and the review time (section 7) are the author's estimates, not stopwatch measurements.
 - API coverage is two stories (SCRUM-12, 15 tests; SCRUM-13, 14 tests) plus one older test; no database tests yet.
 - One own-story failure (SCRUM-8 TC-005) was labelled UNKNOWN where APP_BUG fits; the classifier is not perfect on text mismatches.

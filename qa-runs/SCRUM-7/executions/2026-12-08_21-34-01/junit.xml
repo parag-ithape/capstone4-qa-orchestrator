@@ -1,0 +1,230 @@
+<testsuites id="" name="" tests="11" failures="0" skipped="0" errors="4" time="156.046584">
+<testsuite name="api/events.spec.ts" timestamp="2026-12-08T16:04:05.543Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.444" errors="0">
+<testcase name="Events API › Valid scenarios › TC-EVENTHUB-011 Cleanup deletes the created event through the API" classname="api/events.spec.ts" time="2.444">
+</testcase>
+</testsuite>
+<testsuite name="ui/events.spec.ts" timestamp="2026-12-08T16:04:05.543Z" hostname="chromium" tests="10" failures="0" skipped="0" time="122.717" errors="4">
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-001 New Event form shows all fields" classname="ui/events.spec.ts" time="18.164">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|ui-events-Events-Valid-sce-769fc-Event-form-shows-all-fields-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|ui-events-Events-Valid-sce-769fc-Event-form-shows-all-fields-chromium/test-failed-2.png]]
+
+[[ATTACHMENT|ui-events-Events-Valid-sce-769fc-Event-form-shows-all-fields-chromium/error-context.md]]
+
+[[ATTACHMENT|ui-events-Events-Valid-sce-769fc-Event-form-shows-all-fields-chromium/trace.zip]]
+]]>
+</system-out>
+<error message="locator.waitFor: Timeout 15000ms exceeded." type="TimeoutError">
+<![CDATA[  [chromium] › ui/events.spec.ts:86:5 › Events › Valid scenarios › TC-EVENTHUB-001 New Event form shows all fields @ui @SCRUM-7 › 1. Open Admin > Manage Events (/admin/events). 
+
+    TimeoutError: locator.waitFor: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: '+ Add Event' }).or(getByRole('button', { name: 'Sign In' })).first() to be visible
+
+
+       at ../pages/BasePage.ts:26
+
+      24 |     // The app redirects after load, so wait for either this page or the login form, then check which one it was.
+      25 |     const loginForm = this.page.getByRole('button', { name: 'Sign In' });
+    > 26 |     await this.ready().or(loginForm).first().waitFor({ state: 'visible' });
+         |                                              ^
+      27 |     if (new URL(this.page.url()).pathname === '/login') {
+      28 |       throw new Error(`Expected ${this.path} but was redirected to /login (no session).`);
+      29 |     }
+        at AdminEventsPage.waitForReady (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:26:46)
+        at AdminEventsPage.goto (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:15:16)
+        at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:90:9
+        at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:89:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/ui-events-Events-Valid-sce-769fc-Event-form-shows-all-fields-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/ui-events-Events-Valid-sce-769fc-Event-form-shows-all-fields-chromium/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/ui-events-Events-Valid-sce-769fc-Event-form-shows-all-fields-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/ui-events-Events-Valid-sce-769fc-Event-form-shows-all-fields-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/ui-events-Events-Valid-sce-769fc-Event-form-shows-all-fields-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-004 Valid event is created and listed with seats 20/20" classname="ui/events.spec.ts" time="19.831">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|ui-events-Events-Valid-sce-b0593-and-listed-with-seats-20-20-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|ui-events-Events-Valid-sce-b0593-and-listed-with-seats-20-20-chromium/test-failed-2.png]]
+
+[[ATTACHMENT|ui-events-Events-Valid-sce-b0593-and-listed-with-seats-20-20-chromium/error-context.md]]
+
+[[ATTACHMENT|ui-events-Events-Valid-sce-b0593-and-listed-with-seats-20-20-chromium/trace.zip]]
+]]>
+</system-out>
+<error message="locator.waitFor: Timeout 15000ms exceeded." type="TimeoutError">
+<![CDATA[  [chromium] › ui/events.spec.ts:112:5 › Events › Valid scenarios › TC-EVENTHUB-004 Valid event is created and listed with seats 20/20 @ui @SCRUM-7 @exclusive @smoke › 1. Open /admin/events. 
+
+    TimeoutError: locator.waitFor: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: '+ Add Event' }).or(getByRole('button', { name: 'Sign In' })).first() to be visible
+
+
+       at ../pages/BasePage.ts:26
+
+      24 |     // The app redirects after load, so wait for either this page or the login form, then check which one it was.
+      25 |     const loginForm = this.page.getByRole('button', { name: 'Sign In' });
+    > 26 |     await this.ready().or(loginForm).first().waitFor({ state: 'visible' });
+         |                                              ^
+      27 |     if (new URL(this.page.url()).pathname === '/login') {
+      28 |       throw new Error(`Expected ${this.path} but was redirected to /login (no session).`);
+      29 |     }
+        at AdminEventsPage.waitForReady (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:26:46)
+        at AdminEventsPage.goto (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:15:16)
+        at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:117:9
+        at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:116:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/ui-events-Events-Valid-sce-b0593-and-listed-with-seats-20-20-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/ui-events-Events-Valid-sce-b0593-and-listed-with-seats-20-20-chromium/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/ui-events-Events-Valid-sce-b0593-and-listed-with-seats-20-20-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/ui-events-Events-Valid-sce-b0593-and-listed-with-seats-20-20-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/ui-events-Events-Valid-sce-b0593-and-listed-with-seats-20-20-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-005 Search by part of the title shows only that event" classname="ui/events.spec.ts" time="7.421">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-006 Search plus Category Workshop and City Pune still shows the event" classname="ui/events.spec.ts" time="10.354">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-008 Filters are kept in the URL and survive a reload" classname="ui/events.spec.ts" time="7.63">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-009 &quot;Clear filters&quot; brings back the full list" classname="ui/events.spec.ts" time="6.616">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-010 Event details match the created event" classname="ui/events.spec.ts" time="9.727">
+</testcase>
+<testcase name="Events › Invalid scenarios › TC-EVENTHUB-002 Empty form shows the required-field messages" classname="ui/events.spec.ts" time="19.028">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|ui-events-Events-Invalid-s-dafa6-the-required-field-messages-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|ui-events-Events-Invalid-s-dafa6-the-required-field-messages-chromium/error-context.md]]
+
+[[ATTACHMENT|ui-events-Events-Invalid-s-dafa6-the-required-field-messages-chromium/trace.zip]]
+]]>
+</system-out>
+<error message="locator.waitFor: Timeout 15000ms exceeded." type="TimeoutError">
+<![CDATA[  [chromium] › ui/events.spec.ts:534:5 › Events › Invalid scenarios › TC-EVENTHUB-002 Empty form shows the required-field messages @ui @SCRUM-7 › 1. Open /admin/events. 
+
+    TimeoutError: locator.waitFor: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: '+ Add Event' }).or(getByRole('button', { name: 'Sign In' })).first() to be visible
+
+
+       at ../pages/BasePage.ts:26
+
+      24 |     // The app redirects after load, so wait for either this page or the login form, then check which one it was.
+      25 |     const loginForm = this.page.getByRole('button', { name: 'Sign In' });
+    > 26 |     await this.ready().or(loginForm).first().waitFor({ state: 'visible' });
+         |                                              ^
+      27 |     if (new URL(this.page.url()).pathname === '/login') {
+      28 |       throw new Error(`Expected ${this.path} but was redirected to /login (no session).`);
+      29 |     }
+        at AdminEventsPage.waitForReady (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:26:46)
+        at AdminEventsPage.goto (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:15:16)
+        at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:538:9
+        at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:537:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/ui-events-Events-Invalid-s-dafa6-the-required-field-messages-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/ui-events-Events-Invalid-s-dafa6-the-required-field-messages-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/ui-events-Events-Invalid-s-dafa6-the-required-field-messages-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/ui-events-Events-Invalid-s-dafa6-the-required-field-messages-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Events › Invalid scenarios › TC-EVENTHUB-003 Past date shows &quot;Must be a future date&quot;" classname="ui/events.spec.ts" time="18.134">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|ui-events-Events-Invalid-s-24454-hows-Must-be-a-future-date--chromium/test-failed-1.png]]
+
+[[ATTACHMENT|ui-events-Events-Invalid-s-24454-hows-Must-be-a-future-date--chromium/test-failed-2.png]]
+
+[[ATTACHMENT|ui-events-Events-Invalid-s-24454-hows-Must-be-a-future-date--chromium/error-context.md]]
+
+[[ATTACHMENT|ui-events-Events-Invalid-s-24454-hows-Must-be-a-future-date--chromium/trace.zip]]
+]]>
+</system-out>
+<error message="locator.waitFor: Timeout 15000ms exceeded." type="TimeoutError">
+<![CDATA[  [chromium] › ui/events.spec.ts:553:5 › Events › Invalid scenarios › TC-EVENTHUB-003 Past date shows "Must be a future date" @ui @SCRUM-7 › 1. Open /admin/events. 
+
+    TimeoutError: locator.waitFor: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: '+ Add Event' }).or(getByRole('button', { name: 'Sign In' })).first() to be visible
+
+
+       at ../pages/BasePage.ts:26
+
+      24 |     // The app redirects after load, so wait for either this page or the login form, then check which one it was.
+      25 |     const loginForm = this.page.getByRole('button', { name: 'Sign In' });
+    > 26 |     await this.ready().or(loginForm).first().waitFor({ state: 'visible' });
+         |                                              ^
+      27 |     if (new URL(this.page.url()).pathname === '/login') {
+      28 |       throw new Error(`Expected ${this.path} but was redirected to /login (no session).`);
+      29 |     }
+        at AdminEventsPage.waitForReady (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:26:46)
+        at AdminEventsPage.goto (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:15:16)
+        at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:558:9
+        at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:557:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/ui-events-Events-Invalid-s-24454-hows-Must-be-a-future-date--chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/ui-events-Events-Invalid-s-24454-hows-Must-be-a-future-date--chromium/test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/ui-events-Events-Invalid-s-24454-hows-Must-be-a-future-date--chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/ui-events-Events-Invalid-s-24454-hows-Must-be-a-future-date--chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/ui-events-Events-Invalid-s-24454-hows-Must-be-a-future-date--chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Events › Invalid scenarios › TC-EVENTHUB-007 Non-matching filters show &quot;No events found&quot;" classname="ui/events.spec.ts" time="5.812">
+</testcase>
+</testsuite>
+</testsuites>
