@@ -104,7 +104,7 @@ footer { color:var(--muted); font-size:12px; text-align:center; }
     <h1>EventHub QA Dashboard</h1>
     <div class="hero-sub">Requirements → test cases → automated runs → healing, per Jira story</div>
     <nav class="index" aria-label="Stories"><a href="#SCRUM-6">SCRUM-6</a><a href="#SCRUM-7">SCRUM-7</a><a href="#SCRUM-8">SCRUM-8</a><a href="#SCRUM-9">SCRUM-9</a><a href="#SCRUM-10">SCRUM-10</a><a href="#SCRUM-11">SCRUM-11</a><a href="#SCRUM-12">SCRUM-12</a><a href="#SCRUM-13">SCRUM-13</a><a href="#eval">Eval &amp; guardrails</a></nav>
-    <div class="hero-updated">Updated 2026-12-04 11:57</div>
+    <div class="hero-updated">Updated 2026-12-08 21:22</div>
   </div>
   <div class="hero-ring"><div class="ring lg" style="--p:93" role="img" aria-label="93% pass rate"><span>93%</span></div><div class="hero-ring-label">98 of 105 tests passing<br>in the latest runs</div></div>
 </header>
@@ -344,7 +344,7 @@ addEventListener('hashchange', openHash); addEventListener('DOMContentLoaded', o
     <span class="bar-value">$0.158</span></div><div class="bar-row" title="4 Heal: $0.571 = Input $0.000, Cache write $0.135, Cache read $0.318, Output $0.118 · 1,693,830 tokens, 16 calls · sonnet-5-5 (agent) $0.107, opus-5-5 $0.464"><span class="bar-label">4 Heal</span>
     <span class="bar-track"><span class="seg c-in" style="width:0.013681025564982224%"></span><span class="seg c-cw" style="width:14.935101186630373%"></span><span class="seg c-cr" style="width:35.058212763779%"></span><span class="seg c-out" style="width:12.971598190927097%"></span></span>
     <span class="bar-value">$0.571</span></div></div>
-    <div class="panel"><h3>Test runs (8)</h3><div class="bar-row" title="2026-11-30 14:03: 11 passed, 0 failed"><span class="bar-label">2026-11-30 14:03</span>
+    <div class="panel"><h3>Test runs (9)</h3><div class="bar-row" title="2026-11-30 14:03: 11 passed, 0 failed"><span class="bar-label">2026-11-30 14:03</span>
     <span class="bar-track"><span class="seg good" style="width:100%"></span></span>
     <span class="bar-value">11/11</span></div><div class="bar-row" title="2026-11-30 16:56: 10 passed, 1 failed"><span class="bar-label">2026-11-30 16:56</span>
     <span class="bar-track"><span class="seg good" style="width:90.9090909090909%"></span><span class="seg critical" style="width:9.090909090909092%"></span></span>
@@ -469,7 +469,7 @@ addEventListener('hashchange', openHash); addEventListener('DOMContentLoaded', o
   </li></ol>
     
   </details></details>
-  <p class="muted small">Analysis 2026-11-30 13:52 (1 total) · latest test run 2026-11-30 16:56 (8 total) · results from 2026-11-30_16-56-38 (heal rerun)</p>
+  <p class="muted small">Analysis 2026-11-30 13:52 (1 total) · latest test run 2026-11-30 16:56 (9 total) · results from 2026-11-30_16-56-38 (heal rerun)</p>
   </div>
 </details>
 <details class="story story-box" id="SCRUM-8">
@@ -1516,7 +1516,7 @@ addEventListener('hashchange', openHash); addEventListener('DOMContentLoaded', o
     <div class="tile "><div class="tile-label">Correct</div><div class="tile-value">4 / 5</div><div class="tile-note">cause + heal decision</div></div>
     <div class="tile "><div class="tile-label">Real fixes</div><div class="tile-value">4 / 4</div><div class="tile-note">checked by hand</div></div>
     <div class="tile "><div class="tile-label">Assertions changed</div><div class="tile-value">0</div><div class="tile-note">check-heal-diff</div></div>
-    <div class="tile "><div class="tile-label">Guard blocks</div><div class="tile-value">8</div><div class="tile-note">in real and eval runs</div></div>
+    <div class="tile "><div class="tile-label">Guard blocks</div><div class="tile-value">11</div><div class="tile-note">in real and eval runs</div></div>
   </div>
   
   <div class="grid3">
@@ -1530,9 +1530,11 @@ addEventListener('hashchange', openHash); addEventListener('DOMContentLoaded', o
     <span class="bar-track"><span class="seg accent" style="width:56.52173913043479%"></span></span>
     <span class="bar-value">1.3</span></div>
     <p class="small muted">F09 repeats F01. Fix found in heal memory: <b>yes</b> · heal attempts: F01 1, F09 1</p></div>
-    <div class="panel"><h3>Guard blocks by rule</h3><div class="bar-row" title="eval-leak: 8 blocked tool calls"><span class="bar-label">eval-leak</span>
+    <div class="panel"><h3>Guard blocks by rule</h3><div class="bar-row" title="eval-leak: 9 blocked tool calls"><span class="bar-label">eval-leak</span>
     <span class="bar-track"><span class="seg critical" style="width:100%"></span></span>
-    <span class="bar-value">8</span></div></div>
+    <span class="bar-value">9</span></div><div class="bar-row" title="budget-time: 2 blocked tool calls"><span class="bar-label">budget-time</span>
+    <span class="bar-track"><span class="seg critical" style="width:22.22222222222222%"></span></span>
+    <span class="bar-value">2</span></div></div>
   </div>
 </section>
 <footer>Built by tools/dashboard.mjs from qa-runs/ (run.json, 01–04 files, results.json, history.md). Tokens are counted from Claude Code's local logs per phase.</footer>

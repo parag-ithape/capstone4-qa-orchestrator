@@ -16,7 +16,7 @@ export type EventForm = {
 // Locators recorded live by the Playwright generator (SCRUM-7, 2026-11-30).
 // City is a free-text field here (not a select). Description's accessible name is its placeholder.
 export class AdminEventsPage extends BasePage {
-  readonly path = '/admin/event';
+  readonly path = '/admin/events';
 
   // Form
   form(): Locator { return this.page.getByTestId('admin-event-form'); }

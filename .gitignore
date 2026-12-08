@@ -12,3 +12,8 @@ allure-report/
 .playwright-mcp/
 qa-runs/*/executions/*/report/
 qa-runs/*/executions/*/traces/
+
+# fault-injection eval: temporary state while a fault is active
+eval/faults/backup/
+eval/faults/.active.json
+eval/faults/.eval-state.json
