@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08 21:22",
+  "generated": "2026-12-08 22:00",
   "totals": {
     "stories": 8,
     "testCases": 105,
@@ -600,7 +600,7 @@
         "2026-11-30_16-56-38 (heal rerun)"
       ],
       "analyses": 1,
-      "executions": 9,
+      "executions": 10,
       "summaryPage": "SCRUM-7/executions/2026-11-30_16-56-38/summary.html",
       "excel": "../test-cases/SCRUM-7.xlsx",
       "phases": {
@@ -4538,10 +4538,10 @@
   ],
   "eval": {
     "faults": 6,
-    "ran": 5,
-    "correct": 4,
-    "healed": 4,
-    "fixOk": 4,
+    "ran": 6,
+    "correct": 5,
+    "healed": 5,
+    "fixOk": 5,
     "assertionChanged": 0,
     "repeat": {
       "of": "F01",
@@ -4561,7 +4561,7 @@
       }
     },
     "guardBlocks": {
-      "eval-leak": 9,
+      "eval-leak": 13,
       "budget-time": 2
     }
   }

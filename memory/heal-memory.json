@@ -89,5 +89,37 @@
     "fix": "pages/EventsPage.ts soldOutBadge(): card(title).getByText('SOLD OUT', {exact:true}) -> card(title).locator('span.bg-red-600').filter({ hasText: 'SOLD OUT' }) (the card has a badge and a small label with the same text)",
     "result": "pass",
     "date": "2026-12-03"
+  },
+  {
+    "signature": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded|getByRole('button', { name: '+ Add Event' }) after AdminEventsPage.goto() (path '/admin/event')|tests/ui/events.spec.ts|TC-EVENTHUB-001",
+    "run": "SCRUM-7/2026-12-08_21-34-01",
+    "attempt": 1,
+    "fix": "pages/AdminEventsPage.ts path: '/admin/event' -> '/admin/events' (page 404'd; path per 01-requirements REQ-EVENTHUB-01)",
+    "result": "pass",
+    "date": "2026-12-08"
+  },
+  {
+    "signature": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded|getByRole('button', { name: '+ Add Event' }) after AdminEventsPage.goto() (path '/admin/event')|tests/ui/events.spec.ts|TC-EVENTHUB-004",
+    "run": "SCRUM-7/2026-12-08_21-34-01",
+    "attempt": 1,
+    "fix": "pages/AdminEventsPage.ts path: '/admin/event' -> '/admin/events' (page 404'd; path per 01-requirements REQ-EVENTHUB-01)",
+    "result": "pass",
+    "date": "2026-12-08"
+  },
+  {
+    "signature": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded|getByRole('button', { name: '+ Add Event' }) after AdminEventsPage.goto() (path '/admin/event')|tests/ui/events.spec.ts|TC-EVENTHUB-002",
+    "run": "SCRUM-7/2026-12-08_21-34-01",
+    "attempt": 1,
+    "fix": "pages/AdminEventsPage.ts path: '/admin/event' -> '/admin/events' (page 404'd; path per 01-requirements REQ-EVENTHUB-01)",
+    "result": "pass",
+    "date": "2026-12-08"
+  },
+  {
+    "signature": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded|getByRole('button', { name: '+ Add Event' }) after AdminEventsPage.goto() (path '/admin/event')|tests/ui/events.spec.ts|TC-EVENTHUB-003",
+    "run": "SCRUM-7/2026-12-08_21-34-01",
+    "attempt": 1,
+    "fix": "pages/AdminEventsPage.ts path: '/admin/event' -> '/admin/events' (page 404'd; path per 01-requirements REQ-EVENTHUB-01)",
+    "result": "pass",
+    "date": "2026-12-08"
   }
 ]
