@@ -1,0 +1,934 @@
+{
+  "config": {
+    "argv": [
+      "/home/paragithape/.nvm/versions/node/v24.12.0/bin/node",
+      "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/node_modules/.bin/playwright",
+      "test",
+      "--grep",
+      "@SCRUM-10\\b",
+      "--retries=0"
+    ],
+    "configFile": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/playwright.config.ts",
+    "rootDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "snapshotDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://eventhub.rahulshettyacademy.com",
+          "headless": true,
+          "actionTimeout": 15000,
+          "navigationTimeout": 30000,
+          "screenshot": "only-on-failure",
+          "video": "retain-on-failure",
+          "trace": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "playwright-report"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "test-results/junit.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "ui/events.spec.ts",
+      "file": "ui/events.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Events",
+          "file": "ui/events.spec.ts",
+          "line": 83,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Valid scenarios",
+              "file": "ui/events.spec.ts",
+              "line": 84,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-SCRUM10-001 Edit loads the custom event into the event form",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-10",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 4887,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open Manage Events (/admin/events).",
+                              "duration": 2677
+                            },
+                            {
+                              "title": "2. In the All Events table, find the row (event-table-row) with the unique title.",
+                              "duration": 358
+                            },
+                            {
+                              "title": "3. Click \"Edit\" (edit-event-btn) on that row.",
+                              "duration": 70
+                            }
+                          ],
+                          "startTime": "2026-12-03T16:46:09.535Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-8b7afffab2b6386f02ce",
+                  "file": "ui/events.spec.ts",
+                  "line": 278,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM10-002 Saving a changed price shows \"Event updated!\"",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-10",
+                    "exclusive",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 5242,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/events and click \"Edit\" on the unique-title row.",
+                              "duration": 2741
+                            },
+                            {
+                              "title": "2. Change the price to a new value (keep the future date).",
+                              "duration": 38
+                            },
+                            {
+                              "title": "3. Save the form.",
+                              "duration": 404
+                            },
+                            {
+                              "title": "4. Read the toast right after saving (toasts close after 4.5 s).",
+                              "duration": 269
+                            }
+                          ],
+                          "startTime": "2026-12-03T16:46:18.874Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-0673d878e4c7f4262d10",
+                  "file": "ui/events.spec.ts",
+                  "line": 300,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM10-003 New price shows in the All Events table",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-10",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 5420,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/events and click \"Edit\" on the unique-title row.",
+                              "duration": 2851
+                            },
+                            {
+                              "title": "2. Change the price to a new value (keep the future date) and save.",
+                              "duration": 437
+                            },
+                            {
+                              "title": "3. Find the unique-title row in the All Events table.",
+                              "duration": 382
+                            }
+                          ],
+                          "startTime": "2026-12-03T16:46:24.137Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-bcaf4632c74c540af44b",
+                  "file": "ui/events.spec.ts",
+                  "line": 324,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM10-004 New price shows on the event page (/events/{id})",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-10",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 5689,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/events and click \"Edit\" on the unique-title row.",
+                              "duration": 2647
+                            },
+                            {
+                              "title": "2. Change the price to a new value (keep the future date) and save.",
+                              "duration": 734
+                            },
+                            {
+                              "title": "3. Open the event page /events/{id}.",
+                              "duration": 516
+                            }
+                          ],
+                          "startTime": "2026-12-03T16:46:29.573Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-29cfe6198141675cd4a3",
+                  "file": "ui/events.spec.ts",
+                  "line": 345,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM10-005 \"Cancel edit\" leaves the event unchanged",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-10",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 8090,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/events and click \"Edit\" on the unique-title row.",
+                              "duration": 5521
+                            },
+                            {
+                              "title": "2. Change the price in the form without saving.",
+                              "duration": 33
+                            },
+                            {
+                              "title": "3. Click \"Cancel edit\".",
+                              "duration": 408
+                            },
+                            {
+                              "title": "4. Find the unique-title row in the All Events table.",
+                              "duration": 38
+                            }
+                          ],
+                          "startTime": "2026-12-03T16:46:35.277Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-737387afcbc1c0844d12",
+                  "file": "ui/events.spec.ts",
+                  "line": 371,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM10-006 Delete asks for confirmation with \"This action cannot be undone.\"",
+                  "ok": false,
+                  "tags": [
+                    "ui",
+                    "SCRUM-10",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 16912,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('dialog', { name: 'Delete this event?' }).getByText('This action cannot be undone.')\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('dialog', { name: 'Delete this event?' }).getByText('This action cannot be undone.') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Delete this event?' }).getByText('This action cannot be undone.')\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('dialog', { name: 'Delete this event?' }).getByText('This action cannot be undone.')\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('dialog', { name: 'Delete this event?' }).getByText('This action cannot be undone.') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Delete this event?' }).getByText('This action cannot be undone.')\u001b[22m\n\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:410:89",
+                            "location": {
+                              "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts",
+                              "column": 89,
+                              "line": 410
+                            },
+                            "snippet": " \u001b[90m 408 |\u001b[39m       \u001b[90m// Expected: a confirmation is shown with \"This action cannot be undone.\"\u001b[39m\n \u001b[90m 409 |\u001b[39m       \u001b[36mawait\u001b[39m expect(admin\u001b[33m.\u001b[39mdeleteDialog())\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 410 |\u001b[39m       \u001b[36mawait\u001b[39m expect(admin\u001b[33m.\u001b[39mdeleteDialogText(messages\u001b[33m.\u001b[39mpageText\u001b[33m.\u001b[39madminEvents\u001b[33m.\u001b[39mdeleteWarning))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 411 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 412 |\u001b[39m\n \u001b[90m 413 |\u001b[39m     \u001b[90m// Jira: SCRUM-10 | Covers: REQ-SCRUM10-07\u001b[39m"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts",
+                                "column": 89,
+                                "line": 410
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('dialog', { name: 'Delete this event?' }).getByText('This action cannot be undone.')\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('dialog', { name: 'Delete this event?' }).getByText('This action cannot be undone.') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Delete this event?' }).getByText('This action cannot be undone.')\u001b[22m\n\n\n  408 |       // Expected: a confirmation is shown with \"This action cannot be undone.\"\n  409 |       await expect(admin.deleteDialog()).toBeVisible();\n> 410 |       await expect(admin.deleteDialogText(messages.pageText.adminEvents.deleteWarning)).toBeVisible();\n      |                                                                                         ^\n  411 |     });\n  412 |\n  413 |     // Jira: SCRUM-10 | Covers: REQ-SCRUM10-07\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:410:89"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/events.",
+                              "duration": 3295
+                            },
+                            {
+                              "title": "2. Click \"Delete\" (delete-event-btn) on the unique-title row.",
+                              "duration": 310
+                            }
+                          ],
+                          "startTime": "2026-12-03T16:46:43.382Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-events-Events-Valid-sce-25ef2-is-action-cannot-be-undone--chromium/test-failed-1.png"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-events-Events-Valid-sce-25ef2-is-action-cannot-be-undone--chromium/error-context.md"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-events-Events-Valid-sce-25ef2-is-action-cannot-be-undone--chromium/trace.zip"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts",
+                            "column": 89,
+                            "line": 410
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-331fcc565b2af7c7ab4c",
+                  "file": "ui/events.spec.ts",
+                  "line": 396,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM10-007 Confirming the delete shows \"Event deleted\"",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-10",
+                    "exclusive",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 7657,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/events and click \"Delete\" on the unique-title row.",
+                              "duration": 4994
+                            },
+                            {
+                              "title": "2. Confirm the delete.",
+                              "duration": 48
+                            },
+                            {
+                              "title": "3. Read the toast right after confirming (toasts close after 4.5 s).",
+                              "duration": 255
+                            }
+                          ],
+                          "startTime": "2026-12-03T16:47:01.378Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-d6e137eaebf83ccdfd71",
+                  "file": "ui/events.spec.ts",
+                  "line": 414,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM10-008 Deleted event is gone from the All Events table",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-10",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 5690,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/events and click \"Delete\" on the unique-title row.",
+                              "duration": 3501
+                            },
+                            {
+                              "title": "2. Confirm the delete.",
+                              "duration": 48
+                            },
+                            {
+                              "title": "3. Look for the unique title in the All Events table.",
+                              "duration": 13
+                            }
+                          ],
+                          "startTime": "2026-12-03T16:47:13.392Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-09f108f56bd8f49546be",
+                  "file": "ui/events.spec.ts",
+                  "line": 434,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM10-009 Deleted event is gone from Events (/events)",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-10",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 8099,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/events and click \"Delete\" on the unique-title row.",
+                              "duration": 2883
+                            },
+                            {
+                              "title": "2. Confirm the delete.",
+                              "duration": 770
+                            },
+                            {
+                              "title": "3. Open Events (/events) and search for the unique title.",
+                              "duration": 1984
+                            }
+                          ],
+                          "startTime": "2026-12-03T16:47:19.104Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-159bc08949568c4620cc",
+                  "file": "ui/events.spec.ts",
+                  "line": 454,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM10-010 Deleted event's booking is gone from My Bookings",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-10",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 7904,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open My Bookings (/bookings) and note that the booking for the unique-title event is listed.",
+                              "duration": 3527
+                            },
+                            {
+                              "title": "2. Open /admin/events, click \"Delete\" on the unique-title row and confirm.",
+                              "duration": 1204
+                            },
+                            {
+                              "title": "3. Open My Bookings (/bookings) again.",
+                              "duration": 955
+                            }
+                          ],
+                          "startTime": "2026-12-03T16:47:27.221Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-c6221e6932b16e85ac11",
+                  "file": "ui/events.spec.ts",
+                  "line": 481,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM10-013 Adding a 7th custom event succeeds and the newest 6 remain",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-10",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 7526,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/events.",
+                              "duration": 3555
+                            },
+                            {
+                              "title": "2. Fill the event form with a 7th event (unique title, future date) and click add (add-event-btn).",
+                              "duration": 1005
+                            },
+                            {
+                              "title": "3. Look at the custom events in the All Events table.",
+                              "duration": 239
+                            }
+                          ],
+                          "startTime": "2026-12-03T16:47:35.142Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-1a9d0b6eaaaa61dbd169",
+                  "file": "ui/events.spec.ts",
+                  "line": 508,
+                  "column": 5
+                }
+              ]
+            },
+            {
+              "title": "Invalid scenarios",
+              "file": "ui/events.spec.ts",
+              "line": 532,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-SCRUM10-011 Featured events show \"Read-only\"",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-10"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 3951,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/events.",
+                              "duration": 2812
+                            },
+                            {
+                              "title": "2. Find a featured event's row in the All Events table.",
+                              "duration": 245
+                            }
+                          ],
+                          "startTime": "2026-12-03T16:47:42.689Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-715c5b20ae6572c080f4",
+                  "file": "ui/events.spec.ts",
+                  "line": 598,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM10-012 Featured events have no Edit or Delete buttons",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-10"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 4495,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/events.",
+                              "duration": 3326
+                            },
+                            {
+                              "title": "2. Find a featured event's row in the All Events table.",
+                              "duration": 16
+                            }
+                          ],
+                          "startTime": "2026-12-03T16:47:46.659Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-81ac49aa3695aa838756",
+                  "file": "ui/events.spec.ts",
+                  "line": 614,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM10-014 The oldest custom event is gone after adding a 7th",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-10",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 6509,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/events.",
+                              "duration": 3226
+                            },
+                            {
+                              "title": "2. Fill the event form with a 7th event (unique title, future date) and click add (add-event-btn).",
+                              "duration": 612
+                            },
+                            {
+                              "title": "3. Look for the oldest custom event's title in the All Events table.",
+                              "duration": 12
+                            }
+                          ],
+                          "startTime": "2026-12-03T16:47:51.168Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-824af4a28275bd77fe69",
+                  "file": "ui/events.spec.ts",
+                  "line": 632,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-03T16:46:08.627Z",
+    "duration": 109208.511,
+    "expected": 13,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

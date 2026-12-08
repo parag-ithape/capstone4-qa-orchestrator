@@ -1,0 +1,78 @@
+{
+  "key": "SCRUM-6",
+  "type": "execution",
+  "started": "2026-11-30T06:37:21.000Z",
+  "by": "paragithape",
+  "baseUrl": "https://eventhub.rahulshettyacademy.com",
+  "analysis": "2026-11-30_10-47-52",
+  "playwright": "Version 1.65.1",
+  "browser": "chromium",
+  "result": {
+    "passed": 11,
+    "failed": 1,
+    "flaky": 0,
+    "skipped": 0
+  },
+  "note": "Moved from work/SCRUM-6 on 2026-11-30; timestamp taken from the failure trace. Only the TC-EVENTHUB-010 failure evidence was kept (report/results.json were not saved at the time).",
+  "phases": {
+    "automation": {
+      "start": "2026-11-30T06:28:26Z",
+      "end": "2026-11-30T06:39:30Z"
+    },
+    "healing": {
+      "start": "2026-11-30T06:59:40Z",
+      "end": "2026-11-30T07:05:30Z"
+    }
+  },
+  "phasesNote": "Phase times backfilled on 2026-11-30 from the Claude Code session logs (command and file-write times).",
+  "tokens": {
+    "automation": {
+      "calls": 105,
+      "input": 222,
+      "cacheWrite": 124958,
+      "cacheRead": 6816547,
+      "output": 50439,
+      "total": 6992166,
+      "models": {
+        "sonnet-5-5 (agent)": 23588,
+        "opus-5-5": 26851
+      },
+      "cost": {
+        "input": 0.000575999999999999,
+        "cacheWrite": 0.6043515,
+        "cacheRead": 1.2033939,
+        "output": 0.7728999999999999,
+        "total": 2.5812213999999996
+      },
+      "costByModel": {
+        "sonnet-5-5 (agent)": 0.5757950000000001,
+        "opus-5-5": 2.0054264
+      },
+      "unpriced": 0
+    },
+    "healing": {
+      "calls": 22,
+      "input": 52,
+      "cacheWrite": 36459,
+      "cacheRead": 2739656,
+      "output": 11667,
+      "total": 2787834,
+      "models": {
+        "sonnet-5-5 (agent)": 4577,
+        "opus-5-5": 7090
+      },
+      "cost": {
+        "input": 0.00016000000000000004,
+        "cacheWrite": 0.1480175,
+        "cacheRead": 0.5282595999999999,
+        "output": 0.18757000000000001,
+        "total": 0.8640071
+      },
+      "costByModel": {
+        "sonnet-5-5 (agent)": 0.13078710000000002,
+        "opus-5-5": 0.73322
+      },
+      "unpriced": 0
+    }
+  }
+}

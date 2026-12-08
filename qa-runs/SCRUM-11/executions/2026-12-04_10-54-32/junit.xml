@@ -1,0 +1,75 @@
+<testsuites id="" name="" tests="13" failures="0" skipped="0" errors="1" time="148.15466899999998">
+<testsuite name="ui/bookings.spec.ts" timestamp="2026-12-04T05:32:33.271Z" hostname="chromium" tests="13" failures="0" skipped="0" time="135.706" errors="1">
+<testcase name="Bookings › Valid scenarios › TC-SCRUM11-001 Manage Bookings shows &quot;3 total bookings&quot;" classname="ui/bookings.spec.ts" time="7.898">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM11-002 Each Manage Bookings row shows reference, event, customer, tickets, total, status and booking date" classname="ui/bookings.spec.ts" time="7.33">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM11-003 Status filter offers All Statuses, Confirmed and Cancelled" classname="ui/bookings.spec.ts" time="12.195">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM11-004 Choosing Confirmed shows only bookings with that status" classname="ui/bookings.spec.ts" time="8.595">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM11-006 View opens the booking&apos;s details page" classname="ui/bookings.spec.ts" time="7.52">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM11-007 Cancel asks for confirmation" classname="ui/bookings.spec.ts" time="8.557">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM11-008 Confirming the cancel shows &quot;Booking cancelled&quot;" classname="ui/bookings.spec.ts" time="12.953">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM11-009 After the cancel the total drops from 3 to 2 bookings" classname="ui/bookings.spec.ts" time="9.932">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|ui-bookings-Bookings-Valid-1d25f--drops-from-3-to-2-bookings-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|ui-bookings-Bookings-Valid-1d25f--drops-from-3-to-2-bookings-chromium/error-context.md]]
+
+[[ATTACHMENT|ui-bookings-Bookings-Valid-1d25f--drops-from-3-to-2-bookings-chromium/trace.zip]]
+]]>
+</system-out>
+<error message="apiRequestContext.delete: socket hang up (ECONNRESET)" type="Error">
+<![CDATA[  [chromium] › ui/bookings.spec.ts:696:5 › Bookings › Valid scenarios › TC-SCRUM11-009 After the cancel the total drops from 3 to 2 bookings @ui @SCRUM-11 @exclusive 
+
+    Error: apiRequestContext.delete: socket hang up (ECONNRESET)
+    Call log:
+      - → DELETE https://api.eventhub.rahulshettyacademy.com/api/bookings
+        - user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36
+        - accept: */*
+        - accept-encoding: gzip,deflate,br
+        - Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjI3Mzk3LCJlbWFpbCI6InBhcmFnQHlvcG1haWwuY29tIiwiaWF0IjoxNzk2MzYyNDI1LCJleHAiOjE3OTY5NjcyMjV9.ocIiZS4pAHNeXMzrUM8K5jAm8B6XTP92BMk3tv-Lvt4
+
+
+      20 |
+      21 | test.afterEach(async ({ authApi }) => {
+    > 22 |   if (clearBookingsAfter) await authApi.delete(endpoints.bookings.clearAll);
+         |                                               ^
+      23 |   clearBookingsAfter = false;
+      24 |   for (const id of createdIds) await authApi.delete(endpoints.events.byId(id));
+      25 |   createdIds = [];
+        at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:22:47
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/ui-bookings-Bookings-Valid-1d25f--drops-from-3-to-2-bookings-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/ui-bookings-Bookings-Valid-1d25f--drops-from-3-to-2-bookings-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/ui-bookings-Bookings-Valid-1d25f--drops-from-3-to-2-bookings-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/ui-bookings-Bookings-Valid-1d25f--drops-from-3-to-2-bookings-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM11-010 Clear all bookings opens the browser dialog" classname="ui/bookings.spec.ts" time="11.449">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM11-011 Accepting the clear-all dialog leaves My Bookings showing &quot;No bookings yet&quot;" classname="ui/bookings.spec.ts" time="11.664">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM11-012 A 10th booking succeeds and the booking count stays at 9" classname="ui/bookings.spec.ts" time="10.728">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM11-013 After a 10th booking the oldest booking is gone" classname="ui/bookings.spec.ts" time="16.002">
+</testcase>
+<testcase name="Bookings › Invalid scenarios › TC-SCRUM11-005 A filter with no matching bookings shows &quot;No bookings found&quot;" classname="ui/bookings.spec.ts" time="10.883">
+</testcase>
+</testsuite>
+</testsuites>

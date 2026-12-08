@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run summary SCRUM-6</title>
+<style>
+:root { --bg:#f6f7f9; --surface:#ffffff; --text:#191919; --muted:#666666; --line:#e3e5e8;
+  --good:#0aac23; --critical:#dc3c3d; --warning:#fbb315; --accent:#257de0; }
+@media (prefers-color-scheme: dark) { :root { --bg:#111214; --surface:#191919; --text:#efefef; --muted:#9c9c9c; --line:#2c2e31; --accent:#338ced; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:14px/1.5 system-ui, -apple-system, "Segoe UI", Arial, sans-serif; }
+main { max-width:1100px; margin:0 auto; padding:24px 16px 48px; }
+h1 { font-size:22px; margin:0 0 4px; } h2 { font-size:16px; margin:28px 0 10px; } h3 { font-size:14px; margin:0 0 8px; }
+a { color:var(--accent); } .muted { color:var(--muted); } .small { font-size:12px; } .nowrap { white-space:nowrap; }
+.meta { display:flex; flex-wrap:wrap; gap:4px 18px; color:var(--muted); margin:6px 0 0; }
+.card { background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:16px; }
+.tiles { display:grid; grid-template-columns:repeat(auto-fit, minmax(140px, 1fr)); gap:12px; margin-top:20px; }
+.tile { background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:12px 14px; border-top:3px solid var(--line); }
+.tile.good { border-top-color:var(--good); } .tile.critical { border-top-color:var(--critical); }
+.tile-label { color:var(--muted); font-size:12px; } .tile-value { font-size:26px; font-weight:650; } .tile-note { color:var(--muted); font-size:12px; }
+.grid2 { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:12px; }
+.bar-row { display:grid; grid-template-columns:150px 1fr 56px; align-items:center; gap:10px; padding:5px 0; }
+.bar-label { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; } .bar-value { text-align:right; color:var(--muted); font-variant-numeric:tabular-nums; }
+.bar-track { display:flex; gap:2px; height:14px; }
+.seg { height:100%; } .seg:last-child { border-radius:0 4px 4px 0; } .seg.good { background:var(--good); } .seg.critical { background:var(--critical); }
+.bar-row:hover .bar-track { opacity:.85; }
+.legend { display:flex; gap:16px; color:var(--muted); font-size:12px; margin-bottom:6px; }
+.legend i { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:6px; vertical-align:-1px; }
+table { width:100%; border-collapse:collapse; background:var(--surface); }
+th, td { text-align:left; vertical-align:top; padding:8px 10px; border-bottom:1px solid var(--line); }
+th { font-size:12px; color:var(--muted); font-weight:600; background:var(--surface); position:sticky; top:0; }
+.table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:10px; }
+.badge { display:inline-flex; gap:4px; align-items:center; font-weight:600; font-size:12px; }
+.badge.good span { color:var(--good); } .badge.critical span { color:var(--critical); } .badge.warning span { color:var(--warning); } .badge.muted { color:var(--muted); }
+.failure { background:var(--surface); border:1px solid var(--line); border-left:3px solid var(--critical); border-radius:10px; padding:14px 16px; margin-bottom:12px; }
+.failure dl { display:grid; grid-template-columns:110px 1fr; gap:4px 12px; margin:0 0 10px; } .failure dt { color:var(--muted); } .failure dd { margin:0; }
+.failure code { white-space:pre-wrap; word-break:break-word; font-size:12px; }
+.failure img { display:block; max-width:min(100%, 560px); max-height:360px; object-fit:contain; object-position:left top; border:1px solid var(--line); border-radius:6px; }
+.num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.tbar { display:inline-block; height:8px; background:var(--accent); border-radius:0 4px 4px 0; margin-right:8px; vertical-align:0; }
+tr.sum td { font-weight:650; }
+footer { margin-top:28px; color:var(--muted); font-size:12px; }
+@media (max-width:600px) { .bar-row { grid-template-columns:100px 1fr 48px; } .failure dl { grid-template-columns:1fr; } }
+</style></head>
+<body><main>
+<h1>Run summary: SCRUM-6</h1>
+<div>SCRUM-6 (EH-01 Register, log in and log out) · <a href="https://pratjadhav01temp01.atlassian.net/browse/SCRUM-6">Open in Jira</a></div>
+<div class="meta">
+  <span>Run 2026-11-30 13:47:42</span>
+  <span>By paragithape</span>
+  <span>App https://eventhub.rahulshettyacademy.com</span>
+  <span>chromium · Playwright 1.65.1</span>
+  <span>Duration 1m 10s</span>
+  <span>Test cases from analysis 2026-11-30 10:47:52</span>
+</div>
+
+<section class="tiles" aria-label="Results">
+  <div class="tile "><div class="tile-label">Test cases</div><div class="tile-value">12</div></div>
+  <div class="tile good"><div class="tile-label"><span aria-hidden="true" style="color:var(--good)">✓</span> Passed</div><div class="tile-value">12</div></div>
+  <div class="tile "><div class="tile-label"><span aria-hidden="true" style="color:var(--critical)">✕</span> Failed</div><div class="tile-value">0</div></div>
+  <div class="tile "><div class="tile-label">Pass rate</div><div class="tile-value">100%</div><div class="tile-note">of 12 run</div></div>
+  <div class="tile "><div class="tile-label">Requirements covered</div><div class="tile-value">12/12</div></div>
+  <div class="tile "><div class="tile-label">Automated</div><div class="tile-value">12/12</div></div>
+  <div class="tile "><div class="tile-label">Tokens (all phases)</div><div class="tile-value">2.14M</div><div class="tile-note">19.7k output</div></div>
+</section>
+
+<div class="grid2" style="margin-top:12px">
+  <section class="card"><h2 style="margin-top:0">By module</h2>
+    <div class="legend"><span><i style="background:var(--good)"></i>Passed</span><span><i style="background:var(--critical)"></i>Failed</span></div>
+    <div class="bar-row" title="Login: 6 passed, 0 failed">
+    <div class="bar-label">Login</div>
+    <div class="bar-track"><div class="seg good" style="width:100%"></div></div>
+    <div class="bar-value">6 / 6</div></div><div class="bar-row" title="Register: 4 passed, 0 failed">
+    <div class="bar-label">Register</div>
+    <div class="bar-track"><div class="seg good" style="width:66.66666666666666%"></div></div>
+    <div class="bar-value">4 / 4</div></div><div class="bar-row" title="Navigation: 2 passed, 0 failed">
+    <div class="bar-label">Navigation</div>
+    <div class="bar-track"><div class="seg good" style="width:33.33333333333333%"></div></div>
+    <div class="bar-value">2 / 2</div></div></section>
+  <section class="card"><h2 style="margin-top:0">Valid / invalid scenarios</h2>
+    <div class="legend"><span><i style="background:var(--good)"></i>Passed</span><span><i style="background:var(--critical)"></i>Failed</span></div>
+    <div class="bar-row" title="Invalid: 5 passed, 0 failed">
+    <div class="bar-label">Invalid</div>
+    <div class="bar-track"><div class="seg good" style="width:71.42857142857143%"></div></div>
+    <div class="bar-value">5 / 5</div></div><div class="bar-row" title="Valid: 7 passed, 0 failed">
+    <div class="bar-label">Valid</div>
+    <div class="bar-track"><div class="seg good" style="width:100%"></div></div>
+    <div class="bar-value">7 / 7</div></div></section>
+</div>
+
+<h2>Failures</h2>
+<p>No failures in this run.</p>
+
+<h2>Traceability: requirement → test case → result</h2>
+<div class="table-wrap"><table>
+  <thead><tr><th>Requirement</th><th>What it says</th><th>Test case</th><th>Title</th><th>Automated in</th><th>Result</th></tr></thead>
+  <tbody><tr><td rowspan="1" class="nowrap">REQ-EVENTHUB-01</td><td rowspan="1">Opening the app while signed out redirects to /login</td>
+    <td class="nowrap">TC-EVENTHUB-001</td><td>Signed-out user opening the app is redirected to /login</td>
+    <td>Login · Invalid<br><span class="muted small">tests/ui/login.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">3.6s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-EVENTHUB-02</td><td rowspan="1">&quot;Register&quot; on the login page opens &quot;Create your account&quot; (/register)</td>
+    <td class="nowrap">TC-EVENTHUB-002</td><td>Register link opens &quot;Create your account&quot;</td>
+    <td>Register · Valid<br><span class="muted small">tests/ui/register.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">3.3s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-EVENTHUB-03</td><td rowspan="1">A password without 8+ characters, an uppercase letter, a number and a symbol shows &quot;Password does not meet the requirements below&quot;</td>
+    <td class="nowrap">TC-EVENTHUB-003</td><td>Weak password shows the password requirements error</td>
+    <td>Register · Invalid<br><span class="muted small">tests/ui/register.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">2.9s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-EVENTHUB-04</td><td rowspan="1">A Confirm Password different from Password shows &quot;Passwords do not match&quot;</td>
+    <td class="nowrap">TC-EVENTHUB-004</td><td>Mismatched Confirm Password shows &quot;Passwords do not match&quot;</td>
+    <td>Register · Invalid<br><span class="muted small">tests/ui/register.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">4.6s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-EVENTHUB-05</td><td rowspan="1">Valid details (unique email, e.g. qa+&lt;timestamp&gt;@test.com) submitted with &quot;Create Account&quot; create the account</td>
+    <td class="nowrap">TC-EVENTHUB-005</td><td>Valid details create the account</td>
+    <td>Register · Valid<br><span class="muted small">tests/ui/register.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">6.4s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-EVENTHUB-06</td><td rowspan="1">Signing in with the new account lands on the home page (/) showing &quot;Discover &amp; Book Amazing Events&quot; and &quot;Featured Events&quot;</td>
+    <td class="nowrap">TC-EVENTHUB-006</td><td>Sign-in with the new account lands on the home page</td>
+    <td>Login · Valid<br><span class="muted small">tests/ui/login.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">7.7s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-EVENTHUB-07</td><td rowspan="1">When signed in, the nav shows Home, Events, My Bookings, API Docs, Admin and Logout</td>
+    <td class="nowrap">TC-EVENTHUB-007</td><td>Signed-in nav shows all main links</td>
+    <td>Navigation · Valid<br><span class="muted small">tests/ui/navigation.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">6.8s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-EVENTHUB-08</td><td rowspan="1">Admin opens a menu with Manage Events and Manage Bookings</td>
+    <td class="nowrap">TC-EVENTHUB-008</td><td>Admin menu shows Manage Events and Manage Bookings</td>
+    <td>Navigation · Valid<br><span class="muted small">tests/ui/navigation.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">6.0s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-EVENTHUB-09</td><td rowspan="1">Reloading the page keeps the user signed in</td>
+    <td class="nowrap">TC-EVENTHUB-009</td><td>Reloading keeps the user signed in</td>
+    <td>Login · Valid<br><span class="muted small">tests/ui/login.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">7.1s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-EVENTHUB-10</td><td rowspan="1">Signing in with a wrong password shows an error and the user stays on /login</td>
+    <td class="nowrap">TC-EVENTHUB-010</td><td>Wrong password shows an error and stays on /login</td>
+    <td>Login · Invalid<br><span class="muted small">tests/ui/login.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">6.8s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-EVENTHUB-11</td><td rowspan="1">A badly formatted email on login shows &quot;Enter a valid email&quot;</td>
+    <td class="nowrap">TC-EVENTHUB-011</td><td>Badly formatted email shows &quot;Enter a valid email&quot;</td>
+    <td>Login · Invalid<br><span class="muted small">tests/ui/login.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">3.3s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-EVENTHUB-12</td><td rowspan="1">Logout ends the session; opening /bookings afterwards redirects to /login</td>
+    <td class="nowrap">TC-EVENTHUB-012</td><td>Logout ends the session and /bookings redirects to /login</td>
+    <td>Login · Valid<br><span class="muted small">tests/ui/login.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">6.8s</span></td></tr></tbody>
+</table></div>
+
+<h2>Token usage (Claude)</h2>
+
+  <div class="table-wrap"><table>
+    <thead><tr><th>Phase</th><th class="num">Claude calls</th><th class="num">New input</th><th class="num">Cache read</th><th class="num">Output</th><th class="num">Total</th><th>Output by model</th></tr></thead>
+    <tbody><tr><td>1 Requirements</td><td class="num">7</td><td class="num">33.4k</td>
+      <td class="num">346.6k</td><td class="num"><span class="tbar" style="width:17.0999023755288px" title="4,379 output tokens"></span>4.4k</td>
+      <td class="num">384.4k</td><td class="small muted">opus-5-5: 4.4k</td></tr><tr><td>2 Test cases</td><td class="num">29</td><td class="num">43.7k</td>
+      <td class="num">1.69M</td><td class="num"><span class="tbar" style="width:60px" title="15,365 output tokens"></span>15.4k</td>
+      <td class="num">1.75M</td><td class="small muted">sonnet-5-5 (agent): 4.1k<br>opus-5-5: 11.2k</td></tr>
+      <tr class="sum"><td>All phases</td><td class="num">36</td><td class="num">77.1k</td><td class="num">2.04M</td><td class="num">19.7k</td><td class="num">2.14M</td><td></td></tr>
+    </tbody></table></div>
+  <p class="small muted">Counted from Claude Code's local logs: every Claude call (main conversation and Playwright agents) between each phase's start and end.
+  New input = fresh input + cache writes. Cache reads are re-read conversation context and are billed far below normal input.</p>
+
+<h2>Trend (all test runs of SCRUM-6)</h2>
+<section class="card">
+  <div class="legend"><span><i style="background:var(--good)"></i>Passed</span><span><i style="background:var(--critical)"></i>Failed</span></div>
+  <div class="bar-row" title="2026-11-30 12:07:21: 11 passed, 1 failed">
+    <div class="bar-label">2026-11-30 12:07:21</div>
+    <div class="bar-track"><div class="seg good" style="width:91.66666666666666%"></div><div class="seg critical" style="width:8.333333333333332%"></div></div>
+    <div class="bar-value">11 / 12</div></div><div class="bar-row" title="2026-11-30 13:47:42: 12 passed, 0 failed">
+    <div class="bar-label">2026-11-30 13:47:42</div>
+    <div class="bar-track"><div class="seg good" style="width:100%"></div></div>
+    <div class="bar-value">12 / 12</div></div>
+</section>
+
+<footer><a href="report/index.html">Full Playwright report</a> · <span class="muted">03 Run results (not in this run)</span> · <span class="muted">04 Heal report (not in this run)</span> · <a href="junit.xml">JUnit XML</a> · <a href="results.json">results.json</a><br>Generated 2026-11-30 13:48 by tools/run-summary.mjs from qa-runs/SCRUM-6/executions/2026-11-30_13-47-42.</footer>
+</main></body></html>

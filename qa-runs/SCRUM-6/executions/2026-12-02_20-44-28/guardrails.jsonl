@@ -1,0 +1,2 @@
+{"time":"2026-12-02T15:18:45.545Z","phase":"automation","tool":"Bash","file":"","rule":"eval-leak","reason":"eval/faults/ holds the answers of the self-healing eval and is off limits while an eval run is open. Recursive searches must name a folder such as pages/, tests/ or support/."}
+{"time":"2026-12-02T15:18:50.448Z","phase":"automation","tool":"Bash","file":"","rule":"eval-leak","reason":"eval/faults/ holds the answers of the self-healing eval and is off limits while an eval run is open. Recursive searches must name a folder such as pages/, tests/ or support/."}

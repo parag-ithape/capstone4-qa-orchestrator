@@ -1,0 +1,743 @@
+{
+  "config": {
+    "argv": [
+      "/home/paragithape/.nvm/versions/node/v24.12.0/bin/node",
+      "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/node_modules/.bin/playwright",
+      "test",
+      "--grep",
+      "@smoke",
+      "--grep-invert",
+      "@SCRUM-13\\b",
+      "--retries=0",
+      "--reporter=list,json",
+      "--output=qa-runs/SCRUM-13/executions/2026-12-04_09-56-00/traces/regression"
+    ],
+    "configFile": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/playwright.config.ts",
+    "rootDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/qa-runs/SCRUM-13/executions/2026-12-04_09-56-00/traces/regression",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/qa-runs/SCRUM-13/executions/2026-12-04_09-56-00/traces/regression",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "snapshotDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://eventhub.rahulshettyacademy.com",
+          "headless": true,
+          "actionTimeout": 15000,
+          "navigationTimeout": 30000,
+          "screenshot": "only-on-failure",
+          "video": "retain-on-failure",
+          "trace": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "api/auth.spec.ts",
+      "file": "api/auth.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Auth API",
+          "file": "api/auth.spec.ts",
+          "line": 10,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Valid scenarios",
+              "file": "api/auth.spec.ts",
+              "line": 11,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-SCRUM-12-005 Login with valid credentials returns 200, token and user",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-12",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 1562,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Register a new unique email via POST /auth/register.",
+                              "duration": 1371
+                            },
+                            {
+                              "title": "2. Send POST /auth/login with the same email and password.",
+                              "duration": 178
+                            }
+                          ],
+                          "startTime": "2026-12-04T04:27:02.030Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "6bead371ebbc451c1152-1afcd43d108e6909413a",
+                  "file": "api/auth.spec.ts",
+                  "line": 28,
+                  "column": 5
+                }
+              ]
+            },
+            {
+              "title": "Invalid scenarios",
+              "file": "api/auth.spec.ts",
+              "line": 117,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-SCRUM-12-009 GET /auth/me with no token returns 401",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-12",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 1295,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Send GET /auth/me without an Authorization header.",
+                              "duration": 1284
+                            }
+                          ],
+                          "startTime": "2026-12-04T04:27:03.629Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "6bead371ebbc451c1152-ebd71b3fadce8cc4fa1c",
+                  "file": "api/auth.spec.ts",
+                  "line": 178,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ui/bookings.spec.ts",
+      "file": "ui/bookings.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Bookings",
+          "file": "ui/bookings.spec.ts",
+          "line": 48,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Valid scenarios",
+              "file": "ui/bookings.spec.ts",
+              "line": 49,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-SCRUM8-010 Valid booking shows confirmation",
+                  "ok": false,
+                  "tags": [
+                    "ui",
+                    "SCRUM-8",
+                    "exclusive",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "timedOut",
+                          "duration": 34835,
+                          "error": {
+                            "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                            "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                          },
+                          "errors": [
+                            {
+                              "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                            },
+                            {
+                              "location": {
+                                "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts",
+                                "column": 21,
+                                "line": 14
+                              },
+                              "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://eventhub.rahulshettyacademy.com/events/85907\", waiting until \"load\"\u001b[22m\n\n\n   at ../pages/BasePage.ts:14\n\n  12 |\n  13 |   async goto(): Promise<void> {\n> 14 |     await this.page.goto(this.path);\n     |                     ^\n  15 |     await this.waitForReady();\n  16 |   }\n  17 |\n    at EventDetailsPage.goto (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:14:21)\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:180:23\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:179:7"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open the created event page.",
+                              "duration": 30007,
+                              "error": {
+                                "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://eventhub.rahulshettyacademy.com/events/85907\", waiting until \"load\"\u001b[22m\n",
+                                "stack": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://eventhub.rahulshettyacademy.com/events/85907\", waiting until \"load\"\u001b[22m\n\n    at EventDetailsPage.goto (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:14:21)\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:180:23\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:179:7",
+                                "location": {
+                                  "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts",
+                                  "column": 21,
+                                  "line": 14
+                                },
+                                "snippet": "\u001b[90m   at \u001b[39m../pages/BasePage.ts:14\n\n \u001b[90m 12 |\u001b[39m\n \u001b[90m 13 |\u001b[39m   \u001b[36masync\u001b[39m goto()\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[36mvoid\u001b[39m\u001b[33m>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 14 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpath)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 15 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mwaitForReady()\u001b[33m;\u001b[39m\n \u001b[90m 16 |\u001b[39m   }\n \u001b[90m 17 |\u001b[39m"
+                              }
+                            }
+                          ],
+                          "startTime": "2026-12-04T04:27:04.949Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/qa-runs/SCRUM-13/executions/2026-12-04_09-56-00/traces/regression/ui-bookings-Bookings-Valid-ca419--booking-shows-confirmation-chromium/test-failed-1.png"
+                            },
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/qa-runs/SCRUM-13/executions/2026-12-04_09-56-00/traces/regression/ui-bookings-Bookings-Valid-ca419--booking-shows-confirmation-chromium/test-failed-2.png"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/qa-runs/SCRUM-13/executions/2026-12-04_09-56-00/traces/regression/ui-bookings-Bookings-Valid-ca419--booking-shows-confirmation-chromium/error-context.md"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/qa-runs/SCRUM-13/executions/2026-12-04_09-56-00/traces/regression/ui-bookings-Bookings-Valid-ca419--booking-shows-confirmation-chromium/trace.zip"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-3b2de49ff109e29ac327",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 175,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM9-009 Confirming the cancellation shows a success message",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-9",
+                    "exclusive",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 10013,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /bookings.",
+                              "duration": 5161
+                            },
+                            {
+                              "title": "2. Click \"Cancel Booking\" on the 3-ticket booking card.",
+                              "duration": 37
+                            },
+                            {
+                              "title": "3. Click \"Yes, cancel it\".",
+                              "duration": 395
+                            },
+                            {
+                              "title": "4. Read the toast right after the click.",
+                              "duration": 206
+                            }
+                          ],
+                          "startTime": "2026-12-04T04:27:51.732Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-e785c55ea0405edcd5a1",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 455,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ui/events.spec.ts",
+      "file": "ui/events.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Events",
+          "file": "ui/events.spec.ts",
+          "line": 83,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Valid scenarios",
+              "file": "ui/events.spec.ts",
+              "line": 84,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-EVENTHUB-004 Valid event is created and listed with seats 20/20",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-7",
+                    "exclusive",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 6091,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/events.",
+                              "duration": 2401
+                            },
+                            {
+                              "title": "2. Fill Title (unique), Category Workshop, City Pune, Venue, a future Event Date & Time, Price and Total Seats 20.",
+                              "duration": 116
+                            },
+                            {
+                              "title": "3. Click \"+ Add Event\" and check the message right away (toasts close after 4.5 s).",
+                              "duration": 404
+                            },
+                            {
+                              "title": "4. Find the new event in the All Events table.",
+                              "duration": 123
+                            }
+                          ],
+                          "startTime": "2026-12-04T04:28:05.515Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-e450a7666f580151813f",
+                  "file": "ui/events.spec.ts",
+                  "line": 112,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM10-002 Saving a changed price shows \"Event updated!\"",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-10",
+                    "exclusive",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 6315,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/events and click \"Edit\" on the unique-title row.",
+                              "duration": 2552
+                            },
+                            {
+                              "title": "2. Change the price to a new value (keep the future date).",
+                              "duration": 19
+                            },
+                            {
+                              "title": "3. Save the form.",
+                              "duration": 461
+                            },
+                            {
+                              "title": "4. Read the toast right after saving (toasts close after 4.5 s).",
+                              "duration": 337
+                            }
+                          ],
+                          "startTime": "2026-12-04T04:28:11.614Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-0673d878e4c7f4262d10",
+                  "file": "ui/events.spec.ts",
+                  "line": 300,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM10-007 Confirming the delete shows \"Event deleted\"",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-10",
+                    "exclusive",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 6883,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/events and click \"Delete\" on the unique-title row.",
+                              "duration": 2734
+                            },
+                            {
+                              "title": "2. Confirm the delete.",
+                              "duration": 327
+                            },
+                            {
+                              "title": "3. Read the toast right after confirming (toasts close after 4.5 s).",
+                              "duration": 835
+                            }
+                          ],
+                          "startTime": "2026-12-04T04:28:17.938Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-d6e137eaebf83ccdfd71",
+                  "file": "ui/events.spec.ts",
+                  "line": 414,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ui/login.spec.ts",
+      "file": "ui/login.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Login",
+          "file": "ui/login.spec.ts",
+          "line": 11,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Valid scenarios",
+              "file": "ui/login.spec.ts",
+              "line": 12,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-EVENTHUB-006 Sign-in with the new account lands on the home page",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-6",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 5036,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Register a new account (as in TC-EVENTHUB-005).",
+                              "duration": 2882
+                            },
+                            {
+                              "title": "2. Open `/login`, enter the email and password, click \"Sign In\".",
+                              "duration": 1012
+                            }
+                          ],
+                          "startTime": "2026-12-04T04:28:24.835Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "25217b8bb4316ea872c4-68bf731881c41bfc52a9",
+                  "file": "ui/login.spec.ts",
+                  "line": 14,
+                  "column": 5
+                },
+                {
+                  "title": "TC-EVENTHUB-012 Logout ends the session and /bookings redirects to /login",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-6",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 6134,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Register and sign in with a new account.",
+                              "duration": 5267
+                            },
+                            {
+                              "title": "2. Click \"Logout\".",
+                              "duration": 68
+                            },
+                            {
+                              "title": "3. Open `/bookings`.",
+                              "duration": 250
+                            }
+                          ],
+                          "startTime": "2026-12-04T04:28:29.882Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "25217b8bb4316ea872c4-5a0893b5a7a9ae4c526e",
+                  "file": "ui/login.spec.ts",
+                  "line": 54,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-04T04:27:01.600Z",
+    "duration": 94497.974,
+    "expected": 8,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

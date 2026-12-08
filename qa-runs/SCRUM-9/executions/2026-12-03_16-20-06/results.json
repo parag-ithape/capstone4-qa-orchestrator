@@ -1,0 +1,947 @@
+{
+  "config": {
+    "argv": [
+      "/home/paragithape/.nvm/versions/node/v24.12.0/bin/node",
+      "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/node_modules/.bin/playwright",
+      "test",
+      "--grep",
+      "@SCRUM-9\\b",
+      "--retries=0"
+    ],
+    "configFile": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/playwright.config.ts",
+    "rootDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "snapshotDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://eventhub.rahulshettyacademy.com",
+          "headless": true,
+          "actionTimeout": 15000,
+          "navigationTimeout": 30000,
+          "screenshot": "only-on-failure",
+          "video": "retain-on-failure",
+          "trace": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "playwright-report"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "test-results/junit.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "ui/bookings.spec.ts",
+      "file": "ui/bookings.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Bookings",
+          "file": "ui/bookings.spec.ts",
+          "line": 48,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Valid scenarios",
+              "file": "ui/bookings.spec.ts",
+              "line": 49,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-SCRUM9-001 My Bookings lists both bookings as cards",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-9",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 8486,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /bookings.",
+                              "duration": 6475
+                            },
+                            {
+                              "title": "2. Find the booking-card elements for the 1-ticket and the 3-ticket bookings.",
+                              "duration": 15
+                            },
+                            {
+                              "title": "3. Read the booking-id, the event and the total on each card.",
+                              "duration": 35
+                            }
+                          ],
+                          "startTime": "2026-12-03T10:57:09.431Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-522de20833fd2807b913",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 234,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM9-002 View Details opens the booking details page",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-9",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 5636,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /bookings.",
+                              "duration": 3058
+                            },
+                            {
+                              "title": "2. Click \"View Details\" on the booking card.",
+                              "duration": 56
+                            }
+                          ],
+                          "startTime": "2026-12-03T10:57:22.478Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-bc70bea7f772235050de",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 264,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM9-003 Booking details page shows all sections",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-9",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 5890,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /bookings/{id} through \"View Details\" on the booking card.",
+                              "duration": 3559
+                            },
+                            {
+                              "title": "2. Check the sections on the page.",
+                              "duration": 870
+                            }
+                          ],
+                          "startTime": "2026-12-03T10:57:28.125Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-6b6411728ad0177e787f",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 282,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM9-004 Total Paid equals price x tickets",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-9",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 5217,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open the booking details page of the 1-ticket booking and read \"Total Paid\" in Payment Summary.",
+                              "duration": 3220
+                            },
+                            {
+                              "title": "2. Open the booking details page of the 3-ticket booking and read \"Total Paid\" in Payment Summary.",
+                              "duration": 508
+                            },
+                            {
+                              "title": "3. Compare each value as a number with the event price x tickets.",
+                              "duration": 1
+                            }
+                          ],
+                          "startTime": "2026-12-03T10:57:34.023Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-57bc665378cfe931a22d",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 309,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM9-005 Refund check shows the checking message before the result",
+                  "ok": false,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-9",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 15191,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('refund-spinner')\nExpected: \u001b[32m\"Checking your refund eligibility...\"\u001b[39m\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('refund-spinner') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('refund-spinner')\u001b[22m\n\u001b[2m    12 × locator resolved to <div id=\"refund-spinner\" data-testid=\"refund-spinner\" class=\"flex items-center gap-3 text-sm text-gray-500\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Checking your refund eligibility…\"\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('refund-spinner')\nExpected: \u001b[32m\"Checking your refund eligibility...\"\u001b[39m\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('refund-spinner') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('refund-spinner')\u001b[22m\n\u001b[2m    12 × locator resolved to <div id=\"refund-spinner\" data-testid=\"refund-spinner\" class=\"flex items-center gap-3 text-sm text-gray-500\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Checking your refund eligibility…\"\u001b[22m\n\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:353:47\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:351:7",
+                            "location": {
+                              "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts",
+                              "column": 47,
+                              "line": 353
+                            },
+                            "snippet": " \u001b[90m 351 |\u001b[39m       \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'3. Right after the click, read the refund-spinner text.'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 352 |\u001b[39m         \u001b[90m// Expected: \"Checking your refund eligibility...\" is shown before the result appears.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 353 |\u001b[39m         \u001b[36mawait\u001b[39m expect(details\u001b[33m.\u001b[39mrefundSpinner())\u001b[33m.\u001b[39mtoHaveText(messages\u001b[33m.\u001b[39mpageText\u001b[33m.\u001b[39mbookingDetails\u001b[33m.\u001b[39mrefundChecking)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 354 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 355 |\u001b[39m\n \u001b[90m 356 |\u001b[39m       \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'4. Wait for refund-result to appear.'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts",
+                                "column": 47,
+                                "line": 353
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('refund-spinner')\nExpected: \u001b[32m\"Checking your refund eligibility...\"\u001b[39m\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('refund-spinner') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('refund-spinner')\u001b[22m\n\u001b[2m    12 × locator resolved to <div id=\"refund-spinner\" data-testid=\"refund-spinner\" class=\"flex items-center gap-3 text-sm text-gray-500\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Checking your refund eligibility…\"\u001b[22m\n\n\n  351 |       await test.step('3. Right after the click, read the refund-spinner text.', async () => {\n  352 |         // Expected: \"Checking your refund eligibility...\" is shown before the result appears.\n> 353 |         await expect(details.refundSpinner()).toHaveText(messages.pageText.bookingDetails.refundChecking);\n      |                                               ^\n  354 |       });\n  355 |\n  356 |       await test.step('4. Wait for refund-result to appear.', async () => {\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:353:47\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:351:7"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open the booking details page.",
+                              "duration": 2670
+                            },
+                            {
+                              "title": "2. Click \"Check eligibility for refund?\".",
+                              "duration": 56
+                            },
+                            {
+                              "title": "3. Right after the click, read the refund-spinner text.",
+                              "duration": 10008,
+                              "error": {
+                                "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('refund-spinner')\nExpected: \u001b[32m\"Checking your refund eligibility...\"\u001b[39m\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('refund-spinner') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('refund-spinner')\u001b[22m\n\u001b[2m    12 × locator resolved to <div id=\"refund-spinner\" data-testid=\"refund-spinner\" class=\"flex items-center gap-3 text-sm text-gray-500\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Checking your refund eligibility…\"\u001b[22m\n",
+                                "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('refund-spinner')\nExpected: \u001b[32m\"Checking your refund eligibility...\"\u001b[39m\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('refund-spinner') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('refund-spinner')\u001b[22m\n\u001b[2m    12 × locator resolved to <div id=\"refund-spinner\" data-testid=\"refund-spinner\" class=\"flex items-center gap-3 text-sm text-gray-500\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Checking your refund eligibility…\"\u001b[22m\n\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:353:47\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:351:7",
+                                "location": {
+                                  "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts",
+                                  "column": 47,
+                                  "line": 353
+                                },
+                                "snippet": " \u001b[90m 351 |\u001b[39m       \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'3. Right after the click, read the refund-spinner text.'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 352 |\u001b[39m         \u001b[90m// Expected: \"Checking your refund eligibility...\" is shown before the result appears.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 353 |\u001b[39m         \u001b[36mawait\u001b[39m expect(details\u001b[33m.\u001b[39mrefundSpinner())\u001b[33m.\u001b[39mtoHaveText(messages\u001b[33m.\u001b[39mpageText\u001b[33m.\u001b[39mbookingDetails\u001b[33m.\u001b[39mrefundChecking)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 354 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 355 |\u001b[39m\n \u001b[90m 356 |\u001b[39m       \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'4. Wait for refund-result to appear.'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {"
+                              }
+                            }
+                          ],
+                          "startTime": "2026-12-03T10:57:39.250Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-bookings-Bookings-Valid-78be0-g-message-before-the-result-chromium/test-failed-1.png"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-bookings-Bookings-Valid-78be0-g-message-before-the-result-chromium/error-context.md"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-bookings-Bookings-Valid-78be0-g-message-before-the-result-chromium/trace.zip"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts",
+                            "column": 47,
+                            "line": 353
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-b3943754c8a0cfbb7705",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 338,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM9-006 1-ticket booking is eligible for refund",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-9",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 10546,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open the booking details page of the 1-ticket booking.",
+                              "duration": 3432
+                            },
+                            {
+                              "title": "2. Click \"Check eligibility for refund?\".",
+                              "duration": 31
+                            },
+                            {
+                              "title": "3. Wait for the result.",
+                              "duration": 4350
+                            }
+                          ],
+                          "startTime": "2026-12-03T10:57:54.961Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-020bdfe7474f68f64517",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 364,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM9-007 3-ticket booking is not eligible for refund",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-9",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 11486,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open the booking details page of the 3-ticket booking.",
+                              "duration": 3285
+                            },
+                            {
+                              "title": "2. Click \"Check eligibility for refund?\".",
+                              "duration": 33
+                            },
+                            {
+                              "title": "3. Wait for the result.",
+                              "duration": 4351
+                            }
+                          ],
+                          "startTime": "2026-12-03T10:58:11.153Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-d978eba4fd190ac13054",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 384,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM9-008 Cancel Booking asks for confirmation",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-9",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 4314,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /bookings.",
+                              "duration": 2499
+                            },
+                            {
+                              "title": "2. Click \"Cancel Booking\" on the 3-ticket booking card.",
+                              "duration": 35
+                            }
+                          ],
+                          "startTime": "2026-12-03T10:58:22.647Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-b62be793af886760b2fe",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 404,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM9-009 Confirming the cancellation shows a success message",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-9",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 4578,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /bookings.",
+                              "duration": 2681
+                            },
+                            {
+                              "title": "2. Click \"Cancel Booking\" on the 3-ticket booking card.",
+                              "duration": 81
+                            },
+                            {
+                              "title": "3. Click \"Yes, cancel it\".",
+                              "duration": 338
+                            },
+                            {
+                              "title": "4. Read the toast right after the click.",
+                              "duration": 215
+                            }
+                          ],
+                          "startTime": "2026-12-03T10:58:26.970Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-e785c55ea0405edcd5a1",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 423,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM9-010 Cancelled booking is no longer listed in My Bookings",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-9",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 5648,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /bookings.",
+                              "duration": 3102
+                            },
+                            {
+                              "title": "2. Cancel the 3-ticket booking with \"Cancel Booking\" and \"Yes, cancel it\".",
+                              "duration": 509
+                            },
+                            {
+                              "title": "3. Check the booking cards on /bookings.",
+                              "duration": 309
+                            }
+                          ],
+                          "startTime": "2026-12-03T10:58:31.565Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-031b6972434f9a55b29f",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 447,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM9-011 Available seats go back up by 3 after cancelling",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-9",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 4962,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /events/{id} and note the available seats.",
+                              "duration": 2284
+                            },
+                            {
+                              "title": "2. Open /bookings and cancel the 3-ticket booking with \"Cancel Booking\" and \"Yes, cancel it\".",
+                              "duration": 884
+                            },
+                            {
+                              "title": "3. Open /events/{id} again and read the available seats.",
+                              "duration": 378
+                            }
+                          ],
+                          "startTime": "2026-12-03T10:58:37.222Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-6065d5a0a15127644047",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 471,
+                  "column": 5
+                }
+              ]
+            },
+            {
+              "title": "Invalid scenarios",
+              "file": "ui/bookings.spec.ts",
+              "line": 498,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-SCRUM9-012 Cancelled booking URL shows Booking not found",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-9",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 5674,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Note the booking ID of the 3-ticket booking.",
+                              "duration": 2389
+                            },
+                            {
+                              "title": "2. Cancel the booking from /bookings with \"Cancel Booking\" and \"Yes, cancel it\".",
+                              "duration": 368
+                            },
+                            {
+                              "title": "3. Open /bookings/{id} with the noted ID.",
+                              "duration": 1667
+                            }
+                          ],
+                          "startTime": "2026-12-03T10:58:42.192Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-ff42279841c037387eaf",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 543,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM9-013 Back to My Bookings returns to the list",
+                  "ok": false,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-9",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 23607,
+                          "error": {
+                            "message": "TimeoutError: locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByText(/Back to My Bookings/)\u001b[22m\n",
+                            "stack": "TimeoutError: locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByText(/Back to My Bookings/)\u001b[22m\n\n    at BookingDetailsPage.backToBookings (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BookingDetailsPage.ts:50:35)\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:586:23\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:585:7",
+                            "location": {
+                              "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BookingDetailsPage.ts",
+                              "column": 35,
+                              "line": 50
+                            },
+                            "snippet": "\u001b[90m   at \u001b[39m../pages/BookingDetailsPage.ts:50\n\n \u001b[90m 48 |\u001b[39m\n \u001b[90m 49 |\u001b[39m   \u001b[36masync\u001b[39m backToBookings()\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[36mvoid\u001b[39m\u001b[33m>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 50 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mbackToMyBookings()\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 51 |\u001b[39m   }\n \u001b[90m 52 |\u001b[39m }\n \u001b[90m 53 |\u001b[39m"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BookingDetailsPage.ts",
+                                "column": 35,
+                                "line": 50
+                              },
+                              "message": "TimeoutError: locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByText(/Back to My Bookings/)\u001b[22m\n\n\n   at ../pages/BookingDetailsPage.ts:50\n\n  48 |\n  49 |   async backToBookings(): Promise<void> {\n> 50 |     await this.backToMyBookings().click();\n     |                                   ^\n  51 |   }\n  52 | }\n  53 |\n    at BookingDetailsPage.backToBookings (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BookingDetailsPage.ts:50:35)\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:586:23\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:585:7"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Cancel the 3-ticket booking and open its /bookings/{id} URL (\"Booking not found\" is shown).",
+                              "duration": 6712
+                            },
+                            {
+                              "title": "2. Click \"<- Back to My Bookings\".",
+                              "duration": 15006,
+                              "error": {
+                                "message": "TimeoutError: locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByText(/Back to My Bookings/)\u001b[22m\n",
+                                "stack": "TimeoutError: locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByText(/Back to My Bookings/)\u001b[22m\n\n    at BookingDetailsPage.backToBookings (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BookingDetailsPage.ts:50:35)\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:586:23\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:585:7",
+                                "location": {
+                                  "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BookingDetailsPage.ts",
+                                  "column": 35,
+                                  "line": 50
+                                },
+                                "snippet": "\u001b[90m   at \u001b[39m../pages/BookingDetailsPage.ts:50\n\n \u001b[90m 48 |\u001b[39m\n \u001b[90m 49 |\u001b[39m   \u001b[36masync\u001b[39m backToBookings()\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[36mvoid\u001b[39m\u001b[33m>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 50 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mbackToMyBookings()\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 51 |\u001b[39m   }\n \u001b[90m 52 |\u001b[39m }\n \u001b[90m 53 |\u001b[39m"
+                              }
+                            }
+                          ],
+                          "startTime": "2026-12-03T10:58:47.873Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-bookings-Bookings-Inval-49018-ookings-returns-to-the-list-chromium/test-failed-1.png"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-bookings-Bookings-Inval-49018-ookings-returns-to-the-list-chromium/error-context.md"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-bookings-Bookings-Inval-49018-ookings-returns-to-the-list-chromium/trace.zip"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BookingDetailsPage.ts",
+                            "column": 35,
+                            "line": 50
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-34b9e0d9cd708d7c9f29",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 570,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-03T10:57:08.786Z",
+    "duration": 122850.33899999999,
+    "expected": 11,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,819 @@
+{
+  "config": {
+    "argv": [
+      "/home/paragithape/.nvm/versions/node/v24.12.0/bin/node",
+      "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/node_modules/.bin/playwright",
+      "test",
+      "--grep",
+      "@SCRUM-6\\b",
+      "--retries=0",
+      "--reporter=list,json",
+      "--output=qa-runs/SCRUM-6/executions/2026-11-30_12-07-21/traces/rerun"
+    ],
+    "configFile": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/playwright.config.ts",
+    "rootDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/qa-runs/SCRUM-6/executions/2026-11-30_12-07-21/traces/rerun",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/qa-runs/SCRUM-6/executions/2026-11-30_12-07-21/traces/rerun",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "snapshotDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://eventhub.rahulshettyacademy.com",
+          "headless": true,
+          "actionTimeout": 15000,
+          "navigationTimeout": 30000,
+          "screenshot": "only-on-failure",
+          "video": "retain-on-failure",
+          "trace": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "ui/login.spec.ts",
+      "file": "ui/login.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Login",
+          "file": "ui/login.spec.ts",
+          "line": 11,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Valid scenarios",
+              "file": "ui/login.spec.ts",
+              "line": 12,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-EVENTHUB-006 Sign-in with the new account lands on the home page",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-6"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 6170,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Register a new account (as in TC-EVENTHUB-005).",
+                              "duration": 3744
+                            },
+                            {
+                              "title": "2. Open `/login`, enter the email and password, click \"Sign In\".",
+                              "duration": 1252
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:16:13.990Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "25217b8bb4316ea872c4-68bf731881c41bfc52a9",
+                  "file": "ui/login.spec.ts",
+                  "line": 14,
+                  "column": 5
+                },
+                {
+                  "title": "TC-EVENTHUB-009 Reloading keeps the user signed in",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-6"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 8787,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Register and sign in with a new account.",
+                              "duration": 7627
+                            },
+                            {
+                              "title": "2. Reload the page.",
+                              "duration": 677
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:16:20.279Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "25217b8bb4316ea872c4-0e635d3a87f06760fbdc",
+                  "file": "ui/login.spec.ts",
+                  "line": 36,
+                  "column": 5
+                },
+                {
+                  "title": "TC-EVENTHUB-012 Logout ends the session and /bookings redirects to /login",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-6"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 6289,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Register and sign in with a new account.",
+                              "duration": 5490
+                            },
+                            {
+                              "title": "2. Click \"Logout\".",
+                              "duration": 70
+                            },
+                            {
+                              "title": "3. Open `/bookings`.",
+                              "duration": 164
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:16:29.079Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "25217b8bb4316ea872c4-5a0893b5a7a9ae4c526e",
+                  "file": "ui/login.spec.ts",
+                  "line": 54,
+                  "column": 5
+                }
+              ]
+            },
+            {
+              "title": "Invalid scenarios",
+              "file": "ui/login.spec.ts",
+              "line": 75,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-EVENTHUB-001 Signed-out user opening the app is redirected to /login",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-6"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 2388,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. With no session, open the app root `/`.",
+                              "duration": 1739
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:16:35.381Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "25217b8bb4316ea872c4-c9abd4b7b4def51103c9",
+                  "file": "ui/login.spec.ts",
+                  "line": 77,
+                  "column": 5
+                },
+                {
+                  "title": "TC-EVENTHUB-010 Wrong password shows an error and stays on /login",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-6"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 5415,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Register a new account.",
+                              "duration": 3156
+                            },
+                            {
+                              "title": "2. Open `/login`, enter that email with password `Wrong@12345`, click \"Sign In\".",
+                              "duration": 1602
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:16:37.777Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "25217b8bb4316ea872c4-5efe2d5ecec4ab5034d6",
+                  "file": "ui/login.spec.ts",
+                  "line": 87,
+                  "column": 5
+                },
+                {
+                  "title": "TC-EVENTHUB-011 Badly formatted email shows \"Enter a valid email\"",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-6"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 2121,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open `/login`.",
+                              "duration": 1634
+                            },
+                            {
+                              "title": "2. Enter Email `not-an-email` and Password `Test@12345`, click \"Sign In\".",
+                              "duration": 84
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:16:43.202Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "25217b8bb4316ea872c4-4ae73a381b946da5cc1a",
+                  "file": "ui/login.spec.ts",
+                  "line": 107,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ui/navigation.spec.ts",
+      "file": "ui/navigation.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Navigation",
+          "file": "ui/navigation.spec.ts",
+          "line": 8,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Valid scenarios",
+              "file": "ui/navigation.spec.ts",
+              "line": 9,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-EVENTHUB-007 Signed-in nav shows all main links",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-6"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 4992,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Register and sign in with a new account.",
+                              "duration": 4615
+                            },
+                            {
+                              "title": "2. Look at the navigation bar on the home page.",
+                              "duration": 20
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:16:45.339Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "3bc7c99879a28a84ea3e-23e72353ebf960469c37",
+                  "file": "ui/navigation.spec.ts",
+                  "line": 11,
+                  "column": 5
+                },
+                {
+                  "title": "TC-EVENTHUB-008 Admin menu shows Manage Events and Manage Bookings",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-6"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 5138,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Register and sign in with a new account.",
+                              "duration": 4744
+                            },
+                            {
+                              "title": "2. Click \"Admin\" in the nav.",
+                              "duration": 76
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:16:50.340Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "3bc7c99879a28a84ea3e-d3e4911a0f712dacfb1c",
+                  "file": "ui/navigation.spec.ts",
+                  "line": 32,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ui/register.spec.ts",
+      "file": "ui/register.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Register",
+          "file": "ui/register.spec.ts",
+          "line": 9,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Valid scenarios",
+              "file": "ui/register.spec.ts",
+              "line": 10,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-EVENTHUB-002 Register link opens \"Create your account\"",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-6"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 2992,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open `/login`.",
+                              "duration": 1867
+                            },
+                            {
+                              "title": "2. Click the \"Register\" link.",
+                              "duration": 36
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:16:55.491Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "fdce780b8cd90d8dc826-975a6939018f919a5632",
+                  "file": "ui/register.spec.ts",
+                  "line": 12,
+                  "column": 5
+                },
+                {
+                  "title": "TC-EVENTHUB-005 Valid details create the account",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-6"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 5259,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open `/register`.",
+                              "duration": 1718
+                            },
+                            {
+                              "title": "2. Enter a unique email qa+<timestamp>@test.com.",
+                              "duration": 16
+                            },
+                            {
+                              "title": "3. Enter Password `Test@12345` and Confirm Password `Test@12345`.",
+                              "duration": 32
+                            },
+                            {
+                              "title": "4. Click \"Create Account\".",
+                              "duration": 1068
+                            },
+                            {
+                              "title": "5. Sign in on `/login` with the same email and password.",
+                              "duration": 1269
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:16:58.492Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "fdce780b8cd90d8dc826-77c5aacb188a8b77c5dc",
+                  "file": "ui/register.spec.ts",
+                  "line": 30,
+                  "column": 5
+                }
+              ]
+            },
+            {
+              "title": "Invalid scenarios",
+              "file": "ui/register.spec.ts",
+              "line": 65,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-EVENTHUB-003 Weak password shows the password requirements error",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-6"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 3047,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open `/register`.",
+                              "duration": 2653
+                            },
+                            {
+                              "title": "2. Enter a unique email qa+<timestamp>@test.com.",
+                              "duration": 15
+                            },
+                            {
+                              "title": "3. Enter Password `abc` and Confirm Password `abc`.",
+                              "duration": 23
+                            },
+                            {
+                              "title": "4. Click \"Create Account\".",
+                              "duration": 48
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:17:03.760Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "fdce780b8cd90d8dc826-9641a9904a4bb958e6cb",
+                  "file": "ui/register.spec.ts",
+                  "line": 67,
+                  "column": 5
+                },
+                {
+                  "title": "TC-EVENTHUB-004 Mismatched Confirm Password shows \"Passwords do not match\"",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-6"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 3182,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open `/register`.",
+                              "duration": 2785
+                            },
+                            {
+                              "title": "2. Enter a unique email qa+<timestamp>@test.com.",
+                              "duration": 18
+                            },
+                            {
+                              "title": "3. Enter Password `Test@12345` and Confirm Password `Test@99999`.",
+                              "duration": 34
+                            },
+                            {
+                              "title": "4. Click \"Create Account\".",
+                              "duration": 45
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:17:06.815Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "fdce780b8cd90d8dc826-c9b7ac015fb5d1ae5e40",
+                  "file": "ui/register.spec.ts",
+                  "line": 92,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-03T11:16:13.576Z",
+    "duration": 56519.746,
+    "expected": 12,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

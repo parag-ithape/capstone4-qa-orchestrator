@@ -1,0 +1,41 @@
+{
+  "key": "GUARD-BUDGET",
+  "type": "execution",
+  "started": "2026-11-30T13:47:22.932Z",
+  "by": "paragithape",
+  "phases": {
+    "automation": {
+      "start": "2026-12-03T16:48:16.323Z",
+      "end": "2026-12-03T16:53:16.529Z"
+    }
+  },
+  "baseUrl": "https://eventhub.rahulshettyacademy.com",
+  "analysis": "",
+  "playwright": "Version 1.65.1",
+  "browser": "chromium",
+  "test": true,
+  "tokens": {
+    "automation": {
+      "calls": 26,
+      "input": 54,
+      "cacheWrite": 60944,
+      "cacheRead": 6106507,
+      "output": 23407,
+      "total": 6190912,
+      "models": {
+        "opus-5-5": 23407
+      },
+      "cost": {
+        "input": 0.00021600000000000007,
+        "cacheWrite": 0.48755200000000004,
+        "cacheRead": 1.2213014,
+        "output": 0.46814,
+        "total": 2.1772094000000006
+      },
+      "costByModel": {
+        "opus-5-5": 2.1772094000000006
+      },
+      "unpriced": 0
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"time":"2026-12-04T04:59:54.731Z","phase":"none","tool":"Edit","file":"package.json","rule":"protected-file","reason":"package.json is changed only when a human asks; ask them to edit it (CLAUDE.md rule 9)."}

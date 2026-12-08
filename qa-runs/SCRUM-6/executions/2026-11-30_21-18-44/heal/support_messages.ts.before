@@ -1,0 +1,34 @@
+// Expected UI text, in one place. Copy each text exactly from qa-runs/<KEY>/analysis/<latest>/01-requirements.md
+// and add the REQ-ID it comes from. Never take a text from what the app shows.
+export const messages = {
+  register: {
+    heading: 'Create your account', // REQ-EVENTHUB-02
+    weakPassword: 'Password does not meet the requirements below', // REQ-EVENTHUB-03
+    passwordMismatch: 'Passwords do not match', // REQ-EVENTHUB-04
+  },
+  home: {
+    hero: 'Discover & Book Amazing Events', // REQ-EVENTHUB-06
+    featuredEvents: 'Featured Events', // REQ-EVENTHUB-06
+  },
+  login: {
+    invalidEmail: 'Enter a valid email', // REQ-EVENTHUB-11
+  },
+  // SCRUM-7 (REQ-IDs below are from qa-runs/SCRUM-7/analysis/<latest>/01-requirements.md)
+  adminEvents: {
+    formHeading: '+ New Event', // SCRUM-7 REQ-EVENTHUB-01
+    titleRequired: 'Title is required', // SCRUM-7 REQ-EVENTHUB-02
+    venueRequired: 'Venue is required', // SCRUM-7 REQ-EVENTHUB-02
+    cityRequired: 'City is required', // SCRUM-7 REQ-EVENTHUB-02
+    dateRequired: 'Event date is required', // SCRUM-7 REQ-EVENTHUB-02
+    futureDate: 'Must be a future date', // SCRUM-7 REQ-EVENTHUB-03
+    created: 'Event created!', // SCRUM-7 REQ-EVENTHUB-04
+    seatsFull: '20/20', // SCRUM-7 REQ-EVENTHUB-05
+  },
+  events: {
+    noEventsFound: 'No events found', // SCRUM-7 REQ-EVENTHUB-08
+  },
+  eventDetails: {
+    pricePerTicket: 'Price per ticket', // SCRUM-7 REQ-EVENTHUB-11
+    seatsFull: '20 / 20 seats', // SCRUM-7 REQ-EVENTHUB-11
+  },
+} as const;

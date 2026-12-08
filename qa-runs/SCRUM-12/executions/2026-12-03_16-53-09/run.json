@@ -1,0 +1,78 @@
+{
+  "key": "SCRUM-12",
+  "type": "execution",
+  "started": "2026-12-03T11:23:09.674Z",
+  "by": "paragithape",
+  "phases": {
+    "automation": {
+      "start": "2026-12-03T11:23:09.674Z",
+      "end": "2026-12-03T11:29:53.496Z"
+    }
+  },
+  "baseUrl": "https://eventhub.rahulshettyacademy.com",
+  "analysis": "2026-12-03_16-49-55",
+  "playwright": "Version 1.65.1",
+  "browser": "chromium",
+  "finished": "2026-12-03T11:31:03.168Z",
+  "result": {
+    "passed": 14,
+    "failed": 1,
+    "flaky": 0,
+    "skipped": 0
+  },
+  "tokens": {
+    "automation": {
+      "calls": 19,
+      "input": 40,
+      "cacheWrite": 34610,
+      "cacheRead": 1969028,
+      "output": 14511,
+      "total": 2018189,
+      "models": {
+        "opus-5-5": 14511
+      },
+      "cost": {
+        "input": 0.00016000000000000004,
+        "cacheWrite": 0.27688,
+        "cacheRead": 0.39380560000000014,
+        "output": 0.29022,
+        "total": 0.9610656
+      },
+      "costByModel": {
+        "opus-5-5": 0.9610656
+      },
+      "unpriced": 0
+    }
+  },
+  "orchestrator": {
+    "mode": "auto",
+    "note": "End-to-end run without human approval. Please check the outputs.",
+    "autoApproved": [
+      "03-run-results.md"
+    ]
+  },
+  "jira": {
+    "published": "2026-12-03T11:43:18.719Z",
+    "story": "SCRUM-12",
+    "commentId": "10000",
+    "attachments": [
+      {
+        "id": "10000",
+        "file": "SCRUM-12.xlsx"
+      },
+      {
+        "id": "10001",
+        "file": "summary.html"
+      }
+    ],
+    "bugs": [
+      {
+        "key": "SCRUM-21",
+        "test": "TC-SCRUM-12-007",
+        "type": "Task (label bug)",
+        "link": "Relates"
+      }
+    ],
+    "confirmedBy": "user"
+  }
+}

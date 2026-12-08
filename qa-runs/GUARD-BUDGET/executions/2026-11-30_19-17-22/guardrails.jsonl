@@ -1,0 +1,150 @@
+{"time":"2026-11-30T13:48:10.657Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 87.1M of 1k tokens"}
+{"time":"2026-11-30T13:48:10.706Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 87.1M of 1k tokens"}
+{"time":"2026-11-30T13:48:10.745Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 87.1M of 1k tokens"}
+{"time":"2026-11-30T13:48:10.786Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 87.1M of 1k tokens"}
+{"time":"2026-11-30T13:48:10.858Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 87.1M of 1k tokens"}
+{"time":"2026-11-30T13:48:10.936Z","phase":"automation","tool":"Edit","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 5 of 1 minutes"}
+{"time":"2026-11-30T13:48:20.759Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 87.2M of 1k tokens"}
+{"time":"2026-11-30T13:48:20.808Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 87.2M of 1k tokens"}
+{"time":"2026-11-30T13:48:20.980Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 87.2M of 1k tokens"}
+{"time":"2026-11-30T13:48:21.026Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 87.2M of 1k tokens"}
+{"time":"2026-11-30T13:48:21.096Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 87.2M of 1k tokens"}
+{"time":"2026-11-30T13:48:21.174Z","phase":"automation","tool":"Edit","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 5 of 1 minutes"}
+{"time":"2026-11-30T13:48:37.381Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 87.3M of 1k tokens"}
+{"time":"2026-11-30T13:48:37.428Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 87.3M of 1k tokens"}
+{"time":"2026-11-30T13:48:37.593Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 87.3M of 1k tokens"}
+{"time":"2026-11-30T13:48:37.639Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 87.3M of 1k tokens"}
+{"time":"2026-11-30T13:48:37.709Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 87.3M of 1k tokens"}
+{"time":"2026-11-30T13:48:37.791Z","phase":"automation","tool":"Edit","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 5 of 1 minutes"}
+{"time":"2026-11-30T14:00:33.228Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 10.9M of 1k effective tokens (raw 89.3M, cache reads counted at 0.1)"}
+{"time":"2026-11-30T14:00:33.330Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 10.9M of 1k effective tokens (raw 89.3M, cache reads counted at 0.1)"}
+{"time":"2026-11-30T14:00:33.670Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 10.9M of 1k effective tokens (raw 89.3M, cache reads counted at 0.1)"}
+{"time":"2026-11-30T14:00:33.763Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 10.9M of 1k effective tokens (raw 89.3M, cache reads counted at 0.1)"}
+{"time":"2026-11-30T14:00:33.907Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 10.9M of 1k effective tokens (raw 89.3M, cache reads counted at 0.1)"}
+{"time":"2026-11-30T14:00:34.069Z","phase":"automation","tool":"Edit","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 5 of 1 minutes"}
+{"time":"2026-11-30T14:31:29.264Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 11M of 1k effective tokens (raw 90.2M, cache reads counted at 0.1)"}
+{"time":"2026-11-30T14:31:29.363Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 11M of 1k effective tokens (raw 90.2M, cache reads counted at 0.1)"}
+{"time":"2026-11-30T14:31:29.696Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 11M of 1k effective tokens (raw 90.2M, cache reads counted at 0.1)"}
+{"time":"2026-11-30T14:31:29.789Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 11M of 1k effective tokens (raw 90.2M, cache reads counted at 0.1)"}
+{"time":"2026-11-30T14:31:29.936Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 11M of 1k effective tokens (raw 90.2M, cache reads counted at 0.1)"}
+{"time":"2026-11-30T14:31:30.100Z","phase":"automation","tool":"Edit","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 5 of 1 minutes"}
+{"time":"2026-11-30T14:40:21.282Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 11.3M of 1k effective tokens (raw 92.4M, cache reads counted at 0.1)"}
+{"time":"2026-11-30T14:40:21.380Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 11.3M of 1k effective tokens (raw 92.4M, cache reads counted at 0.1)"}
+{"time":"2026-11-30T14:40:21.722Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 11.3M of 1k effective tokens (raw 92.4M, cache reads counted at 0.1)"}
+{"time":"2026-11-30T14:40:21.820Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 11.3M of 1k effective tokens (raw 92.4M, cache reads counted at 0.1)"}
+{"time":"2026-11-30T14:40:21.967Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 11.3M of 1k effective tokens (raw 92.4M, cache reads counted at 0.1)"}
+{"time":"2026-11-30T14:40:22.133Z","phase":"automation","tool":"Edit","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 5 of 1 minutes"}
+{"time":"2026-11-30T16:14:31.020Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 12.8M of 1k effective tokens (raw 104.2M, cache reads counted at 0.1)"}
+{"time":"2026-11-30T16:14:31.120Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 12.8M of 1k effective tokens (raw 104.2M, cache reads counted at 0.1)"}
+{"time":"2026-11-30T16:14:31.504Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 12.8M of 1k effective tokens (raw 104.2M, cache reads counted at 0.1)"}
+{"time":"2026-11-30T16:14:31.603Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 12.8M of 1k effective tokens (raw 104.2M, cache reads counted at 0.1)"}
+{"time":"2026-11-30T16:14:31.760Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 12.8M of 1k effective tokens (raw 104.2M, cache reads counted at 0.1)"}
+{"time":"2026-11-30T16:14:31.927Z","phase":"automation","tool":"Edit","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 5 of 1 minutes"}
+{"time":"2026-11-30T16:15:00.121Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 12.8M of 1k effective tokens (raw 104.7M, cache reads counted at 0.1)"}
+{"time":"2026-11-30T16:15:00.211Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 12.8M of 1k effective tokens (raw 104.7M, cache reads counted at 0.1)"}
+{"time":"2026-11-30T16:15:00.578Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 12.8M of 1k effective tokens (raw 104.7M, cache reads counted at 0.1)"}
+{"time":"2026-11-30T16:15:00.670Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 12.8M of 1k effective tokens (raw 104.7M, cache reads counted at 0.1)"}
+{"time":"2026-11-30T16:15:00.814Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 12.8M of 1k effective tokens (raw 104.7M, cache reads counted at 0.1)"}
+{"time":"2026-11-30T16:15:00.972Z","phase":"automation","tool":"Edit","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 5 of 1 minutes"}
+{"time":"2026-12-01T04:19:45.167Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 15.4M of 1k effective tokens (raw 124.9M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T04:19:45.217Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 15.4M of 1k effective tokens (raw 124.9M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T04:19:45.449Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 15.4M of 1k effective tokens (raw 124.9M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T04:19:45.500Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 15.4M of 1k effective tokens (raw 124.9M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T04:19:45.580Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 15.4M of 1k effective tokens (raw 124.9M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T04:19:45.664Z","phase":"automation","tool":"Edit","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 5 of 1 minutes"}
+{"time":"2026-12-01T04:25:15.085Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 15.8M of 1k effective tokens (raw 128.2M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T04:25:15.136Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 15.8M of 1k effective tokens (raw 128.2M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T04:25:15.391Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 15.8M of 1k effective tokens (raw 128.2M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T04:25:15.441Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 15.8M of 1k effective tokens (raw 128.2M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T04:25:15.524Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 15.8M of 1k effective tokens (raw 128.2M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T04:25:15.612Z","phase":"automation","tool":"Edit","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 5 of 1 minutes"}
+{"time":"2026-12-01T04:59:35.861Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 15.9M of 1k effective tokens (raw 129.3M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T04:59:35.906Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 15.9M of 1k effective tokens (raw 129.3M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T04:59:36.131Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 15.9M of 1k effective tokens (raw 129.3M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T04:59:36.175Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 15.9M of 1k effective tokens (raw 129.3M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T04:59:36.251Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 15.9M of 1k effective tokens (raw 129.3M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T04:59:36.335Z","phase":"automation","tool":"Edit","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 5 of 1 minutes"}
+{"time":"2026-12-01T04:59:39.832Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 15.9M of 1k effective tokens (raw 129.3M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T04:59:39.884Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 15.9M of 1k effective tokens (raw 129.3M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T04:59:40.112Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 15.9M of 1k effective tokens (raw 129.3M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T04:59:40.158Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 15.9M of 1k effective tokens (raw 129.3M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T04:59:40.232Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 15.9M of 1k effective tokens (raw 129.3M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T04:59:40.314Z","phase":"automation","tool":"Edit","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 5 of 1 minutes"}
+{"time":"2026-12-01T14:37:16.144Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16M of 1k effective tokens (raw 130.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T14:37:16.239Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16M of 1k effective tokens (raw 130.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T14:37:16.685Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16M of 1k effective tokens (raw 130.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T14:37:16.777Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16M of 1k effective tokens (raw 130.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T14:37:16.938Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16M of 1k effective tokens (raw 130.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T14:37:17.109Z","phase":"automation","tool":"Edit","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 5 of 1 minutes"}
+{"time":"2026-12-01T14:41:37.676Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16M of 1k effective tokens (raw 130.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T14:41:37.773Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16M of 1k effective tokens (raw 130.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T14:41:38.225Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16M of 1k effective tokens (raw 130.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T14:41:38.327Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16M of 1k effective tokens (raw 130.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T14:41:38.485Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16M of 1k effective tokens (raw 130.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T14:41:38.660Z","phase":"automation","tool":"Edit","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 5 of 1 minutes"}
+{"time":"2026-12-01T14:42:00.020Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16M of 1k effective tokens (raw 130.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T14:42:00.122Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16M of 1k effective tokens (raw 130.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T14:42:00.578Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16M of 1k effective tokens (raw 130.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T14:42:00.670Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16M of 1k effective tokens (raw 130.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T14:42:00.822Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16M of 1k effective tokens (raw 130.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T14:42:00.996Z","phase":"automation","tool":"Edit","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 5 of 1 minutes"}
+{"time":"2026-12-01T14:42:59.443Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16M of 1k effective tokens (raw 130.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T14:42:59.540Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16M of 1k effective tokens (raw 130.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T14:42:59.985Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16M of 1k effective tokens (raw 130.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T14:43:00.081Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16M of 1k effective tokens (raw 130.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T14:43:00.233Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16M of 1k effective tokens (raw 130.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-01T14:43:00.410Z","phase":"automation","tool":"Edit","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 5 of 1 minutes"}
+{"time":"2026-12-02T14:19:58.574Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16M of 1k effective tokens (raw 130.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-02T14:19:58.620Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16M of 1k effective tokens (raw 130.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-02T14:19:58.847Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16M of 1k effective tokens (raw 130.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-02T14:19:58.892Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16M of 1k effective tokens (raw 130.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-02T14:19:58.969Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16M of 1k effective tokens (raw 130.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-02T14:19:59.055Z","phase":"automation","tool":"Edit","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 5 of 1 minutes"}
+{"time":"2026-12-02T17:21:06.913Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16.7M of 1k effective tokens (raw 135M, cache reads counted at 0.1)"}
+{"time":"2026-12-02T17:21:07.005Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16.7M of 1k effective tokens (raw 135M, cache reads counted at 0.1)"}
+{"time":"2026-12-02T17:21:07.504Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16.7M of 1k effective tokens (raw 135M, cache reads counted at 0.1)"}
+{"time":"2026-12-02T17:21:07.595Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16.7M of 1k effective tokens (raw 135M, cache reads counted at 0.1)"}
+{"time":"2026-12-02T17:21:07.741Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16.7M of 1k effective tokens (raw 135M, cache reads counted at 0.1)"}
+{"time":"2026-12-02T17:21:07.913Z","phase":"automation","tool":"Edit","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 5 of 1 minutes"}
+{"time":"2026-12-02T17:24:20.513Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16.7M of 1k effective tokens (raw 135M, cache reads counted at 0.1)"}
+{"time":"2026-12-02T17:24:20.606Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16.7M of 1k effective tokens (raw 135M, cache reads counted at 0.1)"}
+{"time":"2026-12-02T17:24:21.102Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16.7M of 1k effective tokens (raw 135M, cache reads counted at 0.1)"}
+{"time":"2026-12-02T17:24:21.198Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16.7M of 1k effective tokens (raw 135M, cache reads counted at 0.1)"}
+{"time":"2026-12-02T17:24:21.351Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16.7M of 1k effective tokens (raw 135M, cache reads counted at 0.1)"}
+{"time":"2026-12-02T17:24:21.522Z","phase":"automation","tool":"Edit","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 5 of 1 minutes"}
+{"time":"2026-12-02T17:24:29.000Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16.7M of 1k effective tokens (raw 135M, cache reads counted at 0.1)"}
+{"time":"2026-12-02T17:24:29.090Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16.7M of 1k effective tokens (raw 135M, cache reads counted at 0.1)"}
+{"time":"2026-12-02T17:24:29.580Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16.7M of 1k effective tokens (raw 135M, cache reads counted at 0.1)"}
+{"time":"2026-12-02T17:24:29.671Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16.7M of 1k effective tokens (raw 135M, cache reads counted at 0.1)"}
+{"time":"2026-12-02T17:24:29.832Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16.7M of 1k effective tokens (raw 135M, cache reads counted at 0.1)"}
+{"time":"2026-12-02T17:24:30.010Z","phase":"automation","tool":"Edit","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 5 of 1 minutes"}
+{"time":"2026-12-03T04:49:12.810Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16.8M of 1k effective tokens (raw 135.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-03T04:49:12.872Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16.8M of 1k effective tokens (raw 135.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-03T04:49:13.199Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16.8M of 1k effective tokens (raw 135.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-03T04:49:13.254Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16.8M of 1k effective tokens (raw 135.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-03T04:49:13.352Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16.8M of 1k effective tokens (raw 135.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-03T04:49:13.460Z","phase":"automation","tool":"Edit","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 5 of 1 minutes"}
+{"time":"2026-12-03T04:49:22.931Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16.8M of 1k effective tokens (raw 135.5M, cache reads counted at 0.1)"}
+{"time":"2026-12-03T04:49:22.993Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16.8M of 1k effective tokens (raw 135.5M, cache reads counted at 0.1)"}
+{"time":"2026-12-03T04:49:23.314Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16.8M of 1k effective tokens (raw 135.5M, cache reads counted at 0.1)"}
+{"time":"2026-12-03T04:49:23.374Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16.8M of 1k effective tokens (raw 135.5M, cache reads counted at 0.1)"}
+{"time":"2026-12-03T04:49:23.480Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 16.8M of 1k effective tokens (raw 135.5M, cache reads counted at 0.1)"}
+{"time":"2026-12-03T04:49:23.587Z","phase":"automation","tool":"Edit","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 5 of 1 minutes"}
+{"time":"2026-12-03T16:52:47.431Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 32.7M of 1k effective tokens (raw 262.1M, cache reads counted at 0.1)"}
+{"time":"2026-12-03T16:52:47.561Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 32.7M of 1k effective tokens (raw 262.1M, cache reads counted at 0.1)"}
+{"time":"2026-12-03T16:52:48.577Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 32.7M of 1k effective tokens (raw 262.1M, cache reads counted at 0.1)"}
+{"time":"2026-12-03T16:52:48.705Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 32.7M of 1k effective tokens (raw 262.1M, cache reads counted at 0.1)"}
+{"time":"2026-12-03T16:52:48.871Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 32.7M of 1k effective tokens (raw 262.1M, cache reads counted at 0.1)"}
+{"time":"2026-12-03T16:52:49.056Z","phase":"automation","tool":"Edit","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 5 of 1 minutes"}
+{"time":"2026-12-03T16:53:03.259Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 32.7M of 1k effective tokens (raw 262.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-03T16:53:03.379Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 32.7M of 1k effective tokens (raw 262.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-03T16:53:04.374Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 32.7M of 1k effective tokens (raw 262.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-03T16:53:04.490Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 32.7M of 1k effective tokens (raw 262.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-03T16:53:04.657Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 32.7M of 1k effective tokens (raw 262.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-03T16:53:04.854Z","phase":"automation","tool":"Edit","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 5 of 1 minutes"}
+{"time":"2026-12-03T16:53:14.804Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 32.7M of 1k effective tokens (raw 262.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-03T16:53:14.934Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 32.7M of 1k effective tokens (raw 262.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-03T16:53:15.942Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 32.7M of 1k effective tokens (raw 262.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-03T16:53:16.059Z","phase":"automation","tool":"Read","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 32.7M of 1k effective tokens (raw 262.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-03T16:53:16.216Z","phase":"automation","tool":"Bash","file":"","rule":"budget-tokens","reason":"BUDGET STOP: automation used 32.7M of 1k effective tokens (raw 262.4M, cache reads counted at 0.1)"}
+{"time":"2026-12-03T16:53:16.401Z","phase":"automation","tool":"Edit","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 5 of 1 minutes"}

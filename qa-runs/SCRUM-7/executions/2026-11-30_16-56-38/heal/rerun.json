@@ -1,0 +1,776 @@
+{
+  "config": {
+    "argv": [
+      "/home/paragithape/.nvm/versions/node/v24.12.0/bin/node",
+      "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/node_modules/.bin/playwright",
+      "test",
+      "--grep",
+      "@SCRUM-7\\b",
+      "--retries=0",
+      "--reporter=list,json",
+      "--output=qa-runs/SCRUM-7/executions/2026-11-30_16-56-38/traces/rerun"
+    ],
+    "configFile": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/playwright.config.ts",
+    "rootDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/qa-runs/SCRUM-7/executions/2026-11-30_16-56-38/traces/rerun",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/qa-runs/SCRUM-7/executions/2026-11-30_16-56-38/traces/rerun",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "snapshotDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://eventhub.rahulshettyacademy.com",
+          "headless": true,
+          "actionTimeout": 15000,
+          "navigationTimeout": 30000,
+          "screenshot": "only-on-failure",
+          "video": "retain-on-failure",
+          "trace": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "api/events.spec.ts",
+      "file": "api/events.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Events API",
+          "file": "api/events.spec.ts",
+          "line": 7,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Valid scenarios",
+              "file": "api/events.spec.ts",
+              "line": 8,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-EVENTHUB-011 Cleanup deletes the created event through the API",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-7"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 2086,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "Precondition: create an event (Workshop, Pune, future date, 20 seats) with POST /events.",
+                              "duration": 1020
+                            },
+                            {
+                              "title": "1. Send DELETE /events/{id} for the created event with the test account's token.",
+                              "duration": 180
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:17:11.393Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "3d517f509f377792225a-4e595f26e04ac731b603",
+                  "file": "api/events.spec.ts",
+                  "line": 10,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ui/events.spec.ts",
+      "file": "ui/events.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Events",
+          "file": "ui/events.spec.ts",
+          "line": 39,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Valid scenarios",
+              "file": "ui/events.spec.ts",
+              "line": 40,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-EVENTHUB-001 New Event form shows all fields",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-7"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 3367,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open Admin > Manage Events (/admin/events).",
+                              "duration": 2421
+                            },
+                            {
+                              "title": "2. Look at the \"+ New Event\" form.",
+                              "duration": 8
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:17:13.531Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-d1909fb35a791e5545ec",
+                  "file": "ui/events.spec.ts",
+                  "line": 42,
+                  "column": 5
+                },
+                {
+                  "title": "TC-EVENTHUB-004 Valid event is created and listed with seats 20/20",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-7",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 8700,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/events.",
+                              "duration": 3214
+                            },
+                            {
+                              "title": "2. Fill Title (unique), Category Workshop, City Pune, Venue, a future Event Date & Time, Price and Total Seats 20.",
+                              "duration": 101
+                            },
+                            {
+                              "title": "3. Click \"+ Add Event\" and check the message right away (toasts close after 4.5 s).",
+                              "duration": 399
+                            },
+                            {
+                              "title": "4. Find the new event in the All Events table.",
+                              "duration": 341
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:17:20.626Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-e450a7666f580151813f",
+                  "file": "ui/events.spec.ts",
+                  "line": 68,
+                  "column": 5
+                },
+                {
+                  "title": "TC-EVENTHUB-005 Search by part of the title shows only that event",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-7",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 7556,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /events.",
+                              "duration": 4632
+                            },
+                            {
+                              "title": "2. Type part of the event's unique title into \"Search events, venues…\".",
+                              "duration": 16
+                            },
+                            {
+                              "title": "3. Wait for the results to update (about 300 ms after typing stops).",
+                              "duration": 845
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:17:29.336Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-871324d3eb4d37c445ba",
+                  "file": "ui/events.spec.ts",
+                  "line": 94,
+                  "column": 5
+                },
+                {
+                  "title": "TC-EVENTHUB-006 Search plus Category Workshop and City Pune still shows the event",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-7",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 7310,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /events and type part of the unique title into \"Search events, venues…\".",
+                              "duration": 3928
+                            },
+                            {
+                              "title": "2. Select Category Workshop and wait for the URL to update.",
+                              "duration": 209
+                            },
+                            {
+                              "title": "3. Select City Pune and wait for the URL to update.",
+                              "duration": 214
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:17:36.901Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-4c5f264764fb9834f937",
+                  "file": "ui/events.spec.ts",
+                  "line": 117,
+                  "column": 5
+                },
+                {
+                  "title": "TC-EVENTHUB-008 Filters are kept in the URL and survive a reload",
+                  "ok": false,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-7",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "timedOut",
+                          "duration": 33659,
+                          "error": {
+                            "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                            "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                          },
+                          "errors": [
+                            {
+                              "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                            },
+                            {
+                              "location": {
+                                "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts",
+                                "column": 21,
+                                "line": 14
+                              },
+                              "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://eventhub.rahulshettyacademy.com/events\", waiting until \"load\"\u001b[22m\n\n\n   at ../pages/BasePage.ts:14\n\n  12 |\n  13 |   async goto(): Promise<void> {\n> 14 |     await this.page.goto(this.path);\n     |                     ^\n  15 |     await this.waitForReady();\n  16 |   }\n  17 |\n    at EventsPage.goto (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:14:21)\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:149:22\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:148:7"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /events and type part of the unique title into \"Search events, venues…\".",
+                              "duration": 30005,
+                              "error": {
+                                "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://eventhub.rahulshettyacademy.com/events\", waiting until \"load\"\u001b[22m\n",
+                                "stack": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://eventhub.rahulshettyacademy.com/events\", waiting until \"load\"\u001b[22m\n\n    at EventsPage.goto (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts:14:21)\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:149:22\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:148:7",
+                                "location": {
+                                  "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BasePage.ts",
+                                  "column": 21,
+                                  "line": 14
+                                },
+                                "snippet": "\u001b[90m   at \u001b[39m../pages/BasePage.ts:14\n\n \u001b[90m 12 |\u001b[39m\n \u001b[90m 13 |\u001b[39m   \u001b[36masync\u001b[39m goto()\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[36mvoid\u001b[39m\u001b[33m>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 14 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpath)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 15 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mwaitForReady()\u001b[33m;\u001b[39m\n \u001b[90m 16 |\u001b[39m   }\n \u001b[90m 17 |\u001b[39m"
+                              }
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:17:44.223Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/qa-runs/SCRUM-7/executions/2026-11-30_16-56-38/traces/rerun/ui-events-Events-Valid-sce-ef8b3-he-URL-and-survive-a-reload-chromium/error-context.md"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/qa-runs/SCRUM-7/executions/2026-11-30_16-56-38/traces/rerun/ui-events-Events-Valid-sce-ef8b3-he-URL-and-survive-a-reload-chromium/trace.zip"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-3471c170cb9a5900014c",
+                  "file": "ui/events.spec.ts",
+                  "line": 143,
+                  "column": 5
+                },
+                {
+                  "title": "TC-EVENTHUB-009 \"Clear filters\" brings back the full list",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-7",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 6258,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /events and note the full list.",
+                              "duration": 3066
+                            },
+                            {
+                              "title": "2. Type part of the unique title into \"Search events, venues…\" so only the created event is shown.",
+                              "duration": 1308
+                            },
+                            {
+                              "title": "3. Click \"Clear filters\".",
+                              "duration": 30
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:18:18.329Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-bdaaf7c0230c2f2cc454",
+                  "file": "ui/events.spec.ts",
+                  "line": 179,
+                  "column": 5
+                },
+                {
+                  "title": "TC-EVENTHUB-010 Event details match the created event",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-7",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 9875,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /events and search for the created event.",
+                              "duration": 6425
+                            },
+                            {
+                              "title": "2. Open the event (/events/{id}).",
+                              "duration": 854
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:18:33.343Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-e6007b382a5b2e5ce703",
+                  "file": "ui/events.spec.ts",
+                  "line": 205,
+                  "column": 5
+                }
+              ]
+            },
+            {
+              "title": "Invalid scenarios",
+              "file": "ui/events.spec.ts",
+              "line": 233,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-EVENTHUB-002 Empty form shows the required-field messages",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-7"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 3672,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/events.",
+                              "duration": 2584
+                            },
+                            {
+                              "title": "2. Leave all fields empty and click \"+ Add Event\".",
+                              "duration": 60
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:18:43.226Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-8cdad841204e5c75ad9b",
+                  "file": "ui/events.spec.ts",
+                  "line": 235,
+                  "column": 5
+                },
+                {
+                  "title": "TC-EVENTHUB-003 Past date shows \"Must be a future date\"",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-7"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 3273,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/events.",
+                              "duration": 2457
+                            },
+                            {
+                              "title": "2. Fill Title (unique, with a timestamp), Category Workshop, City Pune, Venue and Total Seats 20.",
+                              "duration": 94
+                            },
+                            {
+                              "title": "3. Enter a past date in Event Date & Time.",
+                              "duration": 6
+                            },
+                            {
+                              "title": "4. Click \"+ Add Event\".",
+                              "duration": 41
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:18:46.907Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-d375071288f001f0bb3e",
+                  "file": "ui/events.spec.ts",
+                  "line": 254,
+                  "column": 5
+                },
+                {
+                  "title": "TC-EVENTHUB-007 Non-matching filters show \"No events found\"",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "smoke",
+                    "SCRUM-7",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 4912,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /events and type part of the unique title into \"Search events, venues…\".",
+                              "duration": 3096
+                            },
+                            {
+                              "title": "2. Select a city that doesn't match the event (for example Mumbai) and wait for the URL to update.",
+                              "duration": 214
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:18:50.188Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "4f5b22a711e12d1e18b2-95164fcf13908c82c54b",
+                  "file": "ui/events.spec.ts",
+                  "line": 279,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-03T11:17:10.912Z",
+    "duration": 104276.91100000001,
+    "expected": 10,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

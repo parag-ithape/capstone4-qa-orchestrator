@@ -1,0 +1,74 @@
+<testsuites id="" name="" tests="15" failures="1" skipped="0" errors="0" time="15.164665999999999">
+<testsuite name="api/auth.spec.ts" timestamp="2026-12-03T11:36:15.295Z" hostname="chromium" tests="11" failures="1" skipped="0" time="10.75" errors="0">
+<testcase name="Auth API › Valid scenarios › TC-SCRUM-12-001 Register with a new unique email returns 201 and a token" classname="api/auth.spec.ts" time="0.724">
+</testcase>
+<testcase name="Auth API › Valid scenarios › TC-SCRUM-12-005 Login with valid credentials returns 200, token and user" classname="api/auth.spec.ts" time="1.018">
+</testcase>
+<testcase name="Auth API › Valid scenarios › TC-SCRUM-12-008 GET /auth/me with a valid token returns the registered email" classname="api/auth.spec.ts" time="1.575">
+</testcase>
+<testcase name="Auth API › Valid scenarios › TC-SCRUM-12-015 Auth API responses arrive within 2 seconds" classname="api/auth.spec.ts" time="1.422">
+</testcase>
+<testcase name="Auth API › Invalid scenarios › TC-SCRUM-12-002 Register with an already registered email returns 400" classname="api/auth.spec.ts" time="0.75">
+</testcase>
+<testcase name="Auth API › Invalid scenarios › TC-SCRUM-12-003 Register with a badly formatted email returns 400" classname="api/auth.spec.ts" time="0.61">
+</testcase>
+<testcase name="Auth API › Invalid scenarios › TC-SCRUM-12-004 Register with a password under 6 characters returns 400" classname="api/auth.spec.ts" time="0.979">
+</testcase>
+<testcase name="Auth API › Invalid scenarios › TC-SCRUM-12-006 Login with a wrong password returns 400" classname="api/auth.spec.ts" time="0.767">
+</testcase>
+<testcase name="Auth API › Invalid scenarios › TC-SCRUM-12-007 Login with an email that has no account returns 404" classname="api/auth.spec.ts" time="0.72">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|api-auth-Auth-API-Invalid--271d2--has-no-account-returns-404-chromium/error-context.md]]
+
+[[ATTACHMENT|api-auth-Auth-API-Invalid--271d2--has-no-account-returns-404-chromium/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [chromium] › api/auth.spec.ts:169:5 › Auth API › Invalid scenarios › TC-SCRUM-12-007 Login with an email that has no account returns 404 @api @SCRUM-12 @smoke › 1. Send POST /auth/login with that unregistered email and any password. 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 404
+    Received: 400
+
+      171 |         const response = await api.post(endpoints.auth.login, { data: { email: uniqueEmail(), password } });
+      172 |         // Expected: POST /auth/login returns 404.
+    > 173 |         expect(response.status()).toBe(404);
+          |                                   ^
+      174 |       });
+      175 |     });
+      176 |
+        at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/api/auth.spec.ts:173:35
+        at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/api/auth.spec.ts:170:7
+
+    Error Context: ../test-results/api-auth-Auth-API-Invalid--271d2--has-no-account-returns-404-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/api-auth-Auth-API-Invalid--271d2--has-no-account-returns-404-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/api-auth-Auth-API-Invalid--271d2--has-no-account-returns-404-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Auth API › Invalid scenarios › TC-SCRUM-12-009 GET /auth/me with no token returns 401" classname="api/auth.spec.ts" time="1.38">
+</testcase>
+<testcase name="Auth API › Invalid scenarios › TC-SCRUM-12-010 GET /auth/me with a bad token returns 401" classname="api/auth.spec.ts" time="0.805">
+</testcase>
+</testsuite>
+<testsuite name="api/bookings.spec.ts" timestamp="2026-12-03T11:36:15.295Z" hostname="chromium" tests="2" failures="0" skipped="0" time="2.246" errors="0">
+<testcase name="Bookings API › Invalid scenarios › TC-SCRUM-12-013 GET /bookings with no token returns 401" classname="api/bookings.spec.ts" time="1.335">
+</testcase>
+<testcase name="Bookings API › Invalid scenarios › TC-SCRUM-12-014 GET /bookings with a bad token returns 401" classname="api/bookings.spec.ts" time="0.911">
+</testcase>
+</testsuite>
+<testsuite name="api/events.spec.ts" timestamp="2026-12-03T11:36:15.295Z" hostname="chromium" tests="2" failures="0" skipped="0" time="1.1" errors="0">
+<testcase name="Events API › Invalid scenarios › TC-SCRUM-12-011 GET /events with no token returns 401" classname="api/events.spec.ts" time="0.559">
+</testcase>
+<testcase name="Events API › Invalid scenarios › TC-SCRUM-12-012 GET /events with a bad token returns 401" classname="api/events.spec.ts" time="0.541">
+</testcase>
+</testsuite>
+</testsuites>

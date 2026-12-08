@@ -1,0 +1,41 @@
+{
+  "key": "GUARD-TEST",
+  "type": "execution",
+  "started": "2026-11-30T13:40:40.937Z",
+  "by": "paragithape",
+  "phases": {
+    "automation": {
+      "start": "2026-11-30T13:40:40.937Z",
+      "end": "2026-11-30T13:40:41.765Z"
+    },
+    "healing": {
+      "start": "2026-11-30T13:40:42.346Z",
+      "end": "2026-11-30T13:40:43.178Z"
+    }
+  },
+  "baseUrl": "https://eventhub.rahulshettyacademy.com",
+  "analysis": "",
+  "playwright": "Version 1.65.1",
+  "browser": "chromium",
+  "tokens": {
+    "automation": {
+      "calls": 0,
+      "input": 0,
+      "cacheWrite": 0,
+      "cacheRead": 0,
+      "output": 0,
+      "total": 0,
+      "models": {}
+    },
+    "healing": {
+      "calls": 0,
+      "input": 0,
+      "cacheWrite": 0,
+      "cacheRead": 0,
+      "output": 0,
+      "total": 0,
+      "models": {}
+    }
+  },
+  "test": true
+}

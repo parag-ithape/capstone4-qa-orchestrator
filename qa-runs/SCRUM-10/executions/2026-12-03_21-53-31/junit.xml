@@ -1,0 +1,80 @@
+<testsuites id="" name="" tests="14" failures="1" skipped="0" errors="0" time="109.208511">
+<testsuite name="ui/events.spec.ts" timestamp="2026-12-03T16:46:08.774Z" hostname="chromium" tests="14" failures="1" skipped="0" time="98.071" errors="0">
+<testcase name="Events › Valid scenarios › TC-SCRUM10-001 Edit loads the custom event into the event form" classname="ui/events.spec.ts" time="4.887">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-SCRUM10-002 Saving a changed price shows &quot;Event updated!&quot;" classname="ui/events.spec.ts" time="5.242">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-SCRUM10-003 New price shows in the All Events table" classname="ui/events.spec.ts" time="5.42">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-SCRUM10-004 New price shows on the event page (/events/{id})" classname="ui/events.spec.ts" time="5.689">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-SCRUM10-005 &quot;Cancel edit&quot; leaves the event unchanged" classname="ui/events.spec.ts" time="8.09">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-SCRUM10-006 Delete asks for confirmation with &quot;This action cannot be undone.&quot;" classname="ui/events.spec.ts" time="16.912">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|ui-events-Events-Valid-sce-25ef2-is-action-cannot-be-undone--chromium/test-failed-1.png]]
+
+[[ATTACHMENT|ui-events-Events-Valid-sce-25ef2-is-action-cannot-be-undone--chromium/error-context.md]]
+
+[[ATTACHMENT|ui-events-Events-Valid-sce-25ef2-is-action-cannot-be-undone--chromium/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [chromium] › ui/events.spec.ts:396:5 › Events › Valid scenarios › TC-SCRUM10-006 Delete asks for confirmation with "This action cannot be undone." @ui @SCRUM-10 @exclusive 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('dialog', { name: 'Delete this event?' }).getByText('This action cannot be undone.')
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('dialog', { name: 'Delete this event?' }).getByText('This action cannot be undone.') with timeout 10000ms
+      - waiting for getByRole('dialog', { name: 'Delete this event?' }).getByText('This action cannot be undone.')
+
+
+      408 |       // Expected: a confirmation is shown with "This action cannot be undone."
+      409 |       await expect(admin.deleteDialog()).toBeVisible();
+    > 410 |       await expect(admin.deleteDialogText(messages.pageText.adminEvents.deleteWarning)).toBeVisible();
+          |                                                                                         ^
+      411 |     });
+      412 |
+      413 |     // Jira: SCRUM-10 | Covers: REQ-SCRUM10-07
+        at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:410:89
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/ui-events-Events-Valid-sce-25ef2-is-action-cannot-be-undone--chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/ui-events-Events-Valid-sce-25ef2-is-action-cannot-be-undone--chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/ui-events-Events-Valid-sce-25ef2-is-action-cannot-be-undone--chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/ui-events-Events-Valid-sce-25ef2-is-action-cannot-be-undone--chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Events › Valid scenarios › TC-SCRUM10-007 Confirming the delete shows &quot;Event deleted&quot;" classname="ui/events.spec.ts" time="7.657">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-SCRUM10-008 Deleted event is gone from the All Events table" classname="ui/events.spec.ts" time="5.69">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-SCRUM10-009 Deleted event is gone from Events (/events)" classname="ui/events.spec.ts" time="8.099">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-SCRUM10-010 Deleted event&apos;s booking is gone from My Bookings" classname="ui/events.spec.ts" time="7.904">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-SCRUM10-013 Adding a 7th custom event succeeds and the newest 6 remain" classname="ui/events.spec.ts" time="7.526">
+</testcase>
+<testcase name="Events › Invalid scenarios › TC-SCRUM10-011 Featured events show &quot;Read-only&quot;" classname="ui/events.spec.ts" time="3.951">
+</testcase>
+<testcase name="Events › Invalid scenarios › TC-SCRUM10-012 Featured events have no Edit or Delete buttons" classname="ui/events.spec.ts" time="4.495">
+</testcase>
+<testcase name="Events › Invalid scenarios › TC-SCRUM10-014 The oldest custom event is gone after adding a 7th" classname="ui/events.spec.ts" time="6.509">
+</testcase>
+</testsuite>
+</testsuites>

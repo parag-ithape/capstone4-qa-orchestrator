@@ -1,0 +1,126 @@
+<testsuites id="" name="" tests="13" failures="1" skipped="0" errors="1" time="122.85033899999999">
+<testsuite name="ui/bookings.spec.ts" timestamp="2026-12-03T10:57:09.075Z" hostname="chromium" tests="13" failures="1" skipped="0" time="111.235" errors="1">
+<testcase name="Bookings › Valid scenarios › TC-SCRUM9-001 My Bookings lists both bookings as cards" classname="ui/bookings.spec.ts" time="8.486">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM9-002 View Details opens the booking details page" classname="ui/bookings.spec.ts" time="5.636">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM9-003 Booking details page shows all sections" classname="ui/bookings.spec.ts" time="5.89">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM9-004 Total Paid equals price x tickets" classname="ui/bookings.spec.ts" time="5.217">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM9-005 Refund check shows the checking message before the result" classname="ui/bookings.spec.ts" time="15.191">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|ui-bookings-Bookings-Valid-78be0-g-message-before-the-result-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|ui-bookings-Bookings-Valid-78be0-g-message-before-the-result-chromium/error-context.md]]
+
+[[ATTACHMENT|ui-bookings-Bookings-Valid-78be0-g-message-before-the-result-chromium/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toHaveText(expected) failed" type="expect.toHaveText">
+<![CDATA[  [chromium] › ui/bookings.spec.ts:338:5 › Bookings › Valid scenarios › TC-SCRUM9-005 Refund check shows the checking message before the result @ui @smoke @SCRUM-9 @exclusive › 3. Right after the click, read the refund-spinner text. 
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator: getByTestId('refund-spinner')
+    Expected: "Checking your refund eligibility..."
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveText" getByTestId('refund-spinner') with timeout 10000ms
+      - waiting for getByTestId('refund-spinner')
+        12 × locator resolved to <div id="refund-spinner" data-testid="refund-spinner" class="flex items-center gap-3 text-sm text-gray-500">…</div>
+           - unexpected value "Checking your refund eligibility…"
+
+
+      351 |       await test.step('3. Right after the click, read the refund-spinner text.', async () => {
+      352 |         // Expected: "Checking your refund eligibility..." is shown before the result appears.
+    > 353 |         await expect(details.refundSpinner()).toHaveText(messages.pageText.bookingDetails.refundChecking);
+          |                                               ^
+      354 |       });
+      355 |
+      356 |       await test.step('4. Wait for refund-result to appear.', async () => {
+        at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:353:47
+        at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:351:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/ui-bookings-Bookings-Valid-78be0-g-message-before-the-result-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/ui-bookings-Bookings-Valid-78be0-g-message-before-the-result-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/ui-bookings-Bookings-Valid-78be0-g-message-before-the-result-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/ui-bookings-Bookings-Valid-78be0-g-message-before-the-result-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM9-006 1-ticket booking is eligible for refund" classname="ui/bookings.spec.ts" time="10.546">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM9-007 3-ticket booking is not eligible for refund" classname="ui/bookings.spec.ts" time="11.486">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM9-008 Cancel Booking asks for confirmation" classname="ui/bookings.spec.ts" time="4.314">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM9-009 Confirming the cancellation shows a success message" classname="ui/bookings.spec.ts" time="4.578">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM9-010 Cancelled booking is no longer listed in My Bookings" classname="ui/bookings.spec.ts" time="5.648">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM9-011 Available seats go back up by 3 after cancelling" classname="ui/bookings.spec.ts" time="4.962">
+</testcase>
+<testcase name="Bookings › Invalid scenarios › TC-SCRUM9-012 Cancelled booking URL shows Booking not found" classname="ui/bookings.spec.ts" time="5.674">
+</testcase>
+<testcase name="Bookings › Invalid scenarios › TC-SCRUM9-013 Back to My Bookings returns to the list" classname="ui/bookings.spec.ts" time="23.607">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|ui-bookings-Bookings-Inval-49018-ookings-returns-to-the-list-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|ui-bookings-Bookings-Inval-49018-ookings-returns-to-the-list-chromium/error-context.md]]
+
+[[ATTACHMENT|ui-bookings-Bookings-Inval-49018-ookings-returns-to-the-list-chromium/trace.zip]]
+]]>
+</system-out>
+<error message="locator.click: Timeout 15000ms exceeded." type="TimeoutError">
+<![CDATA[  [chromium] › ui/bookings.spec.ts:570:5 › Bookings › Invalid scenarios › TC-SCRUM9-013 Back to My Bookings returns to the list @ui @smoke @SCRUM-9 @exclusive › 2. Click "<- Back to My Bookings". 
+
+    TimeoutError: locator.click: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByText(/Back to My Bookings/)
+
+
+       at ../pages/BookingDetailsPage.ts:50
+
+      48 |
+      49 |   async backToBookings(): Promise<void> {
+    > 50 |     await this.backToMyBookings().click();
+         |                                   ^
+      51 |   }
+      52 | }
+      53 |
+        at BookingDetailsPage.backToBookings (/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/pages/BookingDetailsPage.ts:50:35)
+        at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:586:23
+        at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:585:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/ui-bookings-Bookings-Inval-49018-ookings-returns-to-the-list-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/ui-bookings-Bookings-Inval-49018-ookings-returns-to-the-list-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/ui-bookings-Bookings-Inval-49018-ookings-returns-to-the-list-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/ui-bookings-Bookings-Inval-49018-ookings-returns-to-the-list-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+</testsuites>

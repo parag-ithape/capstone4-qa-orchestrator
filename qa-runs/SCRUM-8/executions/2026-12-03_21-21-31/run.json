@@ -1,0 +1,94 @@
+{
+  "key": "SCRUM-8",
+  "type": "execution",
+  "started": "2026-12-03T15:51:31.845Z",
+  "by": "paragithape",
+  "phases": {
+    "automation": {
+      "start": "2026-12-03T15:51:31.845Z",
+      "end": "2026-12-03T16:02:05.688Z"
+    },
+    "healing": {
+      "start": "2026-12-03T16:03:03.274Z",
+      "end": "2026-12-03T16:11:13.387Z"
+    }
+  },
+  "baseUrl": "https://eventhub.rahulshettyacademy.com",
+  "analysis": "2026-12-03_21-16-38",
+  "playwright": "Version 1.65.1",
+  "browser": "chromium",
+  "finished": "2026-12-03T16:01:00.501Z",
+  "result": {
+    "passed": 11,
+    "failed": 2,
+    "flaky": 0,
+    "skipped": 0
+  },
+  "tokens": {
+    "automation": {
+      "calls": 56,
+      "input": 114,
+      "cacheWrite": 102539,
+      "cacheRead": 3504758,
+      "output": 36570,
+      "total": 3643981,
+      "models": {
+        "sonnet-5-5 (agent)": 16212,
+        "opus-5-5": 20358
+      },
+      "cost": {
+        "input": 0.00031999999999999986,
+        "cacheWrite": 0.5305445000000001,
+        "cacheRead": 0.5953733999999999,
+        "output": 0.5692799999999999,
+        "total": 1.6955179
+      },
+      "costByModel": {
+        "sonnet-5-5 (agent)": 0.3995467,
+        "opus-5-5": 1.2959712
+      },
+      "unpriced": 0
+    },
+    "healing": {
+      "calls": 10,
+      "input": 22,
+      "cacheWrite": 28196,
+      "cacheRead": 1018792,
+      "output": 6145,
+      "total": 1053155,
+      "models": {
+        "sonnet-5-5 (agent)": 1560,
+        "opus-5-5": 4585
+      },
+      "cost": {
+        "input": 0.00007599999999999999,
+        "cacheWrite": 0.1118995,
+        "cacheRead": 0.20133,
+        "output": 0.1073,
+        "total": 0.4206055000000001
+      },
+      "costByModel": {
+        "sonnet-5-5 (agent)": 0.06970789999999999,
+        "opus-5-5": 0.35089760000000003
+      },
+      "unpriced": 0
+    }
+  },
+  "jira": {
+    "published": "2026-12-03T16:15:06.203Z",
+    "confirmedBy": "user",
+    "story": "SCRUM-8",
+    "commentId": "10001",
+    "attachments": [
+      {
+        "id": "10002",
+        "file": "SCRUM-8.xlsx"
+      },
+      {
+        "id": "10003",
+        "file": "summary.html"
+      }
+    ],
+    "bugs": []
+  }
+}

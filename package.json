@@ -1,0 +1,34 @@
+{
+  "name": "capstone4-qa-orchestrator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "extract": "node scripts/extract-docs.mjs",
+    "check": "node scripts/check-rules.mjs",
+    "test": "playwright test",
+    "test:headed": "HEADED=true playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:ui": "playwright test tests/ui",
+    "test:api": "playwright test tests/api",
+    "test:all-browsers": "ALL_BROWSERS=true playwright test",
+    "report": "playwright show-report",
+    "clean:reports": "rm -rf playwright-report test-results allure-results allure-report",
+    "test:db": "playwright test tests/db",
+    "test:story": "playwright test --grep",
+    "export:testcases": "node tools/export-test-cases.mjs",
+    "usage": "node tools/token-usage.mjs",
+    "dashboard": "node tools/dashboard.mjs",
+    "qa:run": "node tools/run-tests.mjs",
+    "qa:e2e": "node tools/orchestrate.mjs --auto",
+    "qa:step": "node tools/qa-step.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^22.0.0",
+    "exceljs": "^4.4.0",
+    "mammoth": "1.13.0",
+    "pdfjs-dist": "4.10.38",
+    "typescript": "^5.7.0"
+  }
+}

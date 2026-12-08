@@ -1,0 +1,65 @@
+{
+  "key": "SCRUM-9",
+  "type": "analysis",
+  "started": "2026-12-03T09:14:21.003Z",
+  "by": "paragithape",
+  "phases": {
+    "requirements": {
+      "start": "2026-12-03T09:14:21.003Z",
+      "end": "2026-12-03T09:15:33.616Z"
+    },
+    "testcases": {
+      "start": "2026-12-03T09:17:35.976Z",
+      "end": "2026-12-03T09:19:25.693Z"
+    }
+  },
+  "baseUrl": "https://eventhub.rahulshettyacademy.com",
+  "tokens": {
+    "requirements": {
+      "calls": 14,
+      "input": 32,
+      "cacheWrite": 18592,
+      "cacheRead": 808093,
+      "output": 6524,
+      "total": 833241,
+      "models": {
+        "opus-5-5": 6524
+      },
+      "cost": {
+        "input": 0.00012800000000000002,
+        "cacheWrite": 0.14873599999999998,
+        "cacheRead": 0.1616186,
+        "output": 0.13047999999999998,
+        "total": 0.4409626
+      },
+      "costByModel": {
+        "opus-5-5": 0.4409626
+      },
+      "unpriced": 0
+    },
+    "testcases": {
+      "calls": 14,
+      "input": 30,
+      "cacheWrite": 47584,
+      "cacheRead": 556047,
+      "output": 14041,
+      "total": 617702,
+      "models": {
+        "sonnet-5-5 (agent)": 10372,
+        "opus-5-5": 3669
+      },
+      "cost": {
+        "input": 0.000084,
+        "cacheWrite": 0.1945905,
+        "cacheRead": 0.09456450000000001,
+        "output": 0.17710000000000004,
+        "total": 0.46633899999999995
+      },
+      "costByModel": {
+        "sonnet-5-5 (agent)": 0.20498339999999998,
+        "opus-5-5": 0.2613556
+      },
+      "unpriced": 0
+    }
+  }
+}

@@ -1,0 +1,93 @@
+==============================================================================
+END-TO-END RUN for SCRUM-13: no human approval between phases. Outputs are marked APPROVED-AUTO.
+Started 12/4/2026, 9:55:31 AM · log: qa-runs/SCRUM-13/orchestrate.log
+==============================================================================
+[09:55:31 +0s] SCRUM-13: all phases are done. Checking the sources for changes…
+[09:55:31 +0s] Checking Jira SCRUM-13 for changes (read only)…
+[09:55:38 +7s] Jira check │ ToolSearch
+[09:55:40 +9s] Jira check │ Jira getJiraIssue: SCRUM-13
+[09:55:45 +14s] Jira check │ 💬 {"summary": "EH-08: Events API - full lifecycle", "description": "```\nType: API\nPriority: High\nStory: As an API clie…
+No fingerprint yet: saved one in qa-runs/SCRUM-13/orchestrate.json. From the next run, changes in Jira or inputs/ are detected.
+No change in the sources, but 14 test case(s) have no test yet: TC-SCRUM-13-001, TC-SCRUM-13-002, TC-SCRUM-13-003, TC-SCRUM-13-004, TC-SCRUM-13-005, TC-SCRUM-13-006, TC-SCRUM-13-007, TC-SCRUM-13-008, TC-SCRUM-13-009, TC-SCRUM-13-010, TC-SCRUM-13-011, TC-SCRUM-13-012, TC-SCRUM-13-013, TC-SCRUM-13-014
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[09:55:46 +14s] ▶ Phase 3/4 automation: /automate-tests SCRUM-13
+[09:55:53 +21s] Phase 3 │ Bash: Find latest analysis and check approval
+[09:55:56 +24s] Phase 3 │ Bash: Read test cases and existing SCRUM-13 tests
+[09:55:58 +27s] Phase 3 │ 💬 All 14 test cases already have tests in `tests/api/events.spec.ts`, so nothing new gets generated. I'll start a new run…
+[09:56:00 +28s] Phase 3 │ Bash: Start execution run, check rules and types
+[09:56:04 +33s] Phase 3 │ Bash: Show rule failures and run SCRUM-13 tests
+[09:56:59 +1m27s] Phase 3 │ Bash: Finish execution and run regression smoke
+[09:58:39 +3m08s] Phase 3 │ Bash: Show regression failure error and test code
+[09:58:44 +3m12s] Phase 3 │ Bash: Find failing step and error location
+[09:58:46 +3m15s] Phase 3 │ 💬 The regression failure was a `page.goto` load timeout on the sandbox. Nothing in this run changed shared files, so I'm …
+[09:58:55 +3m23s] Phase 3 │ Write qa-runs/SCRUM-13/executions/2026-12-04_09-56-00/03-run-results.md
+[09:58:57 +3m25s] Phase 3 │ Bash: Record automation phase end
+[09:59:03 +3m32s] Phase 3 │ 💬 All 14 SCRUM-13 tests passed and none failed.
+
+All 14 SCRUM-13 tests passed and none failed.
+
+- **No tests were generated and no page objects were added or changed.** All 14 test cases already had tests in `tests/api/events.spec.ts` from the 2026-12-03 run, so this run only re-ran them. They are API tests and use no page objects. The rules check and type check both passed.
+- **Regression smoke for the other stories: 8 passed, 1 failed.** The failure is `TC-SCRUM8-010 Valid booking shows confirmation` (SCRUM-8, `tests/ui/bookings.spec.ts`). The browser timed out after 30 seconds waiting for the sandbox event page to load, in step 1. I marked it **ENVIRONMENT** because this run changed no shared files. Rerunning it should tell us whether it's just a slow sandbox. The trace is in `traces/regression/` in the run folder.
+
+Files:
+- `qa-runs/SCRUM-13/executions/2026-12-04_09-56-00/03-run-results.md` (Status: DRAFT)
+- `qa-runs/SCRUM-13/executions/2026-12-04_09-56-00/summary.html`
+
+Please review 03 and change it to `Status: APPROVED`. Healing wouldn't have anything to do here: the story has no failures, and an ENVIRONMENT failure can't be healed anyway.
+
+[09:59:04 +3m32s] ✔ Phase 3 finished in 3m18s · 9 tool calls · $0.42
+[09:59:04 +3m32s] Checking 03-run-results.md (phase 3)…
+
+[09:59:04 +3m32s] ■ STOPPED for a human: phase 3 checks failed:
+  - TC-SCRUM-13-001 has no automated test
+  - TC-SCRUM-13-002 has no automated test
+  - TC-SCRUM-13-003 has no automated test
+  - TC-SCRUM-13-004 has no automated test
+  - TC-SCRUM-13-005 has no automated test
+  - TC-SCRUM-13-006 has no automated test
+  - TC-SCRUM-13-007 has no automated test
+  - TC-SCRUM-13-008 has no automated test
+  - TC-SCRUM-13-009 has no automated test
+  - TC-SCRUM-13-010 has no automated test
+  - TC-SCRUM-13-011 has no automated test
+  - TC-SCRUM-13-012 has no automated test
+  - TC-SCRUM-13-013 has no automated test
+  - TC-SCRUM-13-014 has no automated test
+Review 03-run-results.md (left as DRAFT), then run again.
+Story SCRUM-13
+  analysis:  qa-runs/SCRUM-13/analysis/2026-12-03_17-40-30
+  execution: qa-runs/SCRUM-13/executions/2026-12-04_10-01-24
+  1 requirements APPROVED
+  2 testcases    APPROVED
+  3 automation   APPROVED
+  4 healing      -
+  last result: 0 passed, 0 failed
+  next: nothing, all phases done
+Story SCRUM-13
+  analysis:  qa-runs/SCRUM-13/analysis/2026-12-03_17-40-30
+  execution: qa-runs/SCRUM-13/executions/2026-12-04_10-01-24
+  1 requirements APPROVED
+  2 testcases    APPROVED
+  3 automation   APPROVED
+  4 healing      -
+  last result: 0 passed, 0 failed
+  next: nothing, all phases done
+Story SCRUM-13
+  analysis:  qa-runs/SCRUM-13/analysis/2026-12-03_17-40-30
+  execution: qa-runs/SCRUM-13/executions/2026-12-04_10-01-24
+  1 requirements APPROVED
+  2 testcases    APPROVED
+  3 automation   APPROVED
+  4 healing      -
+  last result: 0 passed, 0 failed
+  next: nothing, all phases done
+Story SCRUM-13
+  analysis:  qa-runs/SCRUM-13/analysis/2026-12-03_17-40-30
+  execution: qa-runs/SCRUM-13/executions/2026-12-04_10-01-24
+  1 requirements APPROVED
+  2 testcases    APPROVED
+  3 automation   APPROVED
+  4 healing      -
+  last result: 0 passed, 0 failed
+  next: nothing, all phases done

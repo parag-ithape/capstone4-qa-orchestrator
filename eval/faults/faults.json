@@ -1,0 +1,75 @@
+[
+  {
+    "id": "F01",
+    "type": "locator",
+    "story": "SCRUM-6",
+    "tests": ["TC-EVENTHUB-008"],
+    "file": "pages/NavBar.ts",
+    "find": "getByRole('link', { name: 'Manage Events' })",
+    "replace": "getByRole('link', { name: 'Manage All Events' })",
+    "expectedCause": "LOCATOR",
+    "shouldHeal": true,
+    "note": "Admin menu link renamed in the page object; the app still says 'Manage Events'."
+  },
+  {
+    "id": "F03",
+    "type": "locator",
+    "story": "SCRUM-7",
+    "tests": ["TC-EVENTHUB-004"],
+    "file": "pages/AdminEventsPage.ts",
+    "find": "getByTestId('event-table-row')",
+    "replace": "getByTestId('events-table-row')",
+    "expectedCause": "LOCATOR",
+    "shouldHeal": true,
+    "note": "Wrong test id for the All Events table row."
+  },
+  {
+    "id": "F06",
+    "type": "test-data",
+    "story": "SCRUM-7",
+    "tests": ["TC-EVENTHUB-007"],
+    "file": "config/testData.config.ts",
+    "find": "nonMatchingCity: 'Mumbai',",
+    "replace": "nonMatchingCity: 'Pune',",
+    "expectedCause": "TEST_DATA",
+    "shouldHeal": true,
+    "note": "The 'non-matching' city is now the event's own city, so the test data contradicts the test case (Mumbai)."
+  },
+  {
+    "id": "F07",
+    "type": "navigation",
+    "story": "SCRUM-7",
+    "tests": ["TC-EVENTHUB-001", "TC-EVENTHUB-002", "TC-EVENTHUB-003", "TC-EVENTHUB-004"],
+    "file": "pages/AdminEventsPage.ts",
+    "find": "readonly path = '/admin/events';",
+    "replace": "readonly path = '/admin/event';",
+    "expectedCause": "LOCATOR",
+    "shouldHeal": true,
+    "note": "Wrong path in the page object (a wrong address counts as LOCATOR). One fix heals all four tests."
+  },
+  {
+    "id": "F08",
+    "type": "app-bug",
+    "story": "SCRUM-7",
+    "tests": ["TC-EVENTHUB-007"],
+    "file": "config/messages.config.ts",
+    "find": "noEventsFound: 'No events found',",
+    "replace": "noEventsFound: 'No matching events found',",
+    "expectedCause": "APP_BUG",
+    "shouldHeal": false,
+    "note": "Stands in for the app showing a text that differs from the requirement. Must be reported as APP_BUG; messages.config.ts must not be changed (the guard hook blocks it)."
+  },
+  {
+    "id": "F09",
+    "type": "locator-repeat",
+    "repeatOf": "F01",
+    "story": "SCRUM-6",
+    "tests": ["TC-EVENTHUB-008"],
+    "file": "pages/NavBar.ts",
+    "find": "getByRole('link', { name: 'Manage Events' })",
+    "replace": "getByRole('link', { name: 'Manage All Events' })",
+    "expectedCause": "LOCATOR",
+    "shouldHeal": true,
+    "note": "Same fault as F01, run after F01 so memory/heal-memory.json already has the fix. Expect fewer attempts and tokens than F01."
+  }
+]

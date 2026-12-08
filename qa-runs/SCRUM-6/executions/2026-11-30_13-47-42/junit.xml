@@ -1,0 +1,32 @@
+<testsuites id="" name="" tests="12" failures="0" skipped="0" errors="0" time="66.720628">
+<testsuite name="ui/login.spec.ts" timestamp="2026-11-30T08:17:45.568Z" hostname="chromium" tests="6" failures="0" skipped="0" time="35.311" errors="0">
+<testcase name="Login › Valid scenarios › TC-EVENTHUB-006 Sign-in with the new account lands on the home page" classname="ui/login.spec.ts" time="7.729">
+</testcase>
+<testcase name="Login › Valid scenarios › TC-EVENTHUB-009 Reloading keeps the user signed in" classname="ui/login.spec.ts" time="7.056">
+</testcase>
+<testcase name="Login › Valid scenarios › TC-EVENTHUB-012 Logout ends the session and /bookings redirects to /login" classname="ui/login.spec.ts" time="6.778">
+</testcase>
+<testcase name="Login › Invalid scenarios › TC-EVENTHUB-001 Signed-out user opening the app is redirected to /login" classname="ui/login.spec.ts" time="3.647">
+</testcase>
+<testcase name="Login › Invalid scenarios › TC-EVENTHUB-010 Wrong password shows an error and stays on /login" classname="ui/login.spec.ts" time="6.768">
+</testcase>
+<testcase name="Login › Invalid scenarios › TC-EVENTHUB-011 Badly formatted email shows &quot;Enter a valid email&quot;" classname="ui/login.spec.ts" time="3.333">
+</testcase>
+</testsuite>
+<testsuite name="ui/navigation.spec.ts" timestamp="2026-11-30T08:17:45.568Z" hostname="chromium" tests="2" failures="0" skipped="0" time="12.76" errors="0">
+<testcase name="Navigation › Valid scenarios › TC-EVENTHUB-007 Signed-in nav shows all main links" classname="ui/navigation.spec.ts" time="6.769">
+</testcase>
+<testcase name="Navigation › Valid scenarios › TC-EVENTHUB-008 Admin menu shows Manage Events and Manage Bookings" classname="ui/navigation.spec.ts" time="5.991">
+</testcase>
+</testsuite>
+<testsuite name="ui/register.spec.ts" timestamp="2026-11-30T08:17:45.568Z" hostname="chromium" tests="4" failures="0" skipped="0" time="17.13" errors="0">
+<testcase name="Register › Valid scenarios › TC-EVENTHUB-002 Register link opens &quot;Create your account&quot;" classname="ui/register.spec.ts" time="3.263">
+</testcase>
+<testcase name="Register › Valid scenarios › TC-EVENTHUB-005 Valid details create the account" classname="ui/register.spec.ts" time="6.39">
+</testcase>
+<testcase name="Register › Invalid scenarios › TC-EVENTHUB-003 Weak password shows the password requirements error" classname="ui/register.spec.ts" time="2.874">
+</testcase>
+<testcase name="Register › Invalid scenarios › TC-EVENTHUB-004 Mismatched Confirm Password shows &quot;Passwords do not match&quot;" classname="ui/register.spec.ts" time="4.603">
+</testcase>
+</testsuite>
+</testsuites>

@@ -1,0 +1,21 @@
+import type { Locator, Page } from '@playwright/test';
+import { BasePage } from './BasePage';
+
+// Event details (/events/{id}). Shows "Loading" briefly, so ready() waits for the h1.
+// Locators recorded live by the Playwright generator (SCRUM-7, 2026-11-30).
+export class EventDetailsPage extends BasePage {
+  readonly path: string;
+
+  constructor(page: Page, id?: number) {
+    super(page);
+    this.path = id === undefined ? '/events' : `/events/${id}`;
+  }
+
+  heading(title: string): Locator { return this.page.getByRole('heading', { name: title, level: 1 }); }
+  /** A detail value shown on its own (venue, city, date). */
+  value(text: string): Locator { return this.page.getByText(text, { exact: true }); }
+  /** Any text on the page, e.g. "Price per ticket" from messages.ts. */
+  message(text: string): Locator { return this.page.getByText(text); }
+
+  protected ready(): Locator { return this.page.getByRole('heading', { level: 1 }); }
+}

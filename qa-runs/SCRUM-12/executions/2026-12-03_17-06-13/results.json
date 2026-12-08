@@ -1,0 +1,955 @@
+{
+  "config": {
+    "argv": [
+      "/home/paragithape/.nvm/versions/node/v24.12.0/bin/node",
+      "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/node_modules/.bin/playwright",
+      "test",
+      "--grep",
+      "@SCRUM-12\\b",
+      "--retries=0"
+    ],
+    "configFile": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/playwright.config.ts",
+    "rootDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "snapshotDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://eventhub.rahulshettyacademy.com",
+          "headless": true,
+          "actionTimeout": 15000,
+          "navigationTimeout": 30000,
+          "screenshot": "only-on-failure",
+          "video": "retain-on-failure",
+          "trace": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "playwright-report"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "test-results/junit.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "api/auth.spec.ts",
+      "file": "api/auth.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Auth API",
+          "file": "api/auth.spec.ts",
+          "line": 10,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Valid scenarios",
+              "file": "api/auth.spec.ts",
+              "line": 11,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-SCRUM-12-001 Register with a new unique email returns 201 and a token",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-12",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 724,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Send POST /auth/register with a new unique email and a valid password (not printed).",
+                              "duration": 712
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:36:15.650Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "6bead371ebbc451c1152-821c0ce548dc39c5b805",
+                  "file": "api/auth.spec.ts",
+                  "line": 13,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM-12-005 Login with valid credentials returns 200, token and user",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-12",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 1018,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Register a new unique email via POST /auth/register.",
+                              "duration": 654
+                            },
+                            {
+                              "title": "2. Send POST /auth/login with the same email and password.",
+                              "duration": 356
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:36:16.409Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "6bead371ebbc451c1152-1afcd43d108e6909413a",
+                  "file": "api/auth.spec.ts",
+                  "line": 28,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM-12-008 GET /auth/me with a valid token returns the registered email",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-12",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 1575,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Register a new unique email via POST /auth/register and keep the token.",
+                              "duration": 807
+                            },
+                            {
+                              "title": "2. Send GET /auth/me with header `Authorization: Bearer <token>`.",
+                              "duration": 216
+                            },
+                            {
+                              "title": "3. Log in with the same credentials via POST /auth/login and send GET /auth/me with the login token.",
+                              "duration": 542
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:36:17.437Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "6bead371ebbc451c1152-73f54dced24047976cc7",
+                  "file": "api/auth.spec.ts",
+                  "line": 53,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM-12-015 Auth API responses arrive within 2 seconds",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-12",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 1422,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Send POST /auth/register with a new unique email and measure the response time.",
+                              "duration": 907
+                            },
+                            {
+                              "title": "2. Send POST /auth/login with the same credentials and measure the response time.",
+                              "duration": 168
+                            },
+                            {
+                              "title": "3. Send GET /auth/me with the token and measure the response time.",
+                              "duration": 342
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:36:19.025Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "6bead371ebbc451c1152-e44ab88e8c2e173f2ff4",
+                  "file": "api/auth.spec.ts",
+                  "line": 82,
+                  "column": 5
+                }
+              ]
+            },
+            {
+              "title": "Invalid scenarios",
+              "file": "api/auth.spec.ts",
+              "line": 117,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-SCRUM-12-002 Register with an already registered email returns 400",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-12",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 750,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Send POST /auth/register with a new unique email and a valid password.",
+                              "duration": 688
+                            },
+                            {
+                              "title": "2. Send POST /auth/register again with the same email.",
+                              "duration": 56
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:36:20.458Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "6bead371ebbc451c1152-ebe10a0765f19e12c132",
+                  "file": "api/auth.spec.ts",
+                  "line": 119,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM-12-003 Register with a badly formatted email returns 400",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-12",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 610,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Send POST /auth/register with a badly formatted email (for example without @) and a valid password.",
+                              "duration": 604
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:36:21.219Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "6bead371ebbc451c1152-d15b3f458ea616f3df54",
+                  "file": "api/auth.spec.ts",
+                  "line": 135,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM-12-004 Register with a password under 6 characters returns 400",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-12",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 979,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Send POST /auth/register with a unique email and a password of 5 characters.",
+                              "duration": 973
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:36:21.843Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "6bead371ebbc451c1152-9387f592c060b2828f8a",
+                  "file": "api/auth.spec.ts",
+                  "line": 144,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM-12-006 Login with a wrong password returns 400",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-12",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 767,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Register a new unique email via POST /auth/register.",
+                              "duration": 567
+                            },
+                            {
+                              "title": "2. Send POST /auth/login with that email and a different password.",
+                              "duration": 190
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:36:22.834Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "6bead371ebbc451c1152-9f1b08e248676482417c",
+                  "file": "api/auth.spec.ts",
+                  "line": 153,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM-12-007 Login with an email that has no account returns 404",
+                  "ok": false,
+                  "tags": [
+                    "api",
+                    "SCRUM-12",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 720,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m400\u001b[39m",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m400\u001b[39m\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/api/auth.spec.ts:173:35\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/api/auth.spec.ts:170:7",
+                            "location": {
+                              "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/api/auth.spec.ts",
+                              "column": 35,
+                              "line": 173
+                            },
+                            "snippet": " \u001b[90m 171 |\u001b[39m         \u001b[36mconst\u001b[39m response \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m api\u001b[33m.\u001b[39mpost(endpoints\u001b[33m.\u001b[39mauth\u001b[33m.\u001b[39mlogin\u001b[33m,\u001b[39m { data\u001b[33m:\u001b[39m { email\u001b[33m:\u001b[39m uniqueEmail()\u001b[33m,\u001b[39m password } })\u001b[33m;\u001b[39m\n \u001b[90m 172 |\u001b[39m         \u001b[90m// Expected: POST /auth/login returns 404.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 173 |\u001b[39m         expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(\u001b[35m404\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 174 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 175 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 176 |\u001b[39m"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/api/auth.spec.ts",
+                                "column": 35,
+                                "line": 173
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m400\u001b[39m\n\n  171 |         const response = await api.post(endpoints.auth.login, { data: { email: uniqueEmail(), password } });\n  172 |         // Expected: POST /auth/login returns 404.\n> 173 |         expect(response.status()).toBe(404);\n      |                                   ^\n  174 |       });\n  175 |     });\n  176 |\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/api/auth.spec.ts:173:35\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/api/auth.spec.ts:170:7"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Send POST /auth/login with that unregistered email and any password.",
+                              "duration": 704,
+                              "error": {
+                                "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m400\u001b[39m",
+                                "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m400\u001b[39m\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/api/auth.spec.ts:173:35\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/api/auth.spec.ts:170:7",
+                                "location": {
+                                  "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/api/auth.spec.ts",
+                                  "column": 35,
+                                  "line": 173
+                                },
+                                "snippet": " \u001b[90m 171 |\u001b[39m         \u001b[36mconst\u001b[39m response \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m api\u001b[33m.\u001b[39mpost(endpoints\u001b[33m.\u001b[39mauth\u001b[33m.\u001b[39mlogin\u001b[33m,\u001b[39m { data\u001b[33m:\u001b[39m { email\u001b[33m:\u001b[39m uniqueEmail()\u001b[33m,\u001b[39m password } })\u001b[33m;\u001b[39m\n \u001b[90m 172 |\u001b[39m         \u001b[90m// Expected: POST /auth/login returns 404.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 173 |\u001b[39m         expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(\u001b[35m404\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 174 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 175 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 176 |\u001b[39m"
+                              }
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:36:23.610Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/api-auth-Auth-API-Invalid--271d2--has-no-account-returns-404-chromium/error-context.md"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/api-auth-Auth-API-Invalid--271d2--has-no-account-returns-404-chromium/trace.zip"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/api/auth.spec.ts",
+                            "column": 35,
+                            "line": 173
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "6bead371ebbc451c1152-6c39089db8bc22ccd53e",
+                  "file": "api/auth.spec.ts",
+                  "line": 169,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM-12-009 GET /auth/me with no token returns 401",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-12",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 1380,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Send GET /auth/me without an Authorization header.",
+                              "duration": 1357
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:36:24.732Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "6bead371ebbc451c1152-ebd71b3fadce8cc4fa1c",
+                  "file": "api/auth.spec.ts",
+                  "line": 178,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM-12-010 GET /auth/me with a bad token returns 401",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-12",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 805,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Send GET /auth/me with header `Authorization: Bearer bad`.",
+                              "duration": 799
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:36:26.147Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "6bead371ebbc451c1152-8ba559a1df80d5bdce3a",
+                  "file": "api/auth.spec.ts",
+                  "line": 187,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "api/bookings.spec.ts",
+      "file": "api/bookings.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Bookings API",
+          "file": "api/bookings.spec.ts",
+          "line": 7,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Invalid scenarios",
+              "file": "api/bookings.spec.ts",
+              "line": 8,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-SCRUM-12-013 GET /bookings with no token returns 401",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-12",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 1335,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Send GET /bookings without an Authorization header.",
+                              "duration": 1329
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:36:26.966Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "26b3c8dc2883a8344772-7eb4a5545b02f2555f2f",
+                  "file": "api/bookings.spec.ts",
+                  "line": 10,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM-12-014 GET /bookings with a bad token returns 401",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-12",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 911,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Send GET /bookings with header `Authorization: Bearer bad`.",
+                              "duration": 906
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:36:28.311Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "26b3c8dc2883a8344772-a631bc3237d546ce05ab",
+                  "file": "api/bookings.spec.ts",
+                  "line": 19,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "api/events.spec.ts",
+      "file": "api/events.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Events API",
+          "file": "api/events.spec.ts",
+          "line": 7,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Invalid scenarios",
+              "file": "api/events.spec.ts",
+              "line": 31,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-SCRUM-12-011 GET /events with no token returns 401",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-12",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 559,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Send GET /events without an Authorization header.",
+                              "duration": 552
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:36:29.242Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "3d517f509f377792225a-8b2a89d107d9e6ab0505",
+                  "file": "api/events.spec.ts",
+                  "line": 33,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM-12-012 GET /events with a bad token returns 401",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-12",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 541,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Send GET /events with header `Authorization: Bearer bad`.",
+                              "duration": 534
+                            }
+                          ],
+                          "startTime": "2026-12-03T11:36:29.812Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "3d517f509f377792225a-813b7048d0c9e1b7401d",
+                  "file": "api/events.spec.ts",
+                  "line": 42,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-03T11:36:15.222Z",
+    "duration": 15164.666,
+    "expected": 14,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

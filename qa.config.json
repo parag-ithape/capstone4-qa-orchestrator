@@ -1,0 +1,47 @@
+{
+  "phases": {
+    "requirements": {
+      "maxTokens": 1000000,
+      "maxMinutes": 25
+    },
+    "testcases": {
+      "maxTokens": 500000,
+      "maxMinutes": 15
+    },
+    "automation": {
+      "maxTokens": 1800000,
+      "maxMinutes": 25
+    },
+    "healing": {
+      "maxTokens": 700000,
+      "maxMinutes": 15
+    }
+  },
+  "cacheReadWeight": 0.1,
+  "maxHealAttempts": 3,
+  "healingStaleHours": 2,
+  "pricesUsdPerMTok": {
+    "_note": "Anthropic API list prices per 1M tokens (checked 2026-12-03). Cache writes: 5m = 1.25x input, 1h = 2x input. Update here if prices change.",
+    "opus-5-5": {
+      "input": 4,
+      "output": 20,
+      "cacheWrite5m": 5,
+      "cacheWrite1h": 8,
+      "cacheRead": 0.2
+    },
+    "sonnet-5-5": {
+      "input": 2,
+      "output": 10,
+      "cacheWrite5m": 2.5,
+      "cacheWrite1h": 4,
+      "cacheRead": 0.1
+    },
+    "haiku-5-5": {
+      "input": 0.1,
+      "output": 0.5,
+      "cacheWrite5m": 0.125,
+      "cacheWrite1h": 0.2,
+      "cacheRead": 0.01
+    }
+  }
+}

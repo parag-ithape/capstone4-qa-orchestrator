@@ -1,0 +1,830 @@
+{
+  "config": {
+    "argv": [
+      "/home/paragithape/.nvm/versions/node/v24.12.0/bin/node",
+      "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/node_modules/.bin/playwright",
+      "test",
+      "--grep",
+      "@SCRUM-13\\b",
+      "--retries=0"
+    ],
+    "configFile": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/playwright.config.ts",
+    "rootDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "snapshotDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://eventhub.rahulshettyacademy.com",
+          "headless": true,
+          "actionTimeout": 15000,
+          "navigationTimeout": 30000,
+          "screenshot": "only-on-failure",
+          "video": "retain-on-failure",
+          "trace": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "playwright-report"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "test-results/junit.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "api/events.spec.ts",
+      "file": "api/events.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Events API",
+          "file": "api/events.spec.ts",
+          "line": 29,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Valid scenarios",
+              "file": "api/events.spec.ts",
+              "line": 34,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-SCRUM-13-001 Create an event returns 201 and availableSeats equals totalSeats",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-13"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 2818,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Send POST /events with all required fields (title, category, venue, city, eventDate, price, totalSeats).",
+                              "duration": 1284
+                            }
+                          ],
+                          "startTime": "2026-12-04T04:26:06.216Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "3d517f509f377792225a-0645497798b437935da1",
+                  "file": "api/events.spec.ts",
+                  "line": 57,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM-13-002 Get an event by id returns 200 with all event fields and isStatic=false",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-13"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 3448,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Send POST /events with all required fields.",
+                              "duration": 1655
+                            },
+                            {
+                              "title": "2. Send GET /events/{id} with the returned id.",
+                              "duration": 320
+                            }
+                          ],
+                          "startTime": "2026-12-04T04:26:09.073Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "3d517f509f377792225a-73e59687ba9bde22e430",
+                  "file": "api/events.spec.ts",
+                  "line": 68,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM-13-003 Price returned by GET matches the price sent",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-13"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 3325,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Send POST /events with price 500.",
+                              "duration": 1757
+                            },
+                            {
+                              "title": "2. Send GET /events/{id}.",
+                              "duration": 64
+                            },
+                            {
+                              "title": "3. Compare the price as a number (the API returns it as a string).",
+                              "duration": 0
+                            }
+                          ],
+                          "startTime": "2026-12-04T04:26:12.528Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "3d517f509f377792225a-4a8a43091b01beeb3f61",
+                  "file": "api/events.spec.ts",
+                  "line": 92,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM-13-004 Search by title returns the created event",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-13"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 3318,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Send POST /events with the unique title.",
+                              "duration": 1477
+                            },
+                            {
+                              "title": "2. Send GET /events?search=<title>.",
+                              "duration": 120
+                            }
+                          ],
+                          "startTime": "2026-12-04T04:26:15.864Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "3d517f509f377792225a-62f6db5d66c65068016d",
+                  "file": "api/events.spec.ts",
+                  "line": 114,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM-13-005 Category filter returns only events of that category",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-13"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 2749,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Send POST /events with category Conference.",
+                              "duration": 1222
+                            },
+                            {
+                              "title": "2. Send GET /events?category=Conference.",
+                              "duration": 133
+                            }
+                          ],
+                          "startTime": "2026-12-04T04:26:19.194Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "3d517f509f377792225a-057e59631cbbc542d3cf",
+                  "file": "api/events.spec.ts",
+                  "line": 132,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM-13-006 City filter returns only events in that city",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-13"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 2806,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Send POST /events with city Mumbai.",
+                              "duration": 1251
+                            },
+                            {
+                              "title": "2. Send GET /events?city=Mumbai.",
+                              "duration": 97
+                            }
+                          ],
+                          "startTime": "2026-12-04T04:26:21.959Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "3d517f509f377792225a-d581fa01884fb768d825",
+                  "file": "api/events.spec.ts",
+                  "line": 150,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM-13-007 List response has pagination with total, page, limit and totalPages",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-13"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 2604,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Send GET /events.",
+                              "duration": 1259
+                            }
+                          ],
+                          "startTime": "2026-12-04T04:26:24.776Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "3d517f509f377792225a-8905a7df8f5d1583f186",
+                  "file": "api/events.spec.ts",
+                  "line": 168,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM-13-008 Update the price with PUT and GET shows the new price",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-13",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 3072,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Send POST /events with price 500.",
+                              "duration": 1298
+                            },
+                            {
+                              "title": "2. Send PUT /events/{id} with the full event body (title, category, venue, city, eventDate, price, totalSeats) and the price changed to 750.",
+                              "duration": 57
+                            },
+                            {
+                              "title": "3. Send GET /events/{id}.",
+                              "duration": 66
+                            }
+                          ],
+                          "startTime": "2026-12-04T04:26:27.389Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "3d517f509f377792225a-f580012b02436b2ee97e",
+                  "file": "api/events.spec.ts",
+                  "line": 181,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM-13-013 Delete an event returns 200 and GET then returns 404",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-13",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 2765,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Send POST /events with all required fields.",
+                              "duration": 1300
+                            },
+                            {
+                              "title": "2. Send DELETE /events/{id}.",
+                              "duration": 56
+                            },
+                            {
+                              "title": "3. Send GET /events/{id}.",
+                              "duration": 52
+                            }
+                          ],
+                          "startTime": "2026-12-04T04:26:30.471Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "3d517f509f377792225a-2d4cd75beeda957f3397",
+                  "file": "api/events.spec.ts",
+                  "line": 206,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM-13-014 Every Events API call responds within 2 seconds",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-13"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 3151,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Time POST /events (all required fields).",
+                              "duration": 1313
+                            },
+                            {
+                              "title": "2. Time GET /events/{id}.",
+                              "duration": 80
+                            },
+                            {
+                              "title": "3. Time GET /events.",
+                              "duration": 201
+                            },
+                            {
+                              "title": "4. Time PUT /events/{id} (full body, new price).",
+                              "duration": 95
+                            },
+                            {
+                              "title": "5. Time DELETE /events/{id}.",
+                              "duration": 71
+                            }
+                          ],
+                          "startTime": "2026-12-04T04:26:33.245Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "3d517f509f377792225a-918df90bd4d56c6eed7f",
+                  "file": "api/events.spec.ts",
+                  "line": 228,
+                  "column": 5
+                }
+              ]
+            },
+            {
+              "title": "Invalid scenarios",
+              "file": "api/events.spec.ts",
+              "line": 273,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-SCRUM-13-009 Create without a required field returns 400 Validation failed naming the field",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-13"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 11009,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. For each field in title, category, venue, city, eventDate, price, totalSeats: send POST /events with a full valid body but without that field.",
+                              "duration": 9610
+                            }
+                          ],
+                          "startTime": "2026-12-04T04:26:36.406Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "3d517f509f377792225a-960c673d044c862b5ec5",
+                  "file": "api/events.spec.ts",
+                  "line": 293,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM-13-010 GET on an unknown id returns 404",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-13"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 3327,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Send GET /events/99999999.",
+                              "duration": 1603
+                            }
+                          ],
+                          "startTime": "2026-12-04T04:26:47.425Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "3d517f509f377792225a-1a685e6636d731822898",
+                  "file": "api/events.spec.ts",
+                  "line": 312,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM-13-011 PUT on an unknown id returns 404",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-13"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 2534,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Send PUT /events/99999999 with a full valid body (title, category, venue, city, eventDate, price, totalSeats).",
+                              "duration": 1249
+                            }
+                          ],
+                          "startTime": "2026-12-04T04:26:50.762Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "3d517f509f377792225a-bef2870565e041988abe",
+                  "file": "api/events.spec.ts",
+                  "line": 324,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM-13-012 DELETE on an unknown id returns 404",
+                  "ok": true,
+                  "tags": [
+                    "api",
+                    "SCRUM-13"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 2618,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Send DELETE /events/99999999.",
+                              "duration": 1271
+                            }
+                          ],
+                          "startTime": "2026-12-04T04:26:53.304Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "3d517f509f377792225a-81b40665a52a43ac68fe",
+                  "file": "api/events.spec.ts",
+                  "line": 336,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-04T04:26:05.790Z",
+    "duration": 50172.221000000005,
+    "expected": 14,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

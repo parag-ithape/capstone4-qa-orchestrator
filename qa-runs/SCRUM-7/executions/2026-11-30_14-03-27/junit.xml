@@ -1,0 +1,28 @@
+<testsuites id="" name="" tests="11" failures="0" skipped="0" errors="0" time="111.88809599999999">
+<testsuite name="api/events.spec.ts" timestamp="2026-11-30T08:40:35.524Z" hostname="chromium" tests="1" failures="0" skipped="0" time="3.509" errors="0">
+<testcase name="Events API › Valid scenarios › TC-EVENTHUB-011 Cleanup deletes the created event through the API" classname="api/events.spec.ts" time="3.509">
+</testcase>
+</testsuite>
+<testsuite name="ui/events.spec.ts" timestamp="2026-11-30T08:40:35.524Z" hostname="chromium" tests="10" failures="0" skipped="0" time="102.008" errors="0">
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-001 New Event form shows all fields" classname="ui/events.spec.ts" time="5.648">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-004 Valid event is created and listed with seats 20/20" classname="ui/events.spec.ts" time="8.456">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-005 Search by part of the title shows only that event" classname="ui/events.spec.ts" time="10.898">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-006 Search plus Category Workshop and City Pune still shows the event" classname="ui/events.spec.ts" time="13.638">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-008 Filters are kept in the URL and survive a reload" classname="ui/events.spec.ts" time="11.993">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-009 &quot;Clear filters&quot; brings back the full list" classname="ui/events.spec.ts" time="13.145">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-010 Event details match the created event" classname="ui/events.spec.ts" time="13.107">
+</testcase>
+<testcase name="Events › Invalid scenarios › TC-EVENTHUB-002 Empty form shows the required-field messages" classname="ui/events.spec.ts" time="6.023">
+</testcase>
+<testcase name="Events › Invalid scenarios › TC-EVENTHUB-003 Past date shows &quot;Must be a future date&quot;" classname="ui/events.spec.ts" time="7.506">
+</testcase>
+<testcase name="Events › Invalid scenarios › TC-EVENTHUB-007 Non-matching filters show &quot;No events found&quot;" classname="ui/events.spec.ts" time="11.594">
+</testcase>
+</testsuite>
+</testsuites>

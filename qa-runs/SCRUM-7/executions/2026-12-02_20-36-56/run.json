@@ -1,0 +1,52 @@
+{
+  "key": "SCRUM-7",
+  "type": "execution",
+  "started": "2026-12-02T15:06:56.030Z",
+  "by": "paragithape",
+  "phases": {
+    "automation": {
+      "start": "2026-12-02T15:06:56.030Z",
+      "end": "2026-12-02T15:09:23.729Z"
+    },
+    "healing": {
+      "start": "2026-12-02T15:10:53.875Z",
+      "end": "2026-12-02T15:11:00.314Z"
+    }
+  },
+  "baseUrl": "https://eventhub.rahulshettyacademy.com",
+  "analysis": "2026-11-30_13-52-07",
+  "playwright": "Version 1.65.1",
+  "browser": "chromium",
+  "eval": "F08",
+  "finished": "2026-12-02T15:08:03.475Z",
+  "result": {
+    "passed": 10,
+    "failed": 1,
+    "flaky": 0,
+    "skipped": 0
+  },
+  "tokens": {
+    "automation": {
+      "calls": 7,
+      "input": 14,
+      "cacheWrite": 28147,
+      "cacheRead": 351107,
+      "output": 3395,
+      "total": 382663,
+      "models": {
+        "opus-5-5": 3395
+      }
+    },
+    "healing": {
+      "calls": 1,
+      "input": 2,
+      "cacheWrite": 432,
+      "cacheRead": 52290,
+      "output": 731,
+      "total": 53455,
+      "models": {
+        "opus-5-5": 731
+      }
+    }
+  }
+}

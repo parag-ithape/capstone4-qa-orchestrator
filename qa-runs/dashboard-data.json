@@ -1,0 +1,4567 @@
+{
+  "generated": "2026-12-04 11:57",
+  "totals": {
+    "stories": 8,
+    "testCases": 105,
+    "automated": 91,
+    "passed": 98,
+    "failed": 7,
+    "healed": 2,
+    "reported": 5,
+    "tokens": 45487825,
+    "output": 463944,
+    "cost": {
+      "input": 0.004363999999999998,
+      "cacheWrite": 7.2854355,
+      "cacheRead": 8.024401000000001,
+      "output": 7.4776,
+      "total": 22.7918005
+    },
+    "minutes": 125,
+    "passRate": 93
+  },
+  "stories": [
+    {
+      "key": "SCRUM-6",
+      "scope": "SCRUM-6 (EH-01 Register, log in and log out)",
+      "jiraUrl": "https://pratjadhav01temp01.atlassian.net/browse/SCRUM-6",
+      "analysisRun": "2026-11-30_10-47-52",
+      "executionRun": "2026-11-30_12-07-21",
+      "resultsFrom": [
+        "2026-11-30_12-07-21 (heal rerun)"
+      ],
+      "analyses": 1,
+      "executions": 4,
+      "summaryPage": "SCRUM-6/executions/2026-11-30_12-07-21/summary.html",
+      "excel": "../test-cases/SCRUM-6.xlsx",
+      "phases": {
+        "requirements": {
+          "status": "APPROVED",
+          "requirements": 12,
+          "conflicts": 0,
+          "ms": 82000,
+          "tokens": {
+            "calls": 7,
+            "input": 16,
+            "cacheWrite": 33362,
+            "cacheRead": 346650,
+            "output": 4379,
+            "total": 384407,
+            "models": {
+              "opus-5-5": 4379
+            },
+            "cost": {
+              "input": 0.000064,
+              "cacheWrite": 0.266896,
+              "cacheRead": 0.06933,
+              "output": 0.08757999999999999,
+              "total": 0.42387
+            },
+            "costByModel": {
+              "opus-5-5": 0.42387
+            },
+            "unpriced": 0
+          }
+        },
+        "testcases": {
+          "status": "APPROVED",
+          "testCases": 12,
+          "automated": 12,
+          "ms": 482000,
+          "tokens": {
+            "calls": 29,
+            "input": 72,
+            "cacheWrite": 43604,
+            "cacheRead": 1692372,
+            "output": 15365,
+            "total": 1751413,
+            "models": {
+              "sonnet-5-5 (agent)": 4117,
+              "opus-5-5": 11248
+            },
+            "cost": {
+              "input": 0.000264,
+              "cacheWrite": 0.22892649999999995,
+              "cacheRead": 0.33104390000000006,
+              "output": 0.26613000000000003,
+              "total": 0.8263644
+            },
+            "costByModel": {
+              "sonnet-5-5 (agent)": 0.10312699999999998,
+              "opus-5-5": 0.7232374
+            },
+            "unpriced": 0
+          }
+        },
+        "automation": {
+          "status": "APPROVED",
+          "passed": 12,
+          "failed": 0,
+          "flaky": 0,
+          "notRun": 0,
+          "ms": 664000,
+          "tokens": {
+            "calls": 105,
+            "input": 222,
+            "cacheWrite": 124958,
+            "cacheRead": 6816547,
+            "output": 50439,
+            "total": 6992166,
+            "models": {
+              "sonnet-5-5 (agent)": 23588,
+              "opus-5-5": 26851
+            },
+            "cost": {
+              "input": 0.000575999999999999,
+              "cacheWrite": 0.6043515,
+              "cacheRead": 1.2033939,
+              "output": 0.7728999999999999,
+              "total": 2.5812213999999996
+            },
+            "costByModel": {
+              "sonnet-5-5 (agent)": 0.5757950000000001,
+              "opus-5-5": 2.0054264
+            },
+            "unpriced": 0
+          }
+        },
+        "healing": {
+          "status": "APPROVED",
+          "attempted": 1,
+          "healed": 0,
+          "notHealed": 1,
+          "ms": 350000,
+          "tokens": {
+            "calls": 22,
+            "input": 52,
+            "cacheWrite": 36459,
+            "cacheRead": 2739656,
+            "output": 11667,
+            "total": 2787834,
+            "models": {
+              "sonnet-5-5 (agent)": 4577,
+              "opus-5-5": 7090
+            },
+            "cost": {
+              "input": 0.00016000000000000004,
+              "cacheWrite": 0.1480175,
+              "cacheRead": 0.5282595999999999,
+              "output": 0.18757000000000001,
+              "total": 0.8640071
+            },
+            "costByModel": {
+              "sonnet-5-5 (agent)": 0.13078710000000002,
+              "opus-5-5": 0.73322
+            },
+            "unpriced": 0
+          }
+        }
+      },
+      "coverage": {
+        "covered": 12,
+        "total": 12
+      },
+      "testCases": [
+        {
+          "id": "TC-EVENTHUB-001",
+          "title": "Signed-out user opening the app is redirected to /login",
+          "covers": "REQ-EVENTHUB-01",
+          "priority": "High",
+          "module": "Login",
+          "scenario": "Invalid",
+          "file": "tests/ui/login.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-11-30_12-07-21 (heal rerun)",
+          "cause": "",
+          "error": "",
+          "duration": 2388,
+          "steps": [
+            {
+              "title": "1. With no session, open the app root `/`.",
+              "duration": 1739,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-EVENTHUB-002",
+          "title": "Register link opens \"Create your account\"",
+          "covers": "REQ-EVENTHUB-02",
+          "priority": "High",
+          "module": "Register",
+          "scenario": "Valid",
+          "file": "tests/ui/register.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-11-30_12-07-21 (heal rerun)",
+          "cause": "",
+          "error": "",
+          "duration": 2992,
+          "steps": [
+            {
+              "title": "1. Open `/login`.",
+              "duration": 1867,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Click the \"Register\" link.",
+              "duration": 36,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-EVENTHUB-003",
+          "title": "Weak password shows the password requirements error",
+          "covers": "REQ-EVENTHUB-03",
+          "priority": "High",
+          "module": "Register",
+          "scenario": "Invalid",
+          "file": "tests/ui/register.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-11-30_12-07-21 (heal rerun)",
+          "cause": "",
+          "error": "",
+          "duration": 3047,
+          "steps": [
+            {
+              "title": "1. Open `/register`.",
+              "duration": 2653,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Enter a unique email qa+<timestamp>@test.com.",
+              "duration": 15,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Enter Password `abc` and Confirm Password `abc`.",
+              "duration": 23,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "4. Click \"Create Account\".",
+              "duration": 48,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-EVENTHUB-004",
+          "title": "Mismatched Confirm Password shows \"Passwords do not match\"",
+          "covers": "REQ-EVENTHUB-04",
+          "priority": "High",
+          "module": "Register",
+          "scenario": "Invalid",
+          "file": "tests/ui/register.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-11-30_12-07-21 (heal rerun)",
+          "cause": "",
+          "error": "",
+          "duration": 3182,
+          "steps": [
+            {
+              "title": "1. Open `/register`.",
+              "duration": 2785,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Enter a unique email qa+<timestamp>@test.com.",
+              "duration": 18,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Enter Password `Test@12345` and Confirm Password `Test@99999`.",
+              "duration": 34,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "4. Click \"Create Account\".",
+              "duration": 45,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-EVENTHUB-005",
+          "title": "Valid details create the account",
+          "covers": "REQ-EVENTHUB-05",
+          "priority": "High",
+          "module": "Register",
+          "scenario": "Valid",
+          "file": "tests/ui/register.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-11-30_12-07-21 (heal rerun)",
+          "cause": "",
+          "error": "",
+          "duration": 5259,
+          "steps": [
+            {
+              "title": "1. Open `/register`.",
+              "duration": 1718,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Enter a unique email qa+<timestamp>@test.com.",
+              "duration": 16,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Enter Password `Test@12345` and Confirm Password `Test@12345`.",
+              "duration": 32,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "4. Click \"Create Account\".",
+              "duration": 1068,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "5. Sign in on `/login` with the same email and password.",
+              "duration": 1269,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-EVENTHUB-006",
+          "title": "Sign-in with the new account lands on the home page",
+          "covers": "REQ-EVENTHUB-06",
+          "priority": "High",
+          "module": "Login",
+          "scenario": "Valid",
+          "file": "tests/ui/login.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-11-30_12-07-21 (heal rerun)",
+          "cause": "",
+          "error": "",
+          "duration": 6170,
+          "steps": [
+            {
+              "title": "1. Register a new account (as in TC-EVENTHUB-005).",
+              "duration": 3744,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Open `/login`, enter the email and password, click \"Sign In\".",
+              "duration": 1252,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-EVENTHUB-007",
+          "title": "Signed-in nav shows all main links",
+          "covers": "REQ-EVENTHUB-07",
+          "priority": "High",
+          "module": "Navigation",
+          "scenario": "Valid",
+          "file": "tests/ui/navigation.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-11-30_12-07-21 (heal rerun)",
+          "cause": "",
+          "error": "",
+          "duration": 4992,
+          "steps": [
+            {
+              "title": "1. Register and sign in with a new account.",
+              "duration": 4615,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Look at the navigation bar on the home page.",
+              "duration": 20,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-EVENTHUB-008",
+          "title": "Admin menu shows Manage Events and Manage Bookings",
+          "covers": "REQ-EVENTHUB-08",
+          "priority": "High",
+          "module": "Navigation",
+          "scenario": "Valid",
+          "file": "tests/ui/navigation.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-11-30_12-07-21 (heal rerun)",
+          "cause": "",
+          "error": "",
+          "duration": 5138,
+          "steps": [
+            {
+              "title": "1. Register and sign in with a new account.",
+              "duration": 4744,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Click \"Admin\" in the nav.",
+              "duration": 76,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-EVENTHUB-009",
+          "title": "Reloading keeps the user signed in",
+          "covers": "REQ-EVENTHUB-09",
+          "priority": "High",
+          "module": "Login",
+          "scenario": "Valid",
+          "file": "tests/ui/login.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-11-30_12-07-21 (heal rerun)",
+          "cause": "",
+          "error": "",
+          "duration": 8787,
+          "steps": [
+            {
+              "title": "1. Register and sign in with a new account.",
+              "duration": 7627,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Reload the page.",
+              "duration": 677,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-EVENTHUB-010",
+          "title": "Wrong password shows an error and stays on /login",
+          "covers": "REQ-EVENTHUB-10",
+          "priority": "High",
+          "module": "Login",
+          "scenario": "Invalid",
+          "file": "tests/ui/login.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-11-30_12-07-21 (heal rerun)",
+          "cause": "TIMING",
+          "error": "",
+          "duration": 5415,
+          "steps": [
+            {
+              "title": "1. Register a new account.",
+              "duration": 3156,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Open `/login`, enter that email with password `Wrong@12345`, click \"Sign In\".",
+              "duration": 1602,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "failed",
+          "heal": "not healed",
+          "healCause": "ENVIRONMENT (was TIMING in 03-run-results)"
+        },
+        {
+          "id": "TC-EVENTHUB-011",
+          "title": "Badly formatted email shows \"Enter a valid email\"",
+          "covers": "REQ-EVENTHUB-11",
+          "priority": "High",
+          "module": "Login",
+          "scenario": "Invalid",
+          "file": "tests/ui/login.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-11-30_12-07-21 (heal rerun)",
+          "cause": "",
+          "error": "",
+          "duration": 2121,
+          "steps": [
+            {
+              "title": "1. Open `/login`.",
+              "duration": 1634,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Enter Email `not-an-email` and Password `Test@12345`, click \"Sign In\".",
+              "duration": 84,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-EVENTHUB-012",
+          "title": "Logout ends the session and /bookings redirects to /login",
+          "covers": "REQ-EVENTHUB-12",
+          "priority": "High",
+          "module": "Login",
+          "scenario": "Valid",
+          "file": "tests/ui/login.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-11-30_12-07-21 (heal rerun)",
+          "cause": "",
+          "error": "",
+          "duration": 6289,
+          "steps": [
+            {
+              "title": "1. Register and sign in with a new account.",
+              "duration": 5490,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Click \"Logout\".",
+              "duration": 70,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Open `/bookings`.",
+              "duration": 164,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        }
+      ],
+      "history": [
+        {
+          "run": "2026-11-30_12-07-21",
+          "passed": 11,
+          "failed": 1
+        },
+        {
+          "run": "2026-11-30_13-47-42",
+          "passed": 12,
+          "failed": 0
+        }
+      ]
+    },
+    {
+      "key": "SCRUM-7",
+      "scope": "SCRUM-7 (EH-02 Create an event and find it)",
+      "jiraUrl": "",
+      "analysisRun": "2026-11-30_13-52-07",
+      "executionRun": "2026-11-30_16-56-38",
+      "resultsFrom": [
+        "2026-11-30_16-56-38 (heal rerun)"
+      ],
+      "analyses": 1,
+      "executions": 8,
+      "summaryPage": "SCRUM-7/executions/2026-11-30_16-56-38/summary.html",
+      "excel": "../test-cases/SCRUM-7.xlsx",
+      "phases": {
+        "requirements": {
+          "status": "APPROVED",
+          "requirements": 12,
+          "conflicts": 0,
+          "ms": 197043,
+          "tokens": {
+            "calls": 29,
+            "input": 66,
+            "cacheWrite": 33811,
+            "cacheRead": 2007264,
+            "output": 11708,
+            "total": 2052849,
+            "models": {
+              "opus-5-5": 11708
+            },
+            "cost": {
+              "input": 0.000264,
+              "cacheWrite": 0.270488,
+              "cacheRead": 0.4014528000000001,
+              "output": 0.23415999999999998,
+              "total": 0.9063648
+            },
+            "costByModel": {
+              "opus-5-5": 0.9063648
+            },
+            "unpriced": 0
+          }
+        },
+        "testcases": {
+          "status": "APPROVED",
+          "testCases": 11,
+          "automated": 11,
+          "ms": 108024,
+          "tokens": {
+            "calls": 11,
+            "input": 24,
+            "cacheWrite": 33162,
+            "cacheRead": 573664,
+            "output": 14157,
+            "total": 621007,
+            "models": {
+              "sonnet-5-5 (agent)": 8234,
+              "opus-5-5": 5923
+            },
+            "cost": {
+              "input": 0.000072,
+              "cacheWrite": 0.1333345,
+              "cacheRead": 0.10439420000000002,
+              "output": 0.20079999999999998,
+              "total": 0.4386007
+            },
+            "costByModel": {
+              "sonnet-5-5 (agent)": 0.1526851,
+              "opus-5-5": 0.28591560000000005
+            },
+            "unpriced": 0
+          }
+        },
+        "automation": {
+          "status": "APPROVED",
+          "passed": 10,
+          "failed": 1,
+          "flaky": 0,
+          "notRun": 0,
+          "ms": 238246,
+          "tokens": {
+            "calls": 2,
+            "input": 4,
+            "cacheWrite": 5510,
+            "cacheRead": 315418,
+            "output": 2550,
+            "total": 323482,
+            "models": {
+              "opus-5-5": 2550
+            },
+            "cost": {
+              "input": 0.000016,
+              "cacheWrite": 0.044079999999999994,
+              "cacheRead": 0.0630836,
+              "output": 0.051000000000000004,
+              "total": 0.15817960000000003
+            },
+            "costByModel": {
+              "opus-5-5": 0.15817960000000003
+            },
+            "unpriced": 0
+          }
+        },
+        "healing": {
+          "status": "APPROVED",
+          "attempted": 1,
+          "healed": 1,
+          "notHealed": 0,
+          "ms": 350303,
+          "tokens": {
+            "calls": 16,
+            "input": 40,
+            "cacheWrite": 35627,
+            "cacheRead": 1650948,
+            "output": 7215,
+            "total": 1693830,
+            "models": {
+              "sonnet-5-5 (agent)": 2673,
+              "opus-5-5": 4542
+            },
+            "cost": {
+              "input": 0.000124,
+              "cacheWrite": 0.1353665,
+              "cacheRead": 0.31775529999999996,
+              "output": 0.11757000000000001,
+              "total": 0.5708158000000001
+            },
+            "costByModel": {
+              "sonnet-5-5 (agent)": 0.10722280000000001,
+              "opus-5-5": 0.463593
+            },
+            "unpriced": 0
+          }
+        }
+      },
+      "coverage": {
+        "covered": 12,
+        "total": 12
+      },
+      "testCases": [
+        {
+          "id": "TC-EVENTHUB-001",
+          "title": "New Event form shows all fields",
+          "covers": "REQ-EVENTHUB-01",
+          "priority": "High",
+          "module": "Events",
+          "scenario": "Valid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-11-30_16-56-38 (heal rerun)",
+          "cause": "-",
+          "error": "",
+          "duration": 3367,
+          "steps": [
+            {
+              "title": "1. Open Admin > Manage Events (/admin/events).",
+              "duration": 2421,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Look at the \"+ New Event\" form.",
+              "duration": 8,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-EVENTHUB-002",
+          "title": "Empty form shows the required-field messages",
+          "covers": "REQ-EVENTHUB-02",
+          "priority": "High",
+          "module": "Events",
+          "scenario": "Invalid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-11-30_16-56-38 (heal rerun)",
+          "cause": "-",
+          "error": "",
+          "duration": 3672,
+          "steps": [
+            {
+              "title": "1. Open /admin/events.",
+              "duration": 2584,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Leave all fields empty and click \"+ Add Event\".",
+              "duration": 60,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-EVENTHUB-003",
+          "title": "Past date shows \"Must be a future date\"",
+          "covers": "REQ-EVENTHUB-03",
+          "priority": "High",
+          "module": "Events",
+          "scenario": "Invalid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-11-30_16-56-38 (heal rerun)",
+          "cause": "-",
+          "error": "",
+          "duration": 3273,
+          "steps": [
+            {
+              "title": "1. Open /admin/events.",
+              "duration": 2457,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Fill Title (unique, with a timestamp), Category Workshop, City Pune, Venue and Total Seats 20.",
+              "duration": 94,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Enter a past date in Event Date & Time.",
+              "duration": 6,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "4. Click \"+ Add Event\".",
+              "duration": 41,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-EVENTHUB-004",
+          "title": "Valid event is created and listed with seats 20/20",
+          "covers": "REQ-EVENTHUB-04, REQ-EVENTHUB-05",
+          "priority": "High",
+          "module": "Events",
+          "scenario": "Valid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-11-30_16-56-38 (heal rerun)",
+          "cause": "-",
+          "error": "",
+          "duration": 8700,
+          "steps": [
+            {
+              "title": "1. Open /admin/events.",
+              "duration": 3214,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Fill Title (unique), Category Workshop, City Pune, Venue, a future Event Date & Time, Price and Total Seats 20.",
+              "duration": 101,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Click \"+ Add Event\" and check the message right away (toasts close after 4.5 s).",
+              "duration": 399,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "4. Find the new event in the All Events table.",
+              "duration": 341,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-EVENTHUB-005",
+          "title": "Search by part of the title shows only that event",
+          "covers": "REQ-EVENTHUB-06",
+          "priority": "High",
+          "module": "Events",
+          "scenario": "Valid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-11-30_16-56-38 (heal rerun)",
+          "cause": "-",
+          "error": "",
+          "duration": 7556,
+          "steps": [
+            {
+              "title": "1. Open /events.",
+              "duration": 4632,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Type part of the event's unique title into \"Search events, venues…\".",
+              "duration": 16,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Wait for the results to update (about 300 ms after typing stops).",
+              "duration": 845,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-EVENTHUB-006",
+          "title": "Search plus Category Workshop and City Pune still shows the event",
+          "covers": "REQ-EVENTHUB-07",
+          "priority": "High",
+          "module": "Events",
+          "scenario": "Valid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-11-30_16-56-38 (heal rerun)",
+          "cause": "-",
+          "error": "",
+          "duration": 7310,
+          "steps": [
+            {
+              "title": "1. Open /events and type part of the unique title into \"Search events, venues…\".",
+              "duration": 3928,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Select Category Workshop and wait for the URL to update.",
+              "duration": 209,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Select City Pune and wait for the URL to update.",
+              "duration": 214,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-EVENTHUB-007",
+          "title": "Non-matching filters show \"No events found\"",
+          "covers": "REQ-EVENTHUB-08",
+          "priority": "High",
+          "module": "Events",
+          "scenario": "Invalid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-11-30_16-56-38 (heal rerun)",
+          "cause": "-",
+          "error": "",
+          "duration": 4912,
+          "steps": [
+            {
+              "title": "1. Open /events and type part of the unique title into \"Search events, venues…\".",
+              "duration": 3096,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Select a city that doesn't match the event (for example Mumbai) and wait for the URL to update.",
+              "duration": 214,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-EVENTHUB-008",
+          "title": "Filters are kept in the URL and survive a reload",
+          "covers": "REQ-EVENTHUB-09",
+          "priority": "High",
+          "module": "Events",
+          "scenario": "Valid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "failed",
+          "resultRun": "2026-11-30_16-56-38 (heal rerun)",
+          "cause": "-",
+          "error": "Test timeout of 30000ms exceeded.",
+          "duration": 33659,
+          "steps": [
+            {
+              "title": "1. Open /events and type part of the unique title into \"Search events, venues…\".",
+              "duration": 30005,
+              "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "passed",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-EVENTHUB-009",
+          "title": "\"Clear filters\" brings back the full list",
+          "covers": "REQ-EVENTHUB-10",
+          "priority": "High",
+          "module": "Events",
+          "scenario": "Valid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-11-30_16-56-38 (heal rerun)",
+          "cause": "LOCATOR",
+          "error": "",
+          "duration": 6258,
+          "steps": [
+            {
+              "title": "1. Open /events and note the full list.",
+              "duration": 3066,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Type part of the unique title into \"Search events, venues…\" so only the created event is shown.",
+              "duration": 1308,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Click \"Clear filters\".",
+              "duration": 30,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "failed",
+          "heal": "Healed (3/3 passes)",
+          "healCause": "LOCATOR"
+        },
+        {
+          "id": "TC-EVENTHUB-010",
+          "title": "Event details match the created event",
+          "covers": "REQ-EVENTHUB-11",
+          "priority": "High",
+          "module": "Events",
+          "scenario": "Valid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-11-30_16-56-38 (heal rerun)",
+          "cause": "-",
+          "error": "",
+          "duration": 9875,
+          "steps": [
+            {
+              "title": "1. Open /events and search for the created event.",
+              "duration": 6425,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Open the event (/events/{id}).",
+              "duration": 854,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-EVENTHUB-011",
+          "title": "Cleanup deletes the created event through the API",
+          "covers": "REQ-EVENTHUB-12",
+          "priority": "Medium",
+          "module": "Events API",
+          "scenario": "Valid",
+          "file": "tests/api/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-11-30_16-56-38 (heal rerun)",
+          "cause": "-",
+          "error": "",
+          "duration": 2086,
+          "steps": [
+            {
+              "title": "Precondition: create an event (Workshop, Pune, future date, 20 seats) with POST /events.",
+              "duration": 1020,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "1. Send DELETE /events/{id} for the created event with the test account's token.",
+              "duration": 180,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        }
+      ],
+      "history": [
+        {
+          "run": "2026-11-30_14-03-27",
+          "passed": 11,
+          "failed": 0
+        },
+        {
+          "run": "2026-11-30_16-56-38",
+          "passed": 10,
+          "failed": 1
+        },
+        {
+          "run": "2026-11-30_17-10-50",
+          "passed": 10,
+          "failed": 1
+        },
+        {
+          "run": "2026-11-30_17-12-47",
+          "passed": 11,
+          "failed": 0
+        },
+        {
+          "run": "2026-11-30_21-14-53",
+          "passed": 11,
+          "failed": 0
+        }
+      ]
+    },
+    {
+      "key": "SCRUM-8",
+      "scope": "SCRUM-8 – EH-03: Book a ticket",
+      "jiraUrl": "",
+      "analysisRun": "2026-12-03_21-16-38",
+      "executionRun": "2026-12-03_21-21-31",
+      "resultsFrom": [
+        "2026-12-03_21-21-31 (heal rerun)"
+      ],
+      "analyses": 1,
+      "executions": 1,
+      "summaryPage": "SCRUM-8/executions/2026-12-03_21-21-31/summary.html",
+      "excel": "../test-cases/SCRUM-8.xlsx",
+      "phases": {
+        "requirements": {
+          "status": "APPROVED",
+          "requirements": 12,
+          "conflicts": 1,
+          "ms": 39460,
+          "tokens": {
+            "calls": 6,
+            "input": 16,
+            "cacheWrite": 8154,
+            "cacheRead": 332484,
+            "output": 3999,
+            "total": 344653,
+            "models": {
+              "opus-5-5": 3999
+            },
+            "cost": {
+              "input": 0.000064,
+              "cacheWrite": 0.065232,
+              "cacheRead": 0.06649680000000001,
+              "output": 0.07998,
+              "total": 0.2117728
+            },
+            "costByModel": {
+              "opus-5-5": 0.2117728
+            },
+            "unpriced": 0
+          }
+        },
+        "testcases": {
+          "status": "APPROVED",
+          "testCases": 13,
+          "automated": 13,
+          "ms": 113109,
+          "tokens": {
+            "calls": 10,
+            "input": 22,
+            "cacheWrite": 37447,
+            "cacheRead": 375580,
+            "output": 16727,
+            "total": 429776,
+            "models": {
+              "sonnet-5-5 (agent)": 10511,
+              "opus-5-5": 6216
+            },
+            "cost": {
+              "input": 0.000064,
+              "cacheWrite": 0.1677795,
+              "cacheRead": 0.0653346,
+              "output": 0.22943000000000002,
+              "total": 0.4626081
+            },
+            "costByModel": {
+              "sonnet-5-5 (agent)": 0.1748229,
+              "opus-5-5": 0.2877852
+            },
+            "unpriced": 0
+          }
+        },
+        "automation": {
+          "status": "APPROVED",
+          "passed": 12,
+          "failed": 1,
+          "flaky": 0,
+          "notRun": 0,
+          "ms": 633843,
+          "tokens": {
+            "calls": 56,
+            "input": 114,
+            "cacheWrite": 102539,
+            "cacheRead": 3504758,
+            "output": 36570,
+            "total": 3643981,
+            "models": {
+              "sonnet-5-5 (agent)": 16212,
+              "opus-5-5": 20358
+            },
+            "cost": {
+              "input": 0.00031999999999999986,
+              "cacheWrite": 0.5305445000000001,
+              "cacheRead": 0.5953733999999999,
+              "output": 0.5692799999999999,
+              "total": 1.6955179
+            },
+            "costByModel": {
+              "sonnet-5-5 (agent)": 0.3995467,
+              "opus-5-5": 1.2959712
+            },
+            "unpriced": 0
+          }
+        },
+        "healing": {
+          "status": "APPROVED",
+          "attempted": 2,
+          "healed": 1,
+          "notHealed": 1,
+          "ms": 490113,
+          "tokens": {
+            "calls": 10,
+            "input": 22,
+            "cacheWrite": 28196,
+            "cacheRead": 1018792,
+            "output": 6145,
+            "total": 1053155,
+            "models": {
+              "sonnet-5-5 (agent)": 1560,
+              "opus-5-5": 4585
+            },
+            "cost": {
+              "input": 0.00007599999999999999,
+              "cacheWrite": 0.1118995,
+              "cacheRead": 0.20133,
+              "output": 0.1073,
+              "total": 0.4206055000000001
+            },
+            "costByModel": {
+              "sonnet-5-5 (agent)": 0.06970789999999999,
+              "opus-5-5": 0.35089760000000003
+            },
+            "unpriced": 0
+          }
+        }
+      },
+      "coverage": {
+        "covered": 12,
+        "total": 12
+      },
+      "testCases": [
+        {
+          "id": "TC-SCRUM8-001",
+          "title": "Book Now opens the event page",
+          "covers": "REQ-SCRUM8-01",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_21-21-31 (heal rerun)",
+          "cause": "",
+          "error": "",
+          "duration": 6015,
+          "steps": [
+            {
+              "title": "1. Open /events and find the event-card of the created event.",
+              "duration": 3479,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Click its book-now-btn.",
+              "duration": 64,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM8-002",
+          "title": "Quantity stepper starts at 1",
+          "covers": "REQ-SCRUM8-02",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_21-21-31 (heal rerun)",
+          "cause": "",
+          "error": "",
+          "duration": 5472,
+          "steps": [
+            {
+              "title": "1. Open the created event page (/events/{id}).",
+              "duration": 3796,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Read the ticket quantity next to the - / + stepper.",
+              "duration": 16,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM8-003",
+          "title": "Stepper stops at max (lower of 10 and seats left)",
+          "covers": "REQ-SCRUM8-03",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_21-21-31 (heal rerun)",
+          "cause": "",
+          "error": "",
+          "duration": 5899,
+          "steps": [
+            {
+              "title": "1. Open the created event page (20 seats).",
+              "duration": 3374,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Click + repeatedly (more than 10 times).",
+              "duration": 747,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Read the quantity and the \"(max N)\" label.",
+              "duration": 41,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM8-004",
+          "title": "Stepper stops at seats left when below 10",
+          "covers": "REQ-SCRUM8-03",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_21-21-31 (heal rerun)",
+          "cause": "",
+          "error": "",
+          "duration": 5116,
+          "steps": [
+            {
+              "title": "1. Through the API, book seats on the event so that fewer than 10 are left (one booking of 10 and one of 5, leaving 5).",
+              "duration": 154,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Open the event page.",
+              "duration": 2761,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Click + repeatedly.",
+              "duration": 402,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "4. Read the quantity and the \"(max N)\" label.",
+              "duration": 49,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM8-005",
+          "title": "Summary shows price x tickets",
+          "covers": "REQ-SCRUM8-04",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "failed",
+          "resultRun": "2026-12-03_21-21-31 (heal rerun)",
+          "cause": "UNKNOWN",
+          "error": "Error: expect(locator).toBeVisible() failed",
+          "duration": 16625,
+          "steps": [
+            {
+              "title": "1. Open the created event page.",
+              "duration": 3557,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Click + so the quantity is 3.",
+              "duration": 173,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Read the booking summary.",
+              "duration": 10015,
+              "error": "Error: expect(locator).toBeVisible() failed",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "not healed (cause not healable)",
+          "healCause": "UNKNOWN"
+        },
+        {
+          "id": "TC-SCRUM8-006",
+          "title": "Summary total equals price x quantity",
+          "covers": "REQ-SCRUM8-05",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_21-21-31 (heal rerun)",
+          "cause": "",
+          "error": "",
+          "duration": 5322,
+          "steps": [
+            {
+              "title": "1. Open the created event page.",
+              "duration": 3398,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Click + so the quantity is 3.",
+              "duration": 177,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Read the Total in the summary.",
+              "duration": 24,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM8-007",
+          "title": "Invalid name shows error",
+          "covers": "REQ-SCRUM8-06",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Invalid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_21-21-31 (heal rerun)",
+          "cause": "",
+          "error": "",
+          "duration": 5208,
+          "steps": [
+            {
+              "title": "1. Open the created event page.",
+              "duration": 3285,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Enter a 1-character Full Name, a valid email and a valid 10-digit phone.",
+              "duration": 73,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Click Confirm Booking.",
+              "duration": 84,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM8-008",
+          "title": "Invalid email shows error",
+          "covers": "REQ-SCRUM8-07",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Invalid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_21-21-31 (heal rerun)",
+          "cause": "",
+          "error": "",
+          "duration": 5269,
+          "steps": [
+            {
+              "title": "1. Open the created event page.",
+              "duration": 3258,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Enter a valid Full Name, an invalid customer-email (e.g. \"abc\") and a valid 10-digit phone.",
+              "duration": 77,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Click Confirm Booking.",
+              "duration": 81,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM8-009",
+          "title": "Invalid phone shows error",
+          "covers": "REQ-SCRUM8-08",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Invalid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_21-21-31 (heal rerun)",
+          "cause": "",
+          "error": "",
+          "duration": 5127,
+          "steps": [
+            {
+              "title": "1. Open the created event page.",
+              "duration": 3382,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Enter a valid Full Name, a valid email and a Phone Number with fewer than 10 digits (e.g. \"12345\").",
+              "duration": 77,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Click Confirm Booking.",
+              "duration": 57,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM8-010",
+          "title": "Valid booking shows confirmation",
+          "covers": "REQ-SCRUM8-09",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_21-21-31 (heal rerun)",
+          "cause": "",
+          "error": "",
+          "duration": 5707,
+          "steps": [
+            {
+              "title": "1. Open the created event page.",
+              "duration": 2574,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Click + so the quantity is 2.",
+              "duration": 87,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Enter a valid Full Name, a valid customer-email and a valid Phone Number (10 digits).",
+              "duration": 101,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "4. Click Confirm Booking.",
+              "duration": 83,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM8-011",
+          "title": "View My Bookings shows matching booking card",
+          "covers": "REQ-SCRUM8-10",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_21-21-31 (heal rerun)",
+          "cause": "",
+          "error": "",
+          "duration": 5605,
+          "steps": [
+            {
+              "title": "1. Open the created event page, set quantity 2, fill valid details and click Confirm Booking.",
+              "duration": 3552,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Note the Booking Ref and total on the confirmation.",
+              "duration": 44,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Click \"View My Bookings\" (/bookings).",
+              "duration": 69,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "4. Find the booking-card with the same booking-id.",
+              "duration": 237,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM8-012",
+          "title": "Available seats drop by quantity booked",
+          "covers": "REQ-SCRUM8-11",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_21-21-31 (heal rerun)",
+          "cause": "",
+          "error": "",
+          "duration": 5970,
+          "steps": [
+            {
+              "title": "1. Open the created event page and note the available seats (20).",
+              "duration": 3218,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Set quantity 2, fill valid details and click Confirm Booking.",
+              "duration": 585,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Return to the event page (/events/{id}).",
+              "duration": 455,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM8-013",
+          "title": "Event with 0 seats left shows SOLD OUT",
+          "covers": "REQ-SCRUM8-12",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Invalid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_21-21-31 (heal rerun)",
+          "cause": "LOCATOR",
+          "error": "",
+          "duration": 6999,
+          "steps": [
+            {
+              "title": "1. Open /events and find the event-card of the sold-out event.",
+              "duration": 3950,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Open the event page (/events/{id}).",
+              "duration": 779,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "failed",
+          "heal": "healed (3/3 passes with --repeat-each=3)",
+          "healCause": "LOCATOR"
+        }
+      ],
+      "history": [
+        {
+          "run": "2026-12-03_21-21-31",
+          "passed": 0,
+          "failed": 0
+        },
+        {
+          "run": "2026-12-03_21-21-31",
+          "passed": 11,
+          "failed": 2
+        }
+      ]
+    },
+    {
+      "key": "SCRUM-9",
+      "scope": "SCRUM-9 (EH-04 Check refund eligibility and cancel a booking)",
+      "jiraUrl": "",
+      "analysisRun": "2026-12-03_14-44-21",
+      "executionRun": "2026-12-03_16-20-06",
+      "resultsFrom": [
+        "2026-12-03_16-20-06"
+      ],
+      "analyses": 1,
+      "executions": 1,
+      "summaryPage": "SCRUM-9/executions/2026-12-03_16-20-06/summary.html",
+      "excel": "../test-cases/SCRUM-9.xlsx",
+      "phases": {
+        "requirements": {
+          "status": "APPROVED",
+          "requirements": 13,
+          "conflicts": 0,
+          "ms": 72613,
+          "tokens": {
+            "calls": 14,
+            "input": 32,
+            "cacheWrite": 18592,
+            "cacheRead": 808093,
+            "output": 6524,
+            "total": 833241,
+            "models": {
+              "opus-5-5": 6524
+            },
+            "cost": {
+              "input": 0.00012800000000000002,
+              "cacheWrite": 0.14873599999999998,
+              "cacheRead": 0.1616186,
+              "output": 0.13047999999999998,
+              "total": 0.4409626
+            },
+            "costByModel": {
+              "opus-5-5": 0.4409626
+            },
+            "unpriced": 0
+          }
+        },
+        "testcases": {
+          "status": "APPROVED",
+          "testCases": 13,
+          "automated": 13,
+          "ms": 109717,
+          "tokens": {
+            "calls": 14,
+            "input": 30,
+            "cacheWrite": 47584,
+            "cacheRead": 556047,
+            "output": 14041,
+            "total": 617702,
+            "models": {
+              "sonnet-5-5 (agent)": 10372,
+              "opus-5-5": 3669
+            },
+            "cost": {
+              "input": 0.000084,
+              "cacheWrite": 0.1945905,
+              "cacheRead": 0.09456450000000001,
+              "output": 0.17710000000000004,
+              "total": 0.46633899999999995
+            },
+            "costByModel": {
+              "sonnet-5-5 (agent)": 0.20498339999999998,
+              "opus-5-5": 0.2613556
+            },
+            "unpriced": 0
+          }
+        },
+        "automation": {
+          "status": "APPROVED",
+          "passed": 11,
+          "failed": 2,
+          "flaky": 0,
+          "notRun": 0,
+          "ms": 773251,
+          "tokens": {
+            "calls": 56,
+            "input": 118,
+            "cacheWrite": 147135,
+            "cacheRead": 3663050,
+            "output": 59192,
+            "total": 3869495,
+            "models": {
+              "opus-5-5": 31415,
+              "sonnet-5-5 (agent)": 27777
+            },
+            "cost": {
+              "input": 0.00035199999999999967,
+              "cacheWrite": 0.8007865000000001,
+              "cacheRead": 0.6641837,
+              "output": 0.90607,
+              "total": 2.3713922000000003
+            },
+            "costByModel": {
+              "opus-5-5": 1.8540334000000003,
+              "sonnet-5-5 (agent)": 0.5173588
+            },
+            "unpriced": 0
+          }
+        },
+        "healing": {
+          "status": "APPROVED",
+          "attempted": 2,
+          "healed": 0,
+          "notHealed": 2,
+          "ms": 16170,
+          "tokens": {
+            "calls": 1,
+            "input": 2,
+            "cacheWrite": 3843,
+            "cacheRead": 126306,
+            "output": 2063,
+            "total": 132214,
+            "models": {
+              "opus-5-5": 2063
+            },
+            "cost": {
+              "input": 0.000008,
+              "cacheWrite": 0.030744,
+              "cacheRead": 0.0252612,
+              "output": 0.04126,
+              "total": 0.0972732
+            },
+            "costByModel": {
+              "opus-5-5": 0.0972732
+            },
+            "unpriced": 0
+          }
+        }
+      },
+      "coverage": {
+        "covered": 13,
+        "total": 13
+      },
+      "testCases": [
+        {
+          "id": "TC-SCRUM9-001",
+          "title": "My Bookings lists both bookings as cards",
+          "covers": "REQ-SCRUM9-01",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_16-20-06",
+          "cause": "",
+          "error": "",
+          "duration": 8486,
+          "steps": [
+            {
+              "title": "1. Open /bookings.",
+              "duration": 6475,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Find the booking-card elements for the 1-ticket and the 3-ticket bookings.",
+              "duration": 15,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Read the booking-id, the event and the total on each card.",
+              "duration": 35,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM9-002",
+          "title": "View Details opens the booking details page",
+          "covers": "REQ-SCRUM9-02",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_16-20-06",
+          "cause": "",
+          "error": "",
+          "duration": 5636,
+          "steps": [
+            {
+              "title": "1. Open /bookings.",
+              "duration": 3058,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Click \"View Details\" on the booking card.",
+              "duration": 56,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM9-003",
+          "title": "Booking details page shows all sections",
+          "covers": "REQ-SCRUM9-03",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_16-20-06",
+          "cause": "",
+          "error": "",
+          "duration": 5890,
+          "steps": [
+            {
+              "title": "1. Open /bookings/{id} through \"View Details\" on the booking card.",
+              "duration": 3559,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Check the sections on the page.",
+              "duration": 870,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM9-004",
+          "title": "Total Paid equals price x tickets",
+          "covers": "REQ-SCRUM9-04",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_16-20-06",
+          "cause": "",
+          "error": "",
+          "duration": 5217,
+          "steps": [
+            {
+              "title": "1. Open the booking details page of the 1-ticket booking and read \"Total Paid\" in Payment Summary.",
+              "duration": 3220,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Open the booking details page of the 3-ticket booking and read \"Total Paid\" in Payment Summary.",
+              "duration": 508,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Compare each value as a number with the event price x tickets.",
+              "duration": 1,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM9-005",
+          "title": "Refund check shows the checking message before the result",
+          "covers": "REQ-SCRUM9-05",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "failed",
+          "resultRun": "2026-12-03_16-20-06",
+          "cause": "APP_BUG",
+          "error": "Error: expect(locator).toHaveText(expected) failed",
+          "duration": 15191,
+          "steps": [
+            {
+              "title": "1. Open the booking details page.",
+              "duration": 2670,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Click \"Check eligibility for refund?\".",
+              "duration": 56,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Right after the click, read the refund-spinner text.",
+              "duration": 10008,
+              "error": "Error: expect(locator).toHaveText(expected) failed",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "not healed (app bug)",
+          "healCause": "APP_BUG"
+        },
+        {
+          "id": "TC-SCRUM9-006",
+          "title": "1-ticket booking is eligible for refund",
+          "covers": "REQ-SCRUM9-06",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_16-20-06",
+          "cause": "",
+          "error": "",
+          "duration": 10546,
+          "steps": [
+            {
+              "title": "1. Open the booking details page of the 1-ticket booking.",
+              "duration": 3432,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Click \"Check eligibility for refund?\".",
+              "duration": 31,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Wait for the result.",
+              "duration": 4350,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM9-007",
+          "title": "3-ticket booking is not eligible for refund",
+          "covers": "REQ-SCRUM9-07",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_16-20-06",
+          "cause": "",
+          "error": "",
+          "duration": 11486,
+          "steps": [
+            {
+              "title": "1. Open the booking details page of the 3-ticket booking.",
+              "duration": 3285,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Click \"Check eligibility for refund?\".",
+              "duration": 33,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Wait for the result.",
+              "duration": 4351,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM9-008",
+          "title": "Cancel Booking asks for confirmation",
+          "covers": "REQ-SCRUM9-08",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_16-20-06",
+          "cause": "",
+          "error": "",
+          "duration": 4314,
+          "steps": [
+            {
+              "title": "1. Open /bookings.",
+              "duration": 2499,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Click \"Cancel Booking\" on the 3-ticket booking card.",
+              "duration": 35,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM9-009",
+          "title": "Confirming the cancellation shows a success message",
+          "covers": "REQ-SCRUM9-09",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_16-20-06",
+          "cause": "",
+          "error": "",
+          "duration": 4578,
+          "steps": [
+            {
+              "title": "1. Open /bookings.",
+              "duration": 2681,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Click \"Cancel Booking\" on the 3-ticket booking card.",
+              "duration": 81,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Click \"Yes, cancel it\".",
+              "duration": 338,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "4. Read the toast right after the click.",
+              "duration": 215,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM9-010",
+          "title": "Cancelled booking is no longer listed in My Bookings",
+          "covers": "REQ-SCRUM9-10",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_16-20-06",
+          "cause": "",
+          "error": "",
+          "duration": 5648,
+          "steps": [
+            {
+              "title": "1. Open /bookings.",
+              "duration": 3102,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Cancel the 3-ticket booking with \"Cancel Booking\" and \"Yes, cancel it\".",
+              "duration": 509,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Check the booking cards on /bookings.",
+              "duration": 309,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM9-011",
+          "title": "Available seats go back up by 3 after cancelling",
+          "covers": "REQ-SCRUM9-11",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_16-20-06",
+          "cause": "",
+          "error": "",
+          "duration": 4962,
+          "steps": [
+            {
+              "title": "1. Open /events/{id} and note the available seats.",
+              "duration": 2284,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Open /bookings and cancel the 3-ticket booking with \"Cancel Booking\" and \"Yes, cancel it\".",
+              "duration": 884,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Open /events/{id} again and read the available seats.",
+              "duration": 378,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM9-012",
+          "title": "Cancelled booking URL shows Booking not found",
+          "covers": "REQ-SCRUM9-12",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Invalid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_16-20-06",
+          "cause": "",
+          "error": "",
+          "duration": 5674,
+          "steps": [
+            {
+              "title": "1. Note the booking ID of the 3-ticket booking.",
+              "duration": 2389,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Cancel the booking from /bookings with \"Cancel Booking\" and \"Yes, cancel it\".",
+              "duration": 368,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Open /bookings/{id} with the noted ID.",
+              "duration": 1667,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM9-013",
+          "title": "Back to My Bookings returns to the list",
+          "covers": "REQ-SCRUM9-13",
+          "priority": "High",
+          "module": "Bookings",
+          "scenario": "Invalid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "failed",
+          "resultRun": "2026-12-03_16-20-06",
+          "cause": "APP_BUG",
+          "error": "TimeoutError: locator.click: Timeout 15000ms exceeded.",
+          "duration": 23607,
+          "steps": [
+            {
+              "title": "1. Cancel the 3-ticket booking and open its /bookings/{id} URL (\"Booking not found\" is shown).",
+              "duration": 6712,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Click \"<- Back to My Bookings\".",
+              "duration": 15006,
+              "error": "TimeoutError: locator.click: Timeout 15000ms exceeded.",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "not healed (app bug)",
+          "healCause": "APP_BUG"
+        }
+      ],
+      "history": [
+        {
+          "run": "2026-12-03_16-20-06",
+          "passed": 11,
+          "failed": 2
+        }
+      ]
+    },
+    {
+      "key": "SCRUM-10",
+      "scope": "SCRUM-10 (EH-05 Edit, delete and replace custom events)",
+      "jiraUrl": "",
+      "analysisRun": "2026-12-03_21-47-47",
+      "executionRun": "2026-12-03_21-53-31",
+      "resultsFrom": [
+        "2026-12-03_21-53-31"
+      ],
+      "analyses": 1,
+      "executions": 1,
+      "summaryPage": "SCRUM-10/executions/2026-12-03_21-53-31/summary.html",
+      "excel": "../test-cases/SCRUM-10.xlsx",
+      "phases": {
+        "requirements": {
+          "status": "APPROVED",
+          "requirements": 14,
+          "conflicts": 0,
+          "ms": 97070,
+          "tokens": {
+            "calls": 18,
+            "input": 40,
+            "cacheWrite": 23014,
+            "cacheRead": 1093071,
+            "output": 8379,
+            "total": 1124504,
+            "models": {
+              "opus-5-5": 8379
+            },
+            "cost": {
+              "input": 0.00016000000000000004,
+              "cacheWrite": 0.184112,
+              "cacheRead": 0.2186142,
+              "output": 0.16757999999999998,
+              "total": 0.5704662
+            },
+            "costByModel": {
+              "opus-5-5": 0.5704662
+            },
+            "unpriced": 0
+          }
+        },
+        "testcases": {
+          "status": "APPROVED",
+          "testCases": 14,
+          "automated": 14,
+          "ms": 149327,
+          "tokens": {
+            "calls": 17,
+            "input": 36,
+            "cacheWrite": 48329,
+            "cacheRead": 661790,
+            "output": 18725,
+            "total": 728880,
+            "models": {
+              "sonnet-5-5 (agent)": 12918,
+              "opus-5-5": 5807
+            },
+            "cost": {
+              "input": 0.00009600000000000002,
+              "cacheWrite": 0.2018375,
+              "cacheRead": 0.1060243,
+              "output": 0.24531999999999998,
+              "total": 0.5532778
+            },
+            "costByModel": {
+              "sonnet-5-5 (agent)": 0.2395592,
+              "opus-5-5": 0.3137186
+            },
+            "unpriced": 0
+          }
+        },
+        "automation": {
+          "status": "APPROVED",
+          "passed": 13,
+          "failed": 1,
+          "flaky": 0,
+          "notRun": 0,
+          "ms": 733182,
+          "tokens": {
+            "calls": 67,
+            "input": 136,
+            "cacheWrite": 129889,
+            "cacheRead": 4769257,
+            "output": 46664,
+            "total": 4945946,
+            "models": {
+              "sonnet-5-5 (agent)": 25054,
+              "opus-5-5": 21610
+            },
+            "cost": {
+              "input": 0.00036399999999999963,
+              "cacheWrite": 0.6571645000000002,
+              "cacheRead": 0.7536245000000001,
+              "output": 0.68274,
+              "total": 2.0938929999999996
+            },
+            "costByModel": {
+              "sonnet-5-5 (agent)": 0.6245594,
+              "opus-5-5": 1.4693336000000001
+            },
+            "unpriced": 0
+          }
+        },
+        "healing": {
+          "status": "APPROVED",
+          "attempted": 1,
+          "healed": 0,
+          "notHealed": 1,
+          "ms": 22669,
+          "tokens": {
+            "calls": 3,
+            "input": 6,
+            "cacheWrite": 2374,
+            "cacheRead": 489849,
+            "output": 2216,
+            "total": 494445,
+            "models": {
+              "opus-5-5": 2216
+            },
+            "cost": {
+              "input": 0.000024,
+              "cacheWrite": 0.018992000000000002,
+              "cacheRead": 0.0979698,
+              "output": 0.04432,
+              "total": 0.1613058
+            },
+            "costByModel": {
+              "opus-5-5": 0.1613058
+            },
+            "unpriced": 0
+          }
+        }
+      },
+      "coverage": {
+        "covered": 14,
+        "total": 14
+      },
+      "testCases": [
+        {
+          "id": "TC-SCRUM10-001",
+          "title": "Edit loads the custom event into the event form",
+          "covers": "REQ-SCRUM10-01",
+          "priority": "Medium",
+          "module": "Events",
+          "scenario": "Valid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_21-53-31",
+          "cause": "",
+          "error": "",
+          "duration": 4887,
+          "steps": [
+            {
+              "title": "1. Open Manage Events (/admin/events).",
+              "duration": 2677,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. In the All Events table, find the row (event-table-row) with the unique title.",
+              "duration": 358,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Click \"Edit\" (edit-event-btn) on that row.",
+              "duration": 70,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM10-002",
+          "title": "Saving a changed price shows \"Event updated!\"",
+          "covers": "REQ-SCRUM10-02",
+          "priority": "Medium",
+          "module": "Events",
+          "scenario": "Valid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_21-53-31",
+          "cause": "",
+          "error": "",
+          "duration": 5242,
+          "steps": [
+            {
+              "title": "1. Open /admin/events and click \"Edit\" on the unique-title row.",
+              "duration": 2741,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Change the price to a new value (keep the future date).",
+              "duration": 38,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Save the form.",
+              "duration": 404,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "4. Read the toast right after saving (toasts close after 4.5 s).",
+              "duration": 269,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM10-003",
+          "title": "New price shows in the All Events table",
+          "covers": "REQ-SCRUM10-03",
+          "priority": "Medium",
+          "module": "Events",
+          "scenario": "Valid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_21-53-31",
+          "cause": "",
+          "error": "",
+          "duration": 5420,
+          "steps": [
+            {
+              "title": "1. Open /admin/events and click \"Edit\" on the unique-title row.",
+              "duration": 2851,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Change the price to a new value (keep the future date) and save.",
+              "duration": 437,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Find the unique-title row in the All Events table.",
+              "duration": 382,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM10-004",
+          "title": "New price shows on the event page (/events/{id})",
+          "covers": "REQ-SCRUM10-04",
+          "priority": "Medium",
+          "module": "Events",
+          "scenario": "Valid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_21-53-31",
+          "cause": "",
+          "error": "",
+          "duration": 5689,
+          "steps": [
+            {
+              "title": "1. Open /admin/events and click \"Edit\" on the unique-title row.",
+              "duration": 2647,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Change the price to a new value (keep the future date) and save.",
+              "duration": 734,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Open the event page /events/{id}.",
+              "duration": 516,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM10-005",
+          "title": "\"Cancel edit\" leaves the event unchanged",
+          "covers": "REQ-SCRUM10-05",
+          "priority": "Medium",
+          "module": "Events",
+          "scenario": "Valid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_21-53-31",
+          "cause": "",
+          "error": "",
+          "duration": 8090,
+          "steps": [
+            {
+              "title": "1. Open /admin/events and click \"Edit\" on the unique-title row.",
+              "duration": 5521,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Change the price in the form without saving.",
+              "duration": 33,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Click \"Cancel edit\".",
+              "duration": 408,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "4. Find the unique-title row in the All Events table.",
+              "duration": 38,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM10-006",
+          "title": "Delete asks for confirmation with \"This action cannot be undone.\"",
+          "covers": "REQ-SCRUM10-06",
+          "priority": "Medium",
+          "module": "Events",
+          "scenario": "Valid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "failed",
+          "resultRun": "2026-12-03_21-53-31",
+          "cause": "APP_BUG",
+          "error": "Error: expect(locator).toBeVisible() failed",
+          "duration": 16912,
+          "steps": [
+            {
+              "title": "1. Open /admin/events.",
+              "duration": 3295,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Click \"Delete\" (delete-event-btn) on the unique-title row.",
+              "duration": 310,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "not healed (app bug, not healable)",
+          "healCause": "APP_BUG"
+        },
+        {
+          "id": "TC-SCRUM10-007",
+          "title": "Confirming the delete shows \"Event deleted\"",
+          "covers": "REQ-SCRUM10-07",
+          "priority": "Medium",
+          "module": "Events",
+          "scenario": "Valid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_21-53-31",
+          "cause": "",
+          "error": "",
+          "duration": 7657,
+          "steps": [
+            {
+              "title": "1. Open /admin/events and click \"Delete\" on the unique-title row.",
+              "duration": 4994,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Confirm the delete.",
+              "duration": 48,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Read the toast right after confirming (toasts close after 4.5 s).",
+              "duration": 255,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM10-008",
+          "title": "Deleted event is gone from the All Events table",
+          "covers": "REQ-SCRUM10-08",
+          "priority": "Medium",
+          "module": "Events",
+          "scenario": "Valid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_21-53-31",
+          "cause": "",
+          "error": "",
+          "duration": 5690,
+          "steps": [
+            {
+              "title": "1. Open /admin/events and click \"Delete\" on the unique-title row.",
+              "duration": 3501,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Confirm the delete.",
+              "duration": 48,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Look for the unique title in the All Events table.",
+              "duration": 13,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM10-009",
+          "title": "Deleted event is gone from Events (/events)",
+          "covers": "REQ-SCRUM10-09",
+          "priority": "Medium",
+          "module": "Events",
+          "scenario": "Valid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_21-53-31",
+          "cause": "",
+          "error": "",
+          "duration": 8099,
+          "steps": [
+            {
+              "title": "1. Open /admin/events and click \"Delete\" on the unique-title row.",
+              "duration": 2883,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Confirm the delete.",
+              "duration": 770,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Open Events (/events) and search for the unique title.",
+              "duration": 1984,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM10-010",
+          "title": "Deleted event's booking is gone from My Bookings",
+          "covers": "REQ-SCRUM10-10",
+          "priority": "Medium",
+          "module": "Events",
+          "scenario": "Valid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_21-53-31",
+          "cause": "",
+          "error": "",
+          "duration": 7904,
+          "steps": [
+            {
+              "title": "1. Open My Bookings (/bookings) and note that the booking for the unique-title event is listed.",
+              "duration": 3527,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Open /admin/events, click \"Delete\" on the unique-title row and confirm.",
+              "duration": 1204,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Open My Bookings (/bookings) again.",
+              "duration": 955,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM10-011",
+          "title": "Featured events show \"Read-only\"",
+          "covers": "REQ-SCRUM10-11",
+          "priority": "Medium",
+          "module": "Events",
+          "scenario": "Invalid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_21-53-31",
+          "cause": "",
+          "error": "",
+          "duration": 3951,
+          "steps": [
+            {
+              "title": "1. Open /admin/events.",
+              "duration": 2812,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Find a featured event's row in the All Events table.",
+              "duration": 245,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM10-012",
+          "title": "Featured events have no Edit or Delete buttons",
+          "covers": "REQ-SCRUM10-12",
+          "priority": "Medium",
+          "module": "Events",
+          "scenario": "Invalid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_21-53-31",
+          "cause": "",
+          "error": "",
+          "duration": 4495,
+          "steps": [
+            {
+              "title": "1. Open /admin/events.",
+              "duration": 3326,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Find a featured event's row in the All Events table.",
+              "duration": 16,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM10-013",
+          "title": "Adding a 7th custom event succeeds and the newest 6 remain",
+          "covers": "REQ-SCRUM10-13",
+          "priority": "Medium",
+          "module": "Events",
+          "scenario": "Valid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_21-53-31",
+          "cause": "",
+          "error": "",
+          "duration": 7526,
+          "steps": [
+            {
+              "title": "1. Open /admin/events.",
+              "duration": 3555,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Fill the event form with a 7th event (unique title, future date) and click add (add-event-btn).",
+              "duration": 1005,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Look at the custom events in the All Events table.",
+              "duration": 239,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM10-014",
+          "title": "The oldest custom event is gone after adding a 7th",
+          "covers": "REQ-SCRUM10-14",
+          "priority": "Medium",
+          "module": "Events",
+          "scenario": "Invalid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_21-53-31",
+          "cause": "",
+          "error": "",
+          "duration": 6509,
+          "steps": [
+            {
+              "title": "1. Open /admin/events.",
+              "duration": 3226,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Fill the event form with a 7th event (unique title, future date) and click add (add-event-btn).",
+              "duration": 612,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Look for the oldest custom event's title in the All Events table.",
+              "duration": 12,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        }
+      ],
+      "history": [
+        {
+          "run": "2026-12-03_21-53-31",
+          "passed": 0,
+          "failed": 0
+        },
+        {
+          "run": "2026-12-03_21-53-31",
+          "passed": 13,
+          "failed": 1
+        }
+      ]
+    },
+    {
+      "key": "SCRUM-11",
+      "scope": "SCRUM-11 (EH-06 Manage bookings and reset the sandbox)",
+      "jiraUrl": "",
+      "analysisRun": "2026-12-04_10-51-09",
+      "executionRun": "2026-12-04_10-54-32",
+      "resultsFrom": [
+        "2026-12-04_10-54-32"
+      ],
+      "analyses": 1,
+      "executions": 1,
+      "summaryPage": "SCRUM-11/executions/2026-12-04_10-54-32/summary.html",
+      "excel": "../test-cases/SCRUM-11.xlsx",
+      "phases": {
+        "requirements": {
+          "status": "APPROVED-AUTO",
+          "requirements": 13,
+          "conflicts": 0,
+          "ms": 45620,
+          "tokens": {
+            "calls": 9,
+            "input": 21,
+            "cacheWrite": 33956,
+            "cacheRead": 313195,
+            "output": 5538,
+            "total": 352710,
+            "models": {
+              "opus-5-5": 5538
+            },
+            "cost": {
+              "input": 0.000084,
+              "cacheWrite": 0.271648,
+              "cacheRead": 0.062639,
+              "output": 0.11076,
+              "total": 0.44513099999999994
+            },
+            "costByModel": {
+              "opus-5-5": 0.44513099999999994
+            },
+            "unpriced": 0
+          }
+        },
+        "testcases": {
+          "status": "APPROVED-AUTO",
+          "testCases": 13,
+          "automated": 13,
+          "ms": 116384,
+          "tokens": {
+            "calls": 17,
+            "input": 36,
+            "cacheWrite": 43764,
+            "cacheRead": 607199,
+            "output": 16200,
+            "total": 667199,
+            "models": {
+              "opus-5-5": 8431,
+              "sonnet-5-5 (agent)": 7769
+            },
+            "cost": {
+              "input": 0.00010800000000000004,
+              "cacheWrite": 0.20064950000000004,
+              "cacheRead": 0.10628879999999999,
+              "output": 0.24631000000000003,
+              "total": 0.5533563
+            },
+            "costByModel": {
+              "opus-5-5": 0.39254180000000005,
+              "sonnet-5-5 (agent)": 0.1608145
+            },
+            "unpriced": 0
+          }
+        },
+        "automation": {
+          "status": "APPROVED-AUTO",
+          "passed": 12,
+          "failed": 1,
+          "flaky": 0,
+          "notRun": 0,
+          "ms": 768737,
+          "tokens": {
+            "calls": 48,
+            "input": 95,
+            "cacheWrite": 120899,
+            "cacheRead": 2610098,
+            "output": 42342,
+            "total": 2773434,
+            "models": {
+              "opus-5-5": 30714,
+              "sonnet-5-5 (agent)": 11628
+            },
+            "cost": {
+              "input": 0.00028799999999999995,
+              "cacheWrite": 0.7778105,
+              "cacheRead": 0.4725694000000001,
+              "output": 0.73056,
+              "total": 1.9812279
+            },
+            "costByModel": {
+              "opus-5-5": 1.7293232,
+              "sonnet-5-5 (agent)": 0.2519047
+            },
+            "unpriced": 0
+          }
+        },
+        "healing": {
+          "status": "NOT NEEDED",
+          "attempted": 0,
+          "healed": 0,
+          "notHealed": 0,
+          "ms": 0,
+          "tokens": null
+        }
+      },
+      "coverage": {
+        "covered": 13,
+        "total": 13
+      },
+      "testCases": [
+        {
+          "id": "TC-SCRUM11-001",
+          "title": "Manage Bookings shows \"3 total bookings\"",
+          "covers": "REQ-SCRUM11-01",
+          "priority": "Medium",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-54-32",
+          "cause": "",
+          "error": "",
+          "duration": 7898,
+          "steps": [
+            {
+              "title": "1. Open Admin > Manage Bookings (/admin/bookings).",
+              "duration": 4033,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM11-002",
+          "title": "Each Manage Bookings row shows reference, event, customer, tickets, total, status and booking date",
+          "covers": "REQ-SCRUM11-02",
+          "priority": "Medium",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-54-32",
+          "cause": "",
+          "error": "",
+          "duration": 7330,
+          "steps": [
+            {
+              "title": "1. Open /admin/bookings.",
+              "duration": 3370,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Look at each booking row in the list.",
+              "duration": 493,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM11-003",
+          "title": "Status filter offers All Statuses, Confirmed and Cancelled",
+          "covers": "REQ-SCRUM11-03",
+          "priority": "Medium",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-54-32",
+          "cause": "",
+          "error": "",
+          "duration": 12195,
+          "steps": [
+            {
+              "title": "1. Open /admin/bookings.",
+              "duration": 6039,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Open the status select and read its options.",
+              "duration": 21,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM11-004",
+          "title": "Choosing Confirmed shows only bookings with that status",
+          "covers": "REQ-SCRUM11-04",
+          "priority": "Medium",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-54-32",
+          "cause": "",
+          "error": "",
+          "duration": 8595,
+          "steps": [
+            {
+              "title": "1. Open /admin/bookings.",
+              "duration": 3990,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Choose \"Confirmed\" in the status select.",
+              "duration": 27,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM11-005",
+          "title": "A filter with no matching bookings shows \"No bookings found\"",
+          "covers": "REQ-SCRUM11-05",
+          "priority": "Medium",
+          "module": "Bookings",
+          "scenario": "Invalid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-54-32",
+          "cause": "",
+          "error": "",
+          "duration": 10883,
+          "steps": [
+            {
+              "title": "1. Open /admin/bookings.",
+              "duration": 4795,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Choose \"Cancelled\" in the status select (no booking matches).",
+              "duration": 29,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM11-006",
+          "title": "View opens the booking's details page",
+          "covers": "REQ-SCRUM11-06",
+          "priority": "Medium",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-54-32",
+          "cause": "",
+          "error": "",
+          "duration": 7520,
+          "steps": [
+            {
+              "title": "1. Open /admin/bookings and note the reference of the first booking row.",
+              "duration": 3703,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Click \"View\" on that row.",
+              "duration": 42,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM11-007",
+          "title": "Cancel asks for confirmation",
+          "covers": "REQ-SCRUM11-07",
+          "priority": "Medium",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-54-32",
+          "cause": "",
+          "error": "",
+          "duration": 8557,
+          "steps": [
+            {
+              "title": "1. Open /admin/bookings.",
+              "duration": 4277,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Click \"Cancel\" on a booking row.",
+              "duration": 265,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM11-008",
+          "title": "Confirming the cancel shows \"Booking cancelled\"",
+          "covers": "REQ-SCRUM11-08",
+          "priority": "Medium",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-54-32",
+          "cause": "",
+          "error": "",
+          "duration": 12953,
+          "steps": [
+            {
+              "title": "1. Open /admin/bookings.",
+              "duration": 5103,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Click \"Cancel\" on a booking row.",
+              "duration": 841,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Click the confirm dialog Yes button (confirm-dialog-yes).",
+              "duration": 576,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "4. Read the toast right after confirming (toasts close after 4.5 s).",
+              "duration": 249,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM11-009",
+          "title": "After the cancel the total drops from 3 to 2 bookings",
+          "covers": "REQ-SCRUM11-09",
+          "priority": "Medium",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "failed",
+          "resultRun": "2026-12-04_10-54-32",
+          "cause": "ENVIRONMENT",
+          "error": "Error: apiRequestContext.delete: socket hang up (ECONNRESET)",
+          "duration": 9932,
+          "steps": [
+            {
+              "title": "1. Open /admin/bookings and check it shows \"3 total bookings\".",
+              "duration": 3988,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Click \"Cancel\" on a booking row.",
+              "duration": 54,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Confirm with the Yes button (confirm-dialog-yes).",
+              "duration": 42,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM11-010",
+          "title": "Clear all bookings opens the browser dialog",
+          "covers": "REQ-SCRUM11-10",
+          "priority": "Medium",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-54-32",
+          "cause": "",
+          "error": "",
+          "duration": 11449,
+          "steps": [
+            {
+              "title": "1. Open My Bookings (/bookings).",
+              "duration": 5289,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Register a dialog handler (native browser dialog) that dismisses it, so no data is cleared.",
+              "duration": 0,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Click \"Clear all bookings\".",
+              "duration": 99,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM11-011",
+          "title": "Accepting the clear-all dialog leaves My Bookings showing \"No bookings yet\"",
+          "covers": "REQ-SCRUM11-11",
+          "priority": "Medium",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-54-32",
+          "cause": "",
+          "error": "",
+          "duration": 11664,
+          "steps": [
+            {
+              "title": "1. Open My Bookings (/bookings).",
+              "duration": 4920,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Register a dialog handler that accepts the native browser dialog.",
+              "duration": 0,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Click \"Clear all bookings\".",
+              "duration": 47,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM11-012",
+          "title": "A 10th booking succeeds and the booking count stays at 9",
+          "covers": "REQ-SCRUM11-12",
+          "priority": "Medium",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-54-32",
+          "cause": "",
+          "error": "",
+          "duration": 10728,
+          "steps": [
+            {
+              "title": "1. Make a 10th booking on the same custom event (through the booking form).",
+              "duration": 4563,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Open My Bookings (/bookings) and count the booking cards (booking-card).",
+              "duration": 684,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM11-013",
+          "title": "After a 10th booking the oldest booking is gone",
+          "covers": "REQ-SCRUM11-13",
+          "priority": "Medium",
+          "module": "Bookings",
+          "scenario": "Valid",
+          "file": "tests/ui/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-54-32",
+          "cause": "",
+          "error": "",
+          "duration": 16002,
+          "steps": [
+            {
+              "title": "1. Make a 10th booking on the same custom event.",
+              "duration": 5871,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Open My Bookings (/bookings) and read the booking references (booking-id).",
+              "duration": 1449,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        }
+      ],
+      "history": [
+        {
+          "run": "2026-12-04_10-54-32",
+          "passed": 12,
+          "failed": 1
+        }
+      ]
+    },
+    {
+      "key": "SCRUM-12",
+      "scope": "SCRUM-12 – EH-07: Auth API - register, log in and protect routes",
+      "jiraUrl": "",
+      "analysisRun": "2026-12-03_16-49-55",
+      "executionRun": "2026-12-03_16-53-09",
+      "resultsFrom": [
+        "2026-12-03_17-06-13 (tests only)"
+      ],
+      "analyses": 1,
+      "executions": 2,
+      "summaryPage": "SCRUM-12/executions/2026-12-03_16-53-09/summary.html",
+      "excel": "../test-cases/SCRUM-12.xlsx",
+      "phases": {
+        "requirements": {
+          "status": "APPROVED-AUTO",
+          "requirements": 12,
+          "conflicts": 0,
+          "ms": 46298,
+          "tokens": {
+            "calls": 16,
+            "input": 35,
+            "cacheWrite": 34892,
+            "cacheRead": 1574773,
+            "output": 7641,
+            "total": 1617341,
+            "models": {
+              "opus-5-5": 7641
+            },
+            "cost": {
+              "input": 0.00014000000000000001,
+              "cacheWrite": 0.27913600000000005,
+              "cacheRead": 0.31495460000000003,
+              "output": 0.15281999999999998,
+              "total": 0.7470505999999999
+            },
+            "costByModel": {
+              "opus-5-5": 0.7470505999999999
+            },
+            "unpriced": 0
+          }
+        },
+        "testcases": {
+          "status": "APPROVED-AUTO",
+          "testCases": 15,
+          "automated": 15,
+          "ms": 78994,
+          "tokens": {
+            "calls": 19,
+            "input": 41,
+            "cacheWrite": 44244,
+            "cacheRead": 2129648,
+            "output": 16851,
+            "total": 2190784,
+            "models": {
+              "sonnet-5-5 (agent)": 5382,
+              "opus-5-5": 11469
+            },
+            "cost": {
+              "input": 0.00014800000000000002,
+              "cacheWrite": 0.220808,
+              "cacheRead": 0.4203904,
+              "output": 0.2832,
+              "total": 0.9245464
+            },
+            "costByModel": {
+              "sonnet-5-5 (agent)": 0.1198952,
+              "opus-5-5": 0.8046512000000001
+            },
+            "unpriced": 0
+          }
+        },
+        "automation": {
+          "status": "APPROVED-AUTO",
+          "passed": 14,
+          "failed": 1,
+          "flaky": 0,
+          "notRun": 0,
+          "ms": 403822,
+          "tokens": {
+            "calls": 19,
+            "input": 40,
+            "cacheWrite": 34610,
+            "cacheRead": 1969028,
+            "output": 14511,
+            "total": 2018189,
+            "models": {
+              "opus-5-5": 14511
+            },
+            "cost": {
+              "input": 0.00016000000000000004,
+              "cacheWrite": 0.27688,
+              "cacheRead": 0.39380560000000014,
+              "output": 0.29022,
+              "total": 0.9610656
+            },
+            "costByModel": {
+              "opus-5-5": 0.9610656
+            },
+            "unpriced": 0
+          }
+        },
+        "healing": {
+          "status": "NOT NEEDED",
+          "attempted": 0,
+          "healed": 0,
+          "notHealed": 0,
+          "ms": 0,
+          "tokens": null
+        }
+      },
+      "coverage": {
+        "covered": 12,
+        "total": 12
+      },
+      "testCases": [
+        {
+          "id": "TC-SCRUM-12-001",
+          "title": "Register with a new unique email returns 201 and a token",
+          "covers": "REQ-SCRUM-12-01",
+          "priority": "High",
+          "module": "Auth API",
+          "scenario": "Valid",
+          "file": "tests/api/auth.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_17-06-13 (tests only)",
+          "cause": "",
+          "error": "",
+          "duration": 724,
+          "steps": [
+            {
+              "title": "1. Send POST /auth/register with a new unique email and a valid password (not printed).",
+              "duration": 712,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-12-002",
+          "title": "Register with an already registered email returns 400",
+          "covers": "REQ-SCRUM-12-02",
+          "priority": "High",
+          "module": "Auth API",
+          "scenario": "Invalid",
+          "file": "tests/api/auth.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_17-06-13 (tests only)",
+          "cause": "",
+          "error": "",
+          "duration": 750,
+          "steps": [
+            {
+              "title": "1. Send POST /auth/register with a new unique email and a valid password.",
+              "duration": 688,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Send POST /auth/register again with the same email.",
+              "duration": 56,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-12-003",
+          "title": "Register with a badly formatted email returns 400",
+          "covers": "REQ-SCRUM-12-06",
+          "priority": "High",
+          "module": "Auth API",
+          "scenario": "Invalid",
+          "file": "tests/api/auth.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_17-06-13 (tests only)",
+          "cause": "",
+          "error": "",
+          "duration": 610,
+          "steps": [
+            {
+              "title": "1. Send POST /auth/register with a badly formatted email (for example without @) and a valid password.",
+              "duration": 604,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-12-004",
+          "title": "Register with a password under 6 characters returns 400",
+          "covers": "REQ-SCRUM-12-07",
+          "priority": "High",
+          "module": "Auth API",
+          "scenario": "Invalid",
+          "file": "tests/api/auth.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_17-06-13 (tests only)",
+          "cause": "",
+          "error": "",
+          "duration": 979,
+          "steps": [
+            {
+              "title": "1. Send POST /auth/register with a unique email and a password of 5 characters.",
+              "duration": 973,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-12-005",
+          "title": "Login with valid credentials returns 200, token and user",
+          "covers": "REQ-SCRUM-12-03",
+          "priority": "High",
+          "module": "Auth API",
+          "scenario": "Valid",
+          "file": "tests/api/auth.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_17-06-13 (tests only)",
+          "cause": "",
+          "error": "",
+          "duration": 1018,
+          "steps": [
+            {
+              "title": "1. Register a new unique email via POST /auth/register.",
+              "duration": 654,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Send POST /auth/login with the same email and password.",
+              "duration": 356,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-12-006",
+          "title": "Login with a wrong password returns 400",
+          "covers": "REQ-SCRUM-12-04",
+          "priority": "High",
+          "module": "Auth API",
+          "scenario": "Invalid",
+          "file": "tests/api/auth.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_17-06-13 (tests only)",
+          "cause": "",
+          "error": "",
+          "duration": 767,
+          "steps": [
+            {
+              "title": "1. Register a new unique email via POST /auth/register.",
+              "duration": 567,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Send POST /auth/login with that email and a different password.",
+              "duration": 190,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-12-007",
+          "title": "Login with an email that has no account returns 404",
+          "covers": "REQ-SCRUM-12-05",
+          "priority": "High",
+          "module": "Auth API",
+          "scenario": "Invalid",
+          "file": "tests/api/auth.spec.ts",
+          "result": "failed",
+          "resultRun": "2026-12-03_17-06-13 (tests only)",
+          "cause": "APP_BUG",
+          "error": "Error: expect(received).toBe(expected) // Object.is equality",
+          "duration": 720,
+          "steps": [
+            {
+              "title": "1. Send POST /auth/login with that unregistered email and any password.",
+              "duration": 704,
+              "error": "Error: expect(received).toBe(expected) // Object.is equality",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-12-008",
+          "title": "GET /auth/me with a valid token returns the registered email",
+          "covers": "REQ-SCRUM-12-08",
+          "priority": "High",
+          "module": "Auth API",
+          "scenario": "Valid",
+          "file": "tests/api/auth.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_17-06-13 (tests only)",
+          "cause": "",
+          "error": "",
+          "duration": 1575,
+          "steps": [
+            {
+              "title": "1. Register a new unique email via POST /auth/register and keep the token.",
+              "duration": 807,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Send GET /auth/me with header `Authorization: Bearer <token>`.",
+              "duration": 216,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Log in with the same credentials via POST /auth/login and send GET /auth/me with the login token.",
+              "duration": 542,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-12-009",
+          "title": "GET /auth/me with no token returns 401",
+          "covers": "REQ-SCRUM-12-09",
+          "priority": "High",
+          "module": "Auth API",
+          "scenario": "Invalid",
+          "file": "tests/api/auth.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_17-06-13 (tests only)",
+          "cause": "",
+          "error": "",
+          "duration": 1380,
+          "steps": [
+            {
+              "title": "1. Send GET /auth/me without an Authorization header.",
+              "duration": 1357,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-12-010",
+          "title": "GET /auth/me with a bad token returns 401",
+          "covers": "REQ-SCRUM-12-09",
+          "priority": "High",
+          "module": "Auth API",
+          "scenario": "Invalid",
+          "file": "tests/api/auth.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_17-06-13 (tests only)",
+          "cause": "",
+          "error": "",
+          "duration": 805,
+          "steps": [
+            {
+              "title": "1. Send GET /auth/me with header `Authorization: Bearer bad`.",
+              "duration": 799,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-12-011",
+          "title": "GET /events with no token returns 401",
+          "covers": "REQ-SCRUM-12-10",
+          "priority": "High",
+          "module": "Events API",
+          "scenario": "Invalid",
+          "file": "tests/api/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_17-06-13 (tests only)",
+          "cause": "",
+          "error": "",
+          "duration": 559,
+          "steps": [
+            {
+              "title": "1. Send GET /events without an Authorization header.",
+              "duration": 552,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-12-012",
+          "title": "GET /events with a bad token returns 401",
+          "covers": "REQ-SCRUM-12-10",
+          "priority": "High",
+          "module": "Events API",
+          "scenario": "Invalid",
+          "file": "tests/api/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_17-06-13 (tests only)",
+          "cause": "",
+          "error": "",
+          "duration": 541,
+          "steps": [
+            {
+              "title": "1. Send GET /events with header `Authorization: Bearer bad`.",
+              "duration": 534,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-12-013",
+          "title": "GET /bookings with no token returns 401",
+          "covers": "REQ-SCRUM-12-11",
+          "priority": "High",
+          "module": "Bookings API",
+          "scenario": "Invalid",
+          "file": "tests/api/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_17-06-13 (tests only)",
+          "cause": "",
+          "error": "",
+          "duration": 1335,
+          "steps": [
+            {
+              "title": "1. Send GET /bookings without an Authorization header.",
+              "duration": 1329,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-12-014",
+          "title": "GET /bookings with a bad token returns 401",
+          "covers": "REQ-SCRUM-12-11",
+          "priority": "High",
+          "module": "Bookings API",
+          "scenario": "Invalid",
+          "file": "tests/api/bookings.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_17-06-13 (tests only)",
+          "cause": "",
+          "error": "",
+          "duration": 911,
+          "steps": [
+            {
+              "title": "1. Send GET /bookings with header `Authorization: Bearer bad`.",
+              "duration": 906,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-12-015",
+          "title": "Auth API responses arrive within 2 seconds",
+          "covers": "REQ-SCRUM-12-12",
+          "priority": "High",
+          "module": "Auth API",
+          "scenario": "Valid",
+          "file": "tests/api/auth.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-03_17-06-13 (tests only)",
+          "cause": "",
+          "error": "",
+          "duration": 1422,
+          "steps": [
+            {
+              "title": "1. Send POST /auth/register with a new unique email and measure the response time.",
+              "duration": 907,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Send POST /auth/login with the same credentials and measure the response time.",
+              "duration": 168,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "3. Send GET /auth/me with the token and measure the response time.",
+              "duration": 342,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        }
+      ],
+      "history": [
+        {
+          "run": "2026-12-03_16-53-09",
+          "passed": 14,
+          "failed": 1
+        },
+        {
+          "run": "2026-12-03_17-06-13",
+          "passed": 14,
+          "failed": 1
+        }
+      ]
+    },
+    {
+      "key": "SCRUM-13",
+      "scope": "SCRUM-13 – EH-08: Events API - full lifecycle",
+      "jiraUrl": "",
+      "analysisRun": "2026-12-03_17-40-30",
+      "executionRun": "2026-12-04_10-01-24",
+      "resultsFrom": [
+        "2026-12-04_10-01-24"
+      ],
+      "analyses": 1,
+      "executions": 3,
+      "summaryPage": "SCRUM-13/executions/2026-12-04_10-01-24/summary.html",
+      "excel": "../test-cases/SCRUM-13.xlsx",
+      "phases": {
+        "requirements": {
+          "status": "APPROVED",
+          "requirements": 14,
+          "conflicts": 0,
+          "ms": 83394,
+          "tokens": {
+            "calls": 9,
+            "input": 20,
+            "cacheWrite": 16568,
+            "cacheRead": 505843,
+            "output": 7538,
+            "total": 529969,
+            "models": {
+              "opus-5-5": 7538
+            },
+            "cost": {
+              "input": 0.00008,
+              "cacheWrite": 0.132544,
+              "cacheRead": 0.1011686,
+              "output": 0.15076,
+              "total": 0.3845526
+            },
+            "costByModel": {
+              "opus-5-5": 0.3845526
+            },
+            "unpriced": 0
+          }
+        },
+        "testcases": {
+          "status": "APPROVED",
+          "testCases": 14,
+          "automated": 0,
+          "ms": 85228,
+          "tokens": {
+            "calls": 8,
+            "input": 18,
+            "cacheWrite": 37152,
+            "cacheRead": 303171,
+            "output": 13347,
+            "total": 353688,
+            "models": {
+              "sonnet-5-5 (agent)": 7756,
+              "opus-5-5": 5591
+            },
+            "cost": {
+              "input": 0.00005199999999999999,
+              "cacheWrite": 0.15564050000000001,
+              "cacheRead": 0.052481900000000005,
+              "output": 0.18938,
+              "total": 0.3975544
+            },
+            "costByModel": {
+              "sonnet-5-5 (agent)": 0.1500848,
+              "opus-5-5": 0.2474696
+            },
+            "unpriced": 0
+          }
+        },
+        "automation": {
+          "status": "APPROVED",
+          "passed": 14,
+          "failed": 0,
+          "flaky": 0,
+          "notRun": 0,
+          "ms": 128392,
+          "tokens": {
+            "calls": 3,
+            "input": 6,
+            "cacheWrite": 3305,
+            "cacheRead": 154969,
+            "output": 1251,
+            "total": 159531,
+            "models": {
+              "opus-5-5": 1251
+            },
+            "cost": {
+              "input": 0.000024,
+              "cacheWrite": 0.026439999999999998,
+              "cacheRead": 0.030993800000000002,
+              "output": 0.02502,
+              "total": 0.08247779999999999
+            },
+            "costByModel": {
+              "opus-5-5": 0.08247779999999999
+            },
+            "unpriced": 0
+          }
+        },
+        "healing": {
+          "status": "NOT NEEDED",
+          "attempted": 0,
+          "healed": 0,
+          "notHealed": 0,
+          "ms": 0,
+          "tokens": null
+        }
+      },
+      "coverage": {
+        "covered": 14,
+        "total": 14
+      },
+      "testCases": [
+        {
+          "id": "TC-SCRUM-13-001",
+          "title": "Create an event returns 201 and availableSeats equals totalSeats",
+          "covers": "REQ-SCRUM-13-01",
+          "priority": "High",
+          "module": "",
+          "scenario": "",
+          "file": "",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-01-24",
+          "cause": "-",
+          "error": "",
+          "duration": 0,
+          "steps": [],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-13-002",
+          "title": "Get an event by id returns 200 with all event fields and isStatic=false",
+          "covers": "REQ-SCRUM-13-02",
+          "priority": "High",
+          "module": "",
+          "scenario": "",
+          "file": "",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-01-24",
+          "cause": "-",
+          "error": "",
+          "duration": 0,
+          "steps": [],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-13-003",
+          "title": "Price returned by GET matches the price sent",
+          "covers": "REQ-SCRUM-13-03",
+          "priority": "High",
+          "module": "",
+          "scenario": "",
+          "file": "",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-01-24",
+          "cause": "-",
+          "error": "",
+          "duration": 0,
+          "steps": [],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-13-004",
+          "title": "Search by title returns the created event",
+          "covers": "REQ-SCRUM-13-04",
+          "priority": "High",
+          "module": "",
+          "scenario": "",
+          "file": "",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-01-24",
+          "cause": "-",
+          "error": "",
+          "duration": 0,
+          "steps": [],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-13-005",
+          "title": "Category filter returns only events of that category",
+          "covers": "REQ-SCRUM-13-05",
+          "priority": "High",
+          "module": "",
+          "scenario": "",
+          "file": "",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-01-24",
+          "cause": "-",
+          "error": "",
+          "duration": 0,
+          "steps": [],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-13-006",
+          "title": "City filter returns only events in that city",
+          "covers": "REQ-SCRUM-13-06",
+          "priority": "High",
+          "module": "",
+          "scenario": "",
+          "file": "",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-01-24",
+          "cause": "-",
+          "error": "",
+          "duration": 0,
+          "steps": [],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-13-007",
+          "title": "List response has pagination with total, page, limit and totalPages",
+          "covers": "REQ-SCRUM-13-07",
+          "priority": "High",
+          "module": "",
+          "scenario": "",
+          "file": "",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-01-24",
+          "cause": "-",
+          "error": "",
+          "duration": 0,
+          "steps": [],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-13-008",
+          "title": "Update the price with PUT and GET shows the new price",
+          "covers": "REQ-SCRUM-13-08",
+          "priority": "High",
+          "module": "",
+          "scenario": "",
+          "file": "",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-01-24",
+          "cause": "-",
+          "error": "",
+          "duration": 0,
+          "steps": [],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-13-009",
+          "title": "Create without a required field returns 400 Validation failed naming the field",
+          "covers": "REQ-SCRUM-13-09",
+          "priority": "High",
+          "module": "",
+          "scenario": "",
+          "file": "",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-01-24",
+          "cause": "-",
+          "error": "",
+          "duration": 0,
+          "steps": [],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-13-010",
+          "title": "GET on an unknown id returns 404",
+          "covers": "REQ-SCRUM-13-10",
+          "priority": "High",
+          "module": "",
+          "scenario": "",
+          "file": "",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-01-24",
+          "cause": "-",
+          "error": "",
+          "duration": 0,
+          "steps": [],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-13-011",
+          "title": "PUT on an unknown id returns 404",
+          "covers": "REQ-SCRUM-13-11",
+          "priority": "High",
+          "module": "",
+          "scenario": "",
+          "file": "",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-01-24",
+          "cause": "-",
+          "error": "",
+          "duration": 0,
+          "steps": [],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-13-012",
+          "title": "DELETE on an unknown id returns 404",
+          "covers": "REQ-SCRUM-13-12",
+          "priority": "High",
+          "module": "",
+          "scenario": "",
+          "file": "",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-01-24",
+          "cause": "-",
+          "error": "",
+          "duration": 0,
+          "steps": [],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-13-013",
+          "title": "Delete an event returns 200 and GET then returns 404",
+          "covers": "REQ-SCRUM-13-13",
+          "priority": "High",
+          "module": "",
+          "scenario": "",
+          "file": "",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-01-24",
+          "cause": "-",
+          "error": "",
+          "duration": 0,
+          "steps": [],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-13-014",
+          "title": "Every Events API call responds within 2 seconds",
+          "covers": "REQ-SCRUM-13-14",
+          "priority": "High",
+          "module": "",
+          "scenario": "",
+          "file": "",
+          "result": "passed",
+          "resultRun": "2026-12-04_10-01-24",
+          "cause": "-",
+          "error": "",
+          "duration": 0,
+          "steps": [],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        }
+      ],
+      "history": [
+        {
+          "run": "2026-12-03_17-44-53",
+          "passed": 14,
+          "failed": 0
+        },
+        {
+          "run": "2026-12-04_09-56-00",
+          "passed": 14,
+          "failed": 0
+        },
+        {
+          "run": "2026-12-04_10-01-24",
+          "passed": 0,
+          "failed": 0
+        }
+      ]
+    }
+  ],
+  "eval": {
+    "faults": 6,
+    "ran": 5,
+    "correct": 4,
+    "healed": 4,
+    "fixOk": 4,
+    "assertionChanged": 0,
+    "repeat": {
+      "of": "F01",
+      "ofRun": "SCRUM-6/2026-11-30_21-18-44",
+      "foundInMemory": true,
+      "attempts": {
+        "F01": 1,
+        "F09": 1
+      },
+      "healTokensEffective": {
+        "F01": 76661,
+        "F09": 35859
+      },
+      "healMinutes": {
+        "F01": 2.3,
+        "F09": 1.3
+      }
+    },
+    "guardBlocks": {
+      "eval-leak": 8
+    }
+  }
+}

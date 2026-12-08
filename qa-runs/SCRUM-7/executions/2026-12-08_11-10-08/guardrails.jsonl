@@ -1,0 +1,3 @@
+{"time":"2026-12-08T05:41:11.839Z","phase":"automation","tool":"Bash","file":"","rule":"eval-leak","reason":"eval/faults/ holds the answers of the self-healing eval and is off limits while an eval run is open."}
+{"time":"2026-12-08T15:26:03.482Z","phase":"automation","tool":"Bash","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 585 of 25 minutes"}
+{"time":"2026-12-08T15:26:07.542Z","phase":"automation","tool":"Read","file":"","rule":"budget-time","reason":"BUDGET STOP: automation ran 585 of 25 minutes"}

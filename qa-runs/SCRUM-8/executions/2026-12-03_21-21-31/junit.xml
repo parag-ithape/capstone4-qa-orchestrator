@@ -1,0 +1,129 @@
+<testsuites id="" name="" tests="13" failures="2" skipped="0" errors="0" time="100.49516">
+<testsuite name="ui/bookings.spec.ts" timestamp="2026-12-03T15:59:19.853Z" hostname="chromium" tests="13" failures="2" skipped="0" time="89.297" errors="0">
+<testcase name="Bookings › Valid scenarios › TC-SCRUM8-001 Book Now opens the event page" classname="ui/bookings.spec.ts" time="5.939">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM8-002 Quantity stepper starts at 1" classname="ui/bookings.spec.ts" time="4.653">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM8-003 Stepper stops at max (lower of 10 and seats left)" classname="ui/bookings.spec.ts" time="5.419">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM8-004 Stepper stops at seats left when below 10" classname="ui/bookings.spec.ts" time="6.434">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM8-005 Summary shows price x tickets" classname="ui/bookings.spec.ts" time="16.198">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|ui-bookings-Bookings-Valid-7a7ba-mmary-shows-price-x-tickets-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|ui-bookings-Bookings-Valid-7a7ba-mmary-shows-price-x-tickets-chromium/error-context.md]]
+
+[[ATTACHMENT|ui-bookings-Bookings-Valid-7a7ba-mmary-shows-price-x-tickets-chromium/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [chromium] › ui/bookings.spec.ts:137:5 › Bookings › Valid scenarios › TC-SCRUM8-005 Summary shows price x tickets @ui @SCRUM-8 @exclusive › 3. Read the booking summary. 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('$100 x 3 tickets', { exact: true })
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText('$100 x 3 tickets', { exact: true }) with timeout 10000ms
+      - waiting for getByText('$100 x 3 tickets', { exact: true })
+
+
+      149 |       await test.step('3. Read the booking summary.', async () => {
+      150 |         // Expected: the booking summary shows "$price x N tickets" (known price, N = 3).
+    > 151 |         await expect(details.summaryLine(messages.pageText.booking.summaryLine(booking.price, booking.summaryQuantity))).toBeVisible();
+          |                                                                                                                          ^
+      152 |       });
+      153 |     });
+      154 |
+        at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:151:122
+        at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:149:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/ui-bookings-Bookings-Valid-7a7ba-mmary-shows-price-x-tickets-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/ui-bookings-Bookings-Valid-7a7ba-mmary-shows-price-x-tickets-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/ui-bookings-Bookings-Valid-7a7ba-mmary-shows-price-x-tickets-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/ui-bookings-Bookings-Valid-7a7ba-mmary-shows-price-x-tickets-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM8-006 Summary total equals price x quantity" classname="ui/bookings.spec.ts" time="6.221">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM8-010 Valid booking shows confirmation" classname="ui/bookings.spec.ts" time="5.786">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM8-011 View My Bookings shows matching booking card" classname="ui/bookings.spec.ts" time="7.303">
+</testcase>
+<testcase name="Bookings › Valid scenarios › TC-SCRUM8-012 Available seats drop by quantity booked" classname="ui/bookings.spec.ts" time="5.515">
+</testcase>
+<testcase name="Bookings › Invalid scenarios › TC-SCRUM8-007 Invalid name shows error" classname="ui/bookings.spec.ts" time="6.122">
+</testcase>
+<testcase name="Bookings › Invalid scenarios › TC-SCRUM8-008 Invalid email shows error" classname="ui/bookings.spec.ts" time="8.999">
+</testcase>
+<testcase name="Bookings › Invalid scenarios › TC-SCRUM8-009 Invalid phone shows error" classname="ui/bookings.spec.ts" time="4.995">
+</testcase>
+<testcase name="Bookings › Invalid scenarios › TC-SCRUM8-013 Event with 0 seats left shows SOLD OUT" classname="ui/bookings.spec.ts" time="5.713">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|ui-bookings-Bookings-Inval-25a4d-0-seats-left-shows-SOLD-OUT-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|ui-bookings-Bookings-Inval-25a4d-0-seats-left-shows-SOLD-OUT-chromium/error-context.md]]
+
+[[ATTACHMENT|ui-bookings-Bookings-Inval-25a4d-0-seats-left-shows-SOLD-OUT-chromium/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [chromium] › ui/bookings.spec.ts:600:5 › Bookings › Invalid scenarios › TC-SCRUM8-013 Event with 0 seats left shows SOLD OUT @ui @SCRUM-8 @exclusive › 1. Open /events and find the event-card of the sold-out event. 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByTestId('event-card').filter({ hasText: 'QA EH03 179631365496752' }).getByText('SOLD OUT', { exact: true })
+    Expected: visible
+    Error: strict mode violation: getByTestId('event-card').filter({ hasText: 'QA EH03 179631365496752' }).getByText('SOLD OUT', { exact: true }) resolved to 2 elements:
+        1) <span class="bg-red-600 text-white text-sm font-bold px-4 py-1.5 rounded-full">SOLD OUT</span> aka getByText('SOLD OUT').first()
+        2) <span class="text-xs font-bold text-red-600">SOLD OUT</span> aka getByText('SOLD OUT').nth(1)
+
+    Call log:
+      - Expect "toBeVisible" getByTestId('event-card').filter({ hasText: 'QA EH03 179631365496752' }).getByText('SOLD OUT', { exact: true }) with timeout 10000ms
+      - waiting for getByTestId('event-card').filter({ hasText: 'QA EH03 179631365496752' }).getByText('SOLD OUT', { exact: true })
+
+
+      607 |         await events.goto();
+      608 |         // Expected: "SOLD OUT" is shown and the card's booking link is disabled.
+    > 609 |         await expect(events.soldOutBadge(title)).toBeVisible();
+          |                                                  ^
+      610 |         await expect(events.bookNowButton(title)).toHaveAttribute('aria-disabled', 'true');
+      611 |       });
+      612 |
+        at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:609:50
+        at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:606:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/ui-bookings-Bookings-Inval-25a4d-0-seats-left-shows-SOLD-OUT-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/ui-bookings-Bookings-Inval-25a4d-0-seats-left-shows-SOLD-OUT-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/ui-bookings-Bookings-Inval-25a4d-0-seats-left-shows-SOLD-OUT-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/ui-bookings-Bookings-Inval-25a4d-0-seats-left-shows-SOLD-OUT-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>

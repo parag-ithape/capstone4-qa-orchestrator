@@ -1,0 +1,23 @@
+{
+  "key": "SCRUM-6",
+  "type": "execution",
+  "started": "2026-11-30T08:17:42.476Z",
+  "by": "paragithape",
+  "phases": {
+    "automation": {
+      "start": "2026-11-30T08:17:42.476Z"
+    }
+  },
+  "baseUrl": "https://eventhub.rahulshettyacademy.com",
+  "analysis": "2026-11-30_10-47-52",
+  "playwright": "Version 1.65.1",
+  "browser": "chromium",
+  "mode": "tests-only",
+  "finished": "2026-11-30T08:18:52.249Z",
+  "result": {
+    "passed": 12,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0
+  }
+}

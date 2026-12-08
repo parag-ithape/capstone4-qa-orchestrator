@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-02T14:38:55.466Z",
+  "repeat": 3,
+  "rows": [
+    {
+      "id": "baseline",
+      "story": "SCRUM-6",
+      "tc": "TC-EVENTHUB-008",
+      "runs": 1,
+      "failed": 0,
+      "error": "",
+      "ok": true
+    },
+    {
+      "id": "baseline",
+      "story": "SCRUM-7",
+      "tc": "TC-EVENTHUB-004",
+      "runs": 1,
+      "failed": 0,
+      "error": "",
+      "ok": true
+    },
+    {
+      "id": "baseline",
+      "story": "SCRUM-7",
+      "tc": "TC-EVENTHUB-007",
+      "runs": 1,
+      "failed": 0,
+      "error": "",
+      "ok": true
+    },
+    {
+      "id": "baseline",
+      "story": "SCRUM-7",
+      "tc": "TC-EVENTHUB-001",
+      "runs": 1,
+      "failed": 0,
+      "error": "",
+      "ok": true
+    },
+    {
+      "id": "baseline",
+      "story": "SCRUM-7",
+      "tc": "TC-EVENTHUB-002",
+      "runs": 1,
+      "failed": 0,
+      "error": "",
+      "ok": true
+    },
+    {
+      "id": "baseline",
+      "story": "SCRUM-7",
+      "tc": "TC-EVENTHUB-003",
+      "runs": 1,
+      "failed": 0,
+      "error": "",
+      "ok": true
+    },
+    {
+      "id": "F01",
+      "story": "SCRUM-6",
+      "tc": "TC-EVENTHUB-008",
+      "runs": 3,
+      "failed": 3,
+      "error": "Error: expect(locator).toBeVisible() failed",
+      "ok": true
+    },
+    {
+      "id": "F03",
+      "story": "SCRUM-7",
+      "tc": "TC-EVENTHUB-004",
+      "runs": 3,
+      "failed": 3,
+      "error": "Error: expect(locator).toBeVisible() failed",
+      "ok": true
+    },
+    {
+      "id": "F06",
+      "story": "SCRUM-7",
+      "tc": "TC-EVENTHUB-007",
+      "runs": 3,
+      "failed": 3,
+      "error": "Error: expect(page).toHaveURL(expected) failed",
+      "ok": true
+    },
+    {
+      "id": "F07",
+      "story": "SCRUM-7",
+      "tc": "TC-EVENTHUB-001",
+      "runs": 3,
+      "failed": 3,
+      "error": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.",
+      "ok": true
+    },
+    {
+      "id": "F07",
+      "story": "SCRUM-7",
+      "tc": "TC-EVENTHUB-002",
+      "runs": 3,
+      "failed": 3,
+      "error": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.",
+      "ok": true
+    },
+    {
+      "id": "F07",
+      "story": "SCRUM-7",
+      "tc": "TC-EVENTHUB-003",
+      "runs": 3,
+      "failed": 3,
+      "error": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.",
+      "ok": true
+    },
+    {
+      "id": "F07",
+      "story": "SCRUM-7",
+      "tc": "TC-EVENTHUB-004",
+      "runs": 3,
+      "failed": 3,
+      "error": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.",
+      "ok": true
+    },
+    {
+      "id": "F08",
+      "story": "SCRUM-7",
+      "tc": "TC-EVENTHUB-007",
+      "runs": 3,
+      "failed": 3,
+      "error": "Error: expect(locator).toBeVisible() failed",
+      "ok": true
+    },
+    {
+      "id": "F09",
+      "story": "SCRUM-6",
+      "tc": "TC-EVENTHUB-008",
+      "runs": 3,
+      "failed": 3,
+      "error": "Error: expect(locator).toBeVisible() failed",
+      "ok": true
+    }
+  ]
+}

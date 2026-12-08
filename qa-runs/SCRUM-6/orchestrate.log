@@ -1,0 +1,9 @@
+Story SCRUM-6
+  analysis:  qa-runs/SCRUM-6/analysis/2026-11-30_10-47-52
+  execution: qa-runs/SCRUM-6/executions/2026-11-30_12-07-21
+  1 requirements APPROVED
+  2 testcases    APPROVED
+  3 automation   APPROVED
+  4 healing      APPROVED
+  last result: 11 passed, 1 failed
+  next: nothing, all phases done

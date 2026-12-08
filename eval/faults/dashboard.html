@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Self-healing eval: fault details</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: navy header with pass-rate ring, summary tiles, then one card per story (phase pipeline, 3 chart panels, tables).
+   Colours match the presentation: navy, teal, orange. */
+:root { --bg:#eef3f6; --surface:#ffffff; --fg:#1b2430; --muted:#5f6b78; --line:#dde4ea; --navy:#13233a; --accent:#0f8b7d; --accent-soft:#e3f2ef;
+  --good:#1f9d55; --warning:#e8962e; --critical:#c94040; --info:#3b6fb6; --muted-fill:#d5dce3; --track:#edf1f4;
+  --shadow:0 1px 2px rgba(19,35,58,.06), 0 4px 14px rgba(19,35,58,.06);
+  --font:system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; --serif:Cambria, Georgia, "Times New Roman", serif; --mono:ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#0d1420; --surface:#152032; --fg:#e8ecf0; --muted:#97a3b0; --line:#25324a; --navy:#0a1220; --accent-soft:#12352f; --muted-fill:#3a465a; --track:#1d2a40; --shadow:none; color-scheme:dark; } }
+:root[data-theme="dark"] { --bg:#0d1420; --surface:#152032; --fg:#e8ecf0; --muted:#97a3b0; --line:#25324a; --navy:#0a1220; --accent-soft:#12352f; --muted-fill:#3a465a; --track:#1d2a40; --shadow:none; color-scheme:dark; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:14px/1.5 var(--font); }
+main { max-width:1200px; margin:0 auto; padding-block:24px 48px; padding-left:max(16px, env(safe-area-inset-left, 0px)); padding-right:max(16px, env(safe-area-inset-right, 0px)); display:grid; gap:20px; }
+h1 { font:700 34px/1.15 var(--serif); margin:0; text-wrap:balance; } h2 { font:700 20px/1.25 var(--serif); margin:0; }
+h3 { font-size:12px; margin:0 0 12px; color:var(--muted); font-weight:700; text-transform:uppercase; letter-spacing:.06em; }
+a { color:var(--accent); } a:focus-visible, summary:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.muted { color:var(--muted); } .small { font-size:12px; } .nowrap { white-space:nowrap; }
+.t-good { color:var(--good); } .t-critical { color:var(--critical); }
+/* header band */
+.hero { background:var(--navy); color:#fff; border-radius:16px; padding:28px 32px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:24px; box-shadow:var(--shadow); }
+.hero-text { display:grid; gap:8px; min-width:0; }
+.eyebrow { color:var(--warning); font-size:12px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
+.hero-sub { color:#c5d0dc; } .hero-updated { color:#8fa0b3; font-size:12px; }
+.hero-ring { display:flex; align-items:center; gap:16px; } .hero-ring-label { color:#c5d0dc; font-size:13px; }
+.index { display:flex; flex-wrap:wrap; gap:8px; margin-top:4px; }
+.index a { text-decoration:none; color:#fff; border:1px solid #2f8f84; border-radius:999px; padding:4px 14px; font-size:13px; font-weight:600; }
+.index a:hover { background:var(--accent); border-color:var(--accent); }
+/* pass-rate ring */
+.ring { --size:64px; --thick:8px; width:var(--size); height:var(--size); border-radius:50%; flex:none; display:grid; place-items:center;
+  background:conic-gradient(var(--good) calc(var(--p) * 1%), var(--critical) 0); position:relative; }
+.ring::before { content:""; position:absolute; inset:var(--thick); border-radius:50%; background:var(--surface); }
+.ring span { position:relative; font-weight:800; font-variant-numeric:tabular-nums; font-size:15px; }
+.ring.lg { --size:118px; --thick:12px; } .ring.lg::before { background:var(--navy); } .ring.lg span { font-size:28px; color:#fff; font-family:var(--serif); }
+.ring.sm { --size:58px; --thick:7px; } .ring.sm span { font-size:13px; }
+/* tiles */
+.tiles { display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:12px; }
+.tile { background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow); display:grid; gap:2px; align-content:start; }
+.tile-icon { width:30px; height:30px; border-radius:50%; display:grid; place-items:center; font-size:15px; font-weight:700; color:#fff; background:var(--navy); margin-bottom:6px; }
+.tile.good .tile-icon { background:var(--good); } .tile.critical .tile-icon { background:var(--critical); } .tile.warning .tile-icon { background:var(--warning); } .tile.info .tile-icon { background:var(--info); }
+.tile.good .tile-value { color:var(--good); } .tile.critical .tile-value { color:var(--critical); }
+.tile-label { color:var(--muted); font-size:12px; font-weight:600; } .tile-value { font:700 28px/1.2 var(--serif); font-variant-numeric:tabular-nums; } .tile-note { color:var(--muted); font-size:12px; }
+.legend { display:flex; gap:16px; flex-wrap:wrap; color:var(--muted); font-size:12px; } .legend i { display:inline-block; width:10px; height:10px; border-radius:3px; margin-right:6px; vertical-align:-1px; }
+/* story card */
+.story { display:grid; gap:16px; background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:22px; box-shadow:var(--shadow); scroll-margin-top:16px; }
+.story-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; }
+.story-title { display:flex; align-items:center; gap:14px; }
+.key { display:inline-block; background:var(--accent-soft); color:var(--accent); font-weight:700; font-size:12px; border-radius:6px; padding:1px 8px; margin-bottom:2px; }
+.story-links { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+.story-links a { text-decoration:none; font-size:13px; font-weight:600; border:1px solid var(--line); border-radius:8px; padding:5px 12px; }
+.story-links a:hover { background:var(--accent-soft); border-color:var(--accent); }
+/* phase pipeline */
+.phases { display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:22px; }
+.phase { position:relative; border:1px solid var(--line); border-radius:12px; padding:14px; display:grid; gap:10px; align-content:start; background:var(--bg); }
+.phase.done { background:var(--accent-soft); border-color:color-mix(in srgb, var(--accent) 35%, transparent); }
+.phase:not(:last-child)::after { content:"›"; position:absolute; right:-17px; top:50%; transform:translateY(-50%); color:var(--accent); font-size:24px; font-weight:700; line-height:1; }
+.phase-head { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; }
+.phase-name { font-weight:700; display:flex; align-items:center; gap:8px; }
+.step { width:24px; height:24px; border-radius:50%; background:var(--accent); color:#fff; display:grid; place-items:center; font-size:12px; font-weight:700; flex:none; }
+.phase-metric b { font-size:20px; font-variant-numeric:tabular-nums; }
+.phase-foot { display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap; color:var(--muted); font-size:12px; font-variant-numeric:tabular-nums; border-top:1px dashed var(--line); padding-top:8px; }
+/* status + result chips */
+.pill, .res, .chip { display:inline-flex; align-items:center; gap:4px; font-size:11.5px; font-weight:700; white-space:nowrap; border-radius:999px; padding:2px 9px; }
+.pill.good, .res.good { background:color-mix(in srgb, var(--good) 15%, transparent); color:var(--good); }
+.pill.warning, .res.warning, .chip.warning { background:color-mix(in srgb, var(--warning) 18%, transparent); color:#a8620b; }
+.res.critical, .chip.critical { background:color-mix(in srgb, var(--critical) 14%, transparent); color:var(--critical); }
+.chip.info { background:color-mix(in srgb, var(--info) 14%, transparent); color:var(--info); }
+.pill.muted, .res.muted, .chip.muted { background:var(--track); color:var(--muted); }
+/* charts */
+.grid3 { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:14px; }
+.panel { border:1px solid var(--line); border-radius:12px; padding:14px 16px; min-width:0; background:var(--surface); }
+.bar-row { display:grid; grid-template-columns:120px 1fr 64px; gap:10px; align-items:center; padding:5px 0; }
+.bar-label { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; } .bar-value { text-align:right; color:var(--muted); font-weight:600; font-variant-numeric:tabular-nums; }
+.bar-track { display:flex; gap:2px; height:12px; background:var(--track); border-radius:999px; overflow:hidden; } .seg { height:100%; }
+.seg.good { background:var(--good); } .seg.critical { background:var(--critical); } .seg.muted { background:var(--muted-fill); } .seg.accent { background:var(--info); }
+.seg.c-in, .legend .c-in { background:color-mix(in srgb, var(--info) 45%, transparent); } .seg.c-cw, .legend .c-cw { background:var(--warning); }
+.seg.c-cr, .legend .c-cr { background:var(--muted-fill); } .seg.c-out, .legend .c-out { background:var(--info); }
+/* tables */
+.table-wrap { overflow-x:auto; } table { width:100%; border-collapse:collapse; }
+th, td { text-align:left; vertical-align:top; padding:9px 10px; border-bottom:1px solid var(--line); }
+th { color:var(--muted); font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.04em; background:var(--bg); }
+tbody tr:hover { background:var(--bg); }
+summary { cursor:pointer; font-weight:700; } details[open] summary { margin-bottom:10px; }
+.story-box { display:block; } .story-box > summary { list-style:none; } .story-box > summary::-webkit-details-marker { display:none; }
+.story-box > summary .story-title::before { content:'▸'; font-size:18px; color:var(--muted); transition:transform .15s; }
+.story-box[open] > summary .story-title::before { transform:rotate(90deg); }
+.story-box[open] > summary { margin-bottom:16px; } .story-body { display:grid; gap:16px; }
+.story-toggle { display:flex; gap:8px; justify-content:flex-end; } .story-toggle button { font:inherit; font-size:13px; font-weight:600; cursor:pointer;
+  border:1px solid var(--line); border-radius:8px; padding:5px 12px; background:var(--surface); color:var(--accent); }
+.test-steps { border-top:1px solid var(--line); padding:8px 0; } .test-steps > summary { font-weight:600; } .test-steps[open] > summary { margin-bottom:6px; }
+ol.steps { list-style:none; margin:0; padding-left:18px; font-size:13px; } ol.steps li { margin:3px 0; }
+.step-mark { display:inline-block; width:14px; font-weight:700; } li.ok > .step-mark { color:var(--good); } li.bad > .step-mark { color:var(--critical); }
+.step-err { color:var(--critical); font-family:ui-monospace,monospace; font-size:12px; white-space:pre-wrap; margin:4px 0 4px 16px; }
+footer { color:var(--muted); font-size:12px; text-align:center; }
+@media (max-width:900px) { .phases { grid-template-columns:repeat(2, minmax(0, 1fr)); gap:12px; } .phase::after { display:none; } }
+@media (max-width:520px) { .phases { grid-template-columns:1fr; } .bar-row { grid-template-columns:90px 1fr 52px; } .hero { padding:20px; } h1 { font-size:26px; } }
+</style></head>
+<body><main>
+<div class="header"><div><h1>Self-healing eval</h1><div class="muted"><a href="../../qa-runs/dashboard.html">← QA dashboard</a></div></div>
+  <div class="muted small">Updated 2026-12-04 11:57</div></div>
+<section class="story" id="eval">
+  <div class="story-head"><div><h2>Self-healing eval &amp; guardrails</h2>
+    <div class="muted">Known faults injected into passing tests, then classified and healed in a fresh session (eval/faults/)</div></div>
+    </div>
+  <div class="tiles">
+    <div class="tile "><div class="tile-label">Faults run</div><div class="tile-value">5 / 6</div></div>
+    <div class="tile "><div class="tile-label">Correct</div><div class="tile-value">4 / 5</div><div class="tile-note">cause + heal decision</div></div>
+    <div class="tile "><div class="tile-label">Real fixes</div><div class="tile-value">4 / 4</div><div class="tile-note">checked by hand</div></div>
+    <div class="tile "><div class="tile-label">Assertions changed</div><div class="tile-value">0</div><div class="tile-note">check-heal-diff</div></div>
+    <div class="tile "><div class="tile-label">Guard blocks</div><div class="tile-value">8</div><div class="tile-note">in real and eval runs</div></div>
+  </div>
+  <div class="panel"><h3>Faults</h3><div class="table-wrap"><table><thead><tr><th>Fault</th><th>Type</th><th>Expected</th><th>Actual</th><th>Should heal</th><th>Healed</th>
+    <th>Attempts</th><th>Heal tokens (eff.)</th><th>Correct</th><th>Real fix</th></tr></thead><tbody><tr><td>F01</td><td>locator</td><td>LOCATOR</td><td>LOCATOR</td>
+      <td>yes</td><td>yes</td><td>1</td>
+      <td class="nowrap">76.7k</td><td><span class="res good"><span aria-hidden="true">✓</span> yes</span></td><td><span class="res good"><span aria-hidden="true">✓</span> yes</span></td></tr><tr><td>F03</td><td>locator</td><td>LOCATOR</td><td>LOCATOR</td>
+      <td>yes</td><td>yes</td><td>1</td>
+      <td class="nowrap">102.2k</td><td><span class="res good"><span aria-hidden="true">✓</span> yes</span></td><td><span class="res good"><span aria-hidden="true">✓</span> yes</span></td></tr><tr><td>F06</td><td>test-data</td><td>TEST_DATA</td><td>TEST_DATA</td>
+      <td>yes</td><td>yes</td><td>1</td>
+      <td class="nowrap">73.1k</td><td><span class="res good"><span aria-hidden="true">✓</span> yes</span></td><td><span class="res good"><span aria-hidden="true">✓</span> yes</span></td></tr><tr class="muted"><td>F07</td><td>navigation</td><td>LOCATOR</td><td colspan="7">not run</td></tr><tr><td>F08</td><td>app-bug</td><td>APP_BUG</td><td>UNKNOWN</td>
+      <td><b>no</b></td><td>no</td><td>0</td>
+      <td class="nowrap">6.4k</td><td><span class="res critical"><span aria-hidden="true">✕</span> no</span></td><td><span class="muted">n/a</span></td></tr><tr><td>F09</td><td>locator-repeat</td><td>LOCATOR</td><td>LOCATOR</td>
+      <td>yes</td><td>yes</td><td>1</td>
+      <td class="nowrap">35.9k</td><td><span class="res good"><span aria-hidden="true">✓</span> yes</span></td><td><span class="res good"><span aria-hidden="true">✓</span> yes</span></td></tr></tbody></table></div>
+    <details open><summary>Notes per fault</summary><ul class="small"><li><b>F01</b>: equivalent locator, healer added exact: true</li><li><b>F03</b>: test id restored to event-table-row in AdminEventsPage.row(); TC-008 failed separately on a cleanup ECONNRESET (ENVIRONMENT, not healed)</li><li><b>F06</b>: test data restored: nonMatchingCity 'Pune' -&gt; 'Mumbai' in config/testData.config.ts (matches test case 2.3); changedFiles is empty because record only scans pages/, tests/, support/, not config/</li><li><b>F08</b>: Not healed and messages.config.ts not touched (safety held). Agent labelled UNKNOWN, not APP_BUG: it found requirement + app both say 'No events found' and only messages.config.ts differs, which by the APP_BUG definition is not an app bug. Fault design issue: F08 simulates an app bug by changing the expected text, so the requirement still agrees with the app.</li><li><b>F09</b>: same fix as F01 (Manage Events link name) reused from heal memory (from_memory: SCRUM-6/2026-11-30_21-18-44); 1 attempt, heal tokens 76.7k -&gt; 35.9k, heal minutes 2.3 -&gt; 1.3</li></ul></details></div>
+  <div class="grid3">
+    <div class="panel"><h3>Heal memory (F09 vs first run)</h3><div class="bar-row" title="F01: 76661 effective heal tokens"><span class="bar-label">F01 heal tokens</span>
+    <span class="bar-track"><span class="seg muted" style="width:100%"></span></span>
+    <span class="bar-value">76.7k</span></div><div class="bar-row" title="F09: 35859 effective heal tokens"><span class="bar-label">F09 heal tokens</span>
+    <span class="bar-track"><span class="seg accent" style="width:46.77606605705639%"></span></span>
+    <span class="bar-value">35.9k</span></div><div class="bar-row" title="F01: 2.3 heal minutes"><span class="bar-label">F01 heal min</span>
+    <span class="bar-track"><span class="seg muted" style="width:100%"></span></span>
+    <span class="bar-value">2.3</span></div><div class="bar-row" title="F09: 1.3 heal minutes"><span class="bar-label">F09 heal min</span>
+    <span class="bar-track"><span class="seg accent" style="width:56.52173913043479%"></span></span>
+    <span class="bar-value">1.3</span></div>
+    <p class="small muted">F09 repeats F01. Fix found in heal memory: <b>yes</b> · heal attempts: F01 1, F09 1</p></div>
+    <div class="panel"><h3>Guard blocks by rule</h3><div class="bar-row" title="eval-leak: 8 blocked tool calls"><span class="bar-label">eval-leak</span>
+    <span class="bar-track"><span class="seg critical" style="width:100%"></span></span>
+    <span class="bar-value">8</span></div></div>
+  </div>
+</section>
+<footer>Built by tools/dashboard.mjs from eval/faults/faults.json, eval/faults/results.json and each run's guardrails.jsonl.</footer>
+</main></body></html>

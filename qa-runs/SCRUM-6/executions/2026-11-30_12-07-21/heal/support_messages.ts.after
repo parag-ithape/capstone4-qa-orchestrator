@@ -1,0 +1,16 @@
+// Expected UI text, in one place. Copy each text exactly from work/<JIRA-KEY>/01-requirements.md
+// and add the REQ-ID it comes from. Never take a text from what the app shows.
+export const messages = {
+  register: {
+    heading: 'Create your account', // REQ-EVENTHUB-02
+    weakPassword: 'Password does not meet the requirements below', // REQ-EVENTHUB-03
+    passwordMismatch: 'Passwords do not match', // REQ-EVENTHUB-04
+  },
+  home: {
+    hero: 'Discover & Book Amazing Events', // REQ-EVENTHUB-06
+    featuredEvents: 'Featured Events', // REQ-EVENTHUB-06
+  },
+  login: {
+    invalidEmail: 'Enter a valid email', // REQ-EVENTHUB-11
+  },
+} as const;

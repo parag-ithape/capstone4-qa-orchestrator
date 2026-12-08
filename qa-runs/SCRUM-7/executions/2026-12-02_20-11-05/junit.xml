@@ -1,0 +1,122 @@
+<testsuites id="" name="" tests="11" failures="1" skipped="0" errors="1" time="74.36648">
+<testsuite name="api/events.spec.ts" timestamp="2026-12-02T14:41:07.087Z" hostname="chromium" tests="1" failures="0" skipped="0" time="4.156" errors="0">
+<testcase name="Events API › Valid scenarios › TC-EVENTHUB-011 Cleanup deletes the created event through the API" classname="api/events.spec.ts" time="4.156">
+</testcase>
+</testsuite>
+<testsuite name="ui/events.spec.ts" timestamp="2026-12-02T14:41:07.087Z" hostname="chromium" tests="10" failures="1" skipped="0" time="58.905" errors="1">
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-001 New Event form shows all fields" classname="ui/events.spec.ts" time="2.966">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-004 Valid event is created and listed with seats 20/20" classname="ui/events.spec.ts" time="13.899">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|ui-events-Events-Valid-sce-b0593-and-listed-with-seats-20-20-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|ui-events-Events-Valid-sce-b0593-and-listed-with-seats-20-20-chromium/error-context.md]]
+
+[[ATTACHMENT|ui-events-Events-Valid-sce-b0593-and-listed-with-seats-20-20-chromium/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [chromium] › ui/events.spec.ts:68:5 › Events › Valid scenarios › TC-EVENTHUB-004 Valid event is created and listed with seats 20/20 @ui @smoke @SCRUM-7 @exclusive › 4. Find the new event in the All Events table. 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByTestId('events-table-row').filter({ hasText: 'QA EH02 1796222478662986' })
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByTestId('events-table-row').filter({ hasText: 'QA EH02 1796222478662986' }) with timeout 10000ms
+      - waiting for getByTestId('events-table-row').filter({ hasText: 'QA EH02 1796222478662986' })
+
+
+      86 |       await test.step('4. Find the new event in the All Events table.', async () => {
+      87 |         // Expected: the event appears in the All Events table with seats 20/20.
+    > 88 |         await expect(admin.row(title)).toBeVisible();
+         |                                        ^
+      89 |         await expect(admin.seatsCell(title, messages.pageText.adminEvents.seatsFull)).toBeVisible();
+      90 |       });
+      91 |     });
+        at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:88:40
+        at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:86:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/ui-events-Events-Valid-sce-b0593-and-listed-with-seats-20-20-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/ui-events-Events-Valid-sce-b0593-and-listed-with-seats-20-20-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/ui-events-Events-Valid-sce-b0593-and-listed-with-seats-20-20-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/ui-events-Events-Valid-sce-b0593-and-listed-with-seats-20-20-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-005 Search by part of the title shows only that event" classname="ui/events.spec.ts" time="5.114">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-006 Search plus Category Workshop and City Pune still shows the event" classname="ui/events.spec.ts" time="5.704">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-008 Filters are kept in the URL and survive a reload" classname="ui/events.spec.ts" time="6.257">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|ui-events-Events-Valid-sce-ef8b3-he-URL-and-survive-a-reload-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|ui-events-Events-Valid-sce-ef8b3-he-URL-and-survive-a-reload-chromium/error-context.md]]
+
+[[ATTACHMENT|ui-events-Events-Valid-sce-ef8b3-he-URL-and-survive-a-reload-chromium/trace.zip]]
+]]>
+</system-out>
+<error message="apiRequestContext.delete: socket hang up (ECONNRESET)" type="Error">
+<![CDATA[  [chromium] › ui/events.spec.ts:143:5 › Events › Valid scenarios › TC-EVENTHUB-008 Filters are kept in the URL and survive a reload @ui @smoke @SCRUM-7 @exclusive 
+
+    Error: apiRequestContext.delete: socket hang up (ECONNRESET)
+    Call log:
+      - → DELETE https://api.eventhub.rahulshettyacademy.com/api/events/83851
+        - user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36
+        - accept: */*
+        - accept-encoding: gzip,deflate,br
+        - Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjI3Mzk3LCJlbWFpbCI6InBhcmFnQHlvcG1haWwuY29tIiwiaWF0IjoxNzk2MjIyNTA3LCJleHAiOjE3OTY4MjczMDd9.CsVtQP9PM7nkay2sWUGl14KefKpiaXqaNGGDp-2DY2o
+
+
+      14 |
+      15 | test.afterEach(async ({ authApi }) => {
+    > 16 |   for (const id of createdIds) await authApi.delete(endpoints.events.byId(id));
+         |                                                    ^
+      17 |   createdIds = [];
+      18 | });
+      19 |
+        at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:16:52
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/ui-events-Events-Valid-sce-ef8b3-he-URL-and-survive-a-reload-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/ui-events-Events-Valid-sce-ef8b3-he-URL-and-survive-a-reload-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/ui-events-Events-Valid-sce-ef8b3-he-URL-and-survive-a-reload-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/ui-events-Events-Valid-sce-ef8b3-he-URL-and-survive-a-reload-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-009 &quot;Clear filters&quot; brings back the full list" classname="ui/events.spec.ts" time="5.501">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-010 Event details match the created event" classname="ui/events.spec.ts" time="6.15">
+</testcase>
+<testcase name="Events › Invalid scenarios › TC-EVENTHUB-002 Empty form shows the required-field messages" classname="ui/events.spec.ts" time="3.128">
+</testcase>
+<testcase name="Events › Invalid scenarios › TC-EVENTHUB-003 Past date shows &quot;Must be a future date&quot;" classname="ui/events.spec.ts" time="3.546">
+</testcase>
+<testcase name="Events › Invalid scenarios › TC-EVENTHUB-007 Non-matching filters show &quot;No events found&quot;" classname="ui/events.spec.ts" time="6.64">
+</testcase>
+</testsuite>
+</testsuites>

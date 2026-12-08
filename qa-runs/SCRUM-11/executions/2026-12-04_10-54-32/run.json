@@ -1,0 +1,73 @@
+{
+  "key": "SCRUM-11",
+  "type": "execution",
+  "started": "2026-12-04T05:24:32.780Z",
+  "by": "paragithape",
+  "phases": {
+    "automation": {
+      "start": "2026-12-04T05:24:32.780Z",
+      "end": "2026-12-04T05:37:21.517Z"
+    }
+  },
+  "baseUrl": "https://eventhub.rahulshettyacademy.com",
+  "analysis": "2026-12-04_10-51-09",
+  "playwright": "Version 1.65.1",
+  "browser": "chromium",
+  "finished": "2026-12-04T05:35:14.312Z",
+  "result": {
+    "passed": 12,
+    "failed": 1,
+    "flaky": 0,
+    "skipped": 0
+  },
+  "tokens": {
+    "automation": {
+      "calls": 48,
+      "input": 95,
+      "cacheWrite": 120899,
+      "cacheRead": 2610098,
+      "output": 42342,
+      "total": 2773434,
+      "models": {
+        "opus-5-5": 30714,
+        "sonnet-5-5 (agent)": 11628
+      },
+      "cost": {
+        "input": 0.00028799999999999995,
+        "cacheWrite": 0.7778105,
+        "cacheRead": 0.4725694000000001,
+        "output": 0.73056,
+        "total": 1.9812279
+      },
+      "costByModel": {
+        "opus-5-5": 1.7293232,
+        "sonnet-5-5 (agent)": 0.2519047
+      },
+      "unpriced": 0
+    }
+  },
+  "orchestrator": {
+    "mode": "auto",
+    "note": "End-to-end run without human approval. Please check the outputs.",
+    "autoApproved": [
+      "03-run-results.md"
+    ]
+  },
+  "jira": {
+    "published": "2026-12-04T05:42:52.989Z",
+    "confirmedBy": "user",
+    "story": "SCRUM-11",
+    "commentId": "10003",
+    "attachments": [
+      {
+        "id": "10006",
+        "file": "SCRUM-11.xlsx"
+      },
+      {
+        "id": "10007",
+        "file": "summary.html"
+      }
+    ],
+    "bugs": []
+  }
+}

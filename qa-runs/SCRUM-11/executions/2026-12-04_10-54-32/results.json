@@ -1,0 +1,852 @@
+{
+  "config": {
+    "argv": [
+      "/home/paragithape/.nvm/versions/node/v24.12.0/bin/node",
+      "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/node_modules/.bin/playwright",
+      "test",
+      "--grep",
+      "@SCRUM-11\\b",
+      "--retries=0"
+    ],
+    "configFile": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/playwright.config.ts",
+    "rootDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "snapshotDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://eventhub.rahulshettyacademy.com",
+          "headless": true,
+          "actionTimeout": 15000,
+          "navigationTimeout": 30000,
+          "screenshot": "only-on-failure",
+          "video": "retain-on-failure",
+          "trace": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "playwright-report"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "test-results/junit.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "ui/bookings.spec.ts",
+      "file": "ui/bookings.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Bookings",
+          "file": "ui/bookings.spec.ts",
+          "line": 75,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Valid scenarios",
+              "file": "ui/bookings.spec.ts",
+              "line": 76,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-SCRUM11-001 Manage Bookings shows \"3 total bookings\"",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-11",
+                    "exclusive",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 7898,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open Admin > Manage Bookings (/admin/bookings).",
+                              "duration": 4033
+                            }
+                          ],
+                          "startTime": "2026-12-04T05:32:34.001Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-2f3c38209fb9706af6f7",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 559,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM11-002 Each Manage Bookings row shows reference, event, customer, tickets, total, status and booking date",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-11",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 7330,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/bookings.",
+                              "duration": 3370
+                            },
+                            {
+                              "title": "2. Look at each booking row in the list.",
+                              "duration": 493
+                            }
+                          ],
+                          "startTime": "2026-12-04T05:32:46.787Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-0d20bfd73281d1c1dc6f",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 573,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM11-003 Status filter offers All Statuses, Confirmed and Cancelled",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-11",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 12195,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/bookings.",
+                              "duration": 6039
+                            },
+                            {
+                              "title": "2. Open the status select and read its options.",
+                              "duration": 21
+                            }
+                          ],
+                          "startTime": "2026-12-04T05:32:54.134Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-5c4b73c016b96d5296f5",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 598,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM11-004 Choosing Confirmed shows only bookings with that status",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-11",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 8595,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/bookings.",
+                              "duration": 3990
+                            },
+                            {
+                              "title": "2. Choose \"Confirmed\" in the status select.",
+                              "duration": 27
+                            }
+                          ],
+                          "startTime": "2026-12-04T05:33:06.349Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-0e60362a10433ae689f5",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 613,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM11-006 View opens the booking's details page",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-11",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 7520,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/bookings and note the reference of the first booking row.",
+                              "duration": 3703
+                            },
+                            {
+                              "title": "2. Click \"View\" on that row.",
+                              "duration": 42
+                            }
+                          ],
+                          "startTime": "2026-12-04T05:33:14.967Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-eaec7e61ca101e4f271c",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 633,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM11-007 Cancel asks for confirmation",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-11",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 8557,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/bookings.",
+                              "duration": 4277
+                            },
+                            {
+                              "title": "2. Click \"Cancel\" on a booking row.",
+                              "duration": 265
+                            }
+                          ],
+                          "startTime": "2026-12-04T05:33:22.507Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-742976be4f5367d1184d",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 656,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM11-008 Confirming the cancel shows \"Booking cancelled\"",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-11",
+                    "exclusive",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 12953,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/bookings.",
+                              "duration": 5103
+                            },
+                            {
+                              "title": "2. Click \"Cancel\" on a booking row.",
+                              "duration": 841
+                            },
+                            {
+                              "title": "3. Click the confirm dialog Yes button (confirm-dialog-yes).",
+                              "duration": 576
+                            },
+                            {
+                              "title": "4. Read the toast right after confirming (toasts close after 4.5 s).",
+                              "duration": 249
+                            }
+                          ],
+                          "startTime": "2026-12-04T05:33:31.080Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-0100b512850898d40d31",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 673,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM11-009 After the cancel the total drops from 3 to 2 bookings",
+                  "ok": false,
+                  "tags": [
+                    "ui",
+                    "SCRUM-11",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 9932,
+                          "error": {
+                            "message": "Error: apiRequestContext.delete: socket hang up (ECONNRESET)\nCall log:\n\u001b[2m  - → DELETE https://api.eventhub.rahulshettyacademy.com/api/bookings\u001b[22m\n\u001b[2m    - user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36\u001b[22m\n\u001b[2m    - accept: */*\u001b[22m\n\u001b[2m    - accept-encoding: gzip,deflate,br\u001b[22m\n\u001b[2m    - Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjI3Mzk3LCJlbWFpbCI6InBhcmFnQHlvcG1haWwuY29tIiwiaWF0IjoxNzk2MzYyNDI1LCJleHAiOjE3OTY5NjcyMjV9.ocIiZS4pAHNeXMzrUM8K5jAm8B6XTP92BMk3tv-Lvt4\u001b[22m\n",
+                            "stack": "Error: apiRequestContext.delete: socket hang up (ECONNRESET)\nCall log:\n\u001b[2m  - → DELETE https://api.eventhub.rahulshettyacademy.com/api/bookings\u001b[22m\n\u001b[2m    - user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36\u001b[22m\n\u001b[2m    - accept: */*\u001b[22m\n\u001b[2m    - accept-encoding: gzip,deflate,br\u001b[22m\n\u001b[2m    - Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjI3Mzk3LCJlbWFpbCI6InBhcmFnQHlvcG1haWwuY29tIiwiaWF0IjoxNzk2MzYyNDI1LCJleHAiOjE3OTY5NjcyMjV9.ocIiZS4pAHNeXMzrUM8K5jAm8B6XTP92BMk3tv-Lvt4\u001b[22m\n\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:22:47",
+                            "location": {
+                              "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts",
+                              "column": 47,
+                              "line": 22
+                            },
+                            "snippet": " \u001b[90m 20 |\u001b[39m\n \u001b[90m 21 |\u001b[39m test\u001b[33m.\u001b[39mafterEach(\u001b[36masync\u001b[39m ({ authApi }) \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m   \u001b[36mif\u001b[39m (clearBookingsAfter) \u001b[36mawait\u001b[39m authApi\u001b[33m.\u001b[39mdelete(endpoints\u001b[33m.\u001b[39mbookings\u001b[33m.\u001b[39mclearAll)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m   clearBookingsAfter \u001b[33m=\u001b[39m \u001b[36mfalse\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m   \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m id \u001b[36mof\u001b[39m createdIds) \u001b[36mawait\u001b[39m authApi\u001b[33m.\u001b[39mdelete(endpoints\u001b[33m.\u001b[39mevents\u001b[33m.\u001b[39mbyId(id))\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m   createdIds \u001b[33m=\u001b[39m []\u001b[33m;\u001b[39m"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts",
+                                "column": 47,
+                                "line": 22
+                              },
+                              "message": "Error: apiRequestContext.delete: socket hang up (ECONNRESET)\nCall log:\n\u001b[2m  - → DELETE https://api.eventhub.rahulshettyacademy.com/api/bookings\u001b[22m\n\u001b[2m    - user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36\u001b[22m\n\u001b[2m    - accept: */*\u001b[22m\n\u001b[2m    - accept-encoding: gzip,deflate,br\u001b[22m\n\u001b[2m    - Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjI3Mzk3LCJlbWFpbCI6InBhcmFnQHlvcG1haWwuY29tIiwiaWF0IjoxNzk2MzYyNDI1LCJleHAiOjE3OTY5NjcyMjV9.ocIiZS4pAHNeXMzrUM8K5jAm8B6XTP92BMk3tv-Lvt4\u001b[22m\n\n\n  20 |\n  21 | test.afterEach(async ({ authApi }) => {\n> 22 |   if (clearBookingsAfter) await authApi.delete(endpoints.bookings.clearAll);\n     |                                               ^\n  23 |   clearBookingsAfter = false;\n  24 |   for (const id of createdIds) await authApi.delete(endpoints.events.byId(id));\n  25 |   createdIds = [];\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:22:47"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/bookings and check it shows \"3 total bookings\".",
+                              "duration": 3988
+                            },
+                            {
+                              "title": "2. Click \"Cancel\" on a booking row.",
+                              "duration": 54
+                            },
+                            {
+                              "title": "3. Confirm with the Yes button (confirm-dialog-yes).",
+                              "duration": 42
+                            }
+                          ],
+                          "startTime": "2026-12-04T05:33:44.047Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-bookings-Bookings-Valid-1d25f--drops-from-3-to-2-bookings-chromium/test-failed-1.png"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-bookings-Bookings-Valid-1d25f--drops-from-3-to-2-bookings-chromium/error-context.md"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-bookings-Bookings-Valid-1d25f--drops-from-3-to-2-bookings-chromium/trace.zip"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts",
+                            "column": 47,
+                            "line": 22
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-5b934201270264c7e3a0",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 696,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM11-010 Clear all bookings opens the browser dialog",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-11",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 11449,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open My Bookings (/bookings).",
+                              "duration": 5289
+                            },
+                            {
+                              "title": "2. Register a dialog handler (native browser dialog) that dismisses it, so no data is cleared.",
+                              "duration": 0
+                            },
+                            {
+                              "title": "3. Click \"Clear all bookings\".",
+                              "duration": 99
+                            }
+                          ],
+                          "startTime": "2026-12-04T05:33:54.984Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-37c1505ccbba9c1ee472",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 719,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM11-011 Accepting the clear-all dialog leaves My Bookings showing \"No bookings yet\"",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-11",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 11664,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open My Bookings (/bookings).",
+                              "duration": 4920
+                            },
+                            {
+                              "title": "2. Register a dialog handler that accepts the native browser dialog.",
+                              "duration": 0
+                            },
+                            {
+                              "title": "3. Click \"Clear all bookings\".",
+                              "duration": 47
+                            }
+                          ],
+                          "startTime": "2026-12-04T05:34:11.463Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-12cba06becc9ae65abfd",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 741,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM11-012 A 10th booking succeeds and the booking count stays at 9",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-11",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 10728,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Make a 10th booking on the same custom event (through the booking form).",
+                              "duration": 4563
+                            },
+                            {
+                              "title": "2. Open My Bookings (/bookings) and count the booking cards (booking-card).",
+                              "duration": 684
+                            }
+                          ],
+                          "startTime": "2026-12-04T05:34:23.146Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-b75cb35400938047bac1",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 762,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM11-013 After a 10th booking the oldest booking is gone",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-11",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 16002,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Make a 10th booking on the same custom event.",
+                              "duration": 5871
+                            },
+                            {
+                              "title": "2. Open My Bookings (/bookings) and read the booking references (booking-id).",
+                              "duration": 1449
+                            }
+                          ],
+                          "startTime": "2026-12-04T05:34:33.892Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-b75ffa3c35595ca1a5d0",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 785,
+                  "column": 5
+                }
+              ]
+            },
+            {
+              "title": "Invalid scenarios",
+              "file": "ui/bookings.spec.ts",
+              "line": 812,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-SCRUM11-005 A filter with no matching bookings shows \"No bookings found\"",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-11",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 10883,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /admin/bookings.",
+                              "duration": 4795
+                            },
+                            {
+                              "title": "2. Choose \"Cancelled\" in the status select (no booking matches).",
+                              "duration": 29
+                            }
+                          ],
+                          "startTime": "2026-12-04T05:34:49.910Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-eb90225b8608bf55e6e3",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 960,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-04T05:32:32.766Z",
+    "duration": 148154.669,
+    "expected": 12,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

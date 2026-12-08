@@ -1,0 +1,20 @@
+check-heal-diff: SCRUM-7/2026-12-02_20-24-21
+
+PASS heal/config_messages.config.ts.before -> heal/config_messages.config.ts.after (config/messages.config.ts)
+    (no changes)
+
+PASS heal/config_testData.config.ts.before -> heal/config_testData.config.ts.after (config/testData.config.ts)
+    @@ -29 +29 @@
+    -    nonMatchingCity: 'Pune', // TC-EVENTHUB-007
+    +    nonMatchingCity: 'Mumbai', // TC-EVENTHUB-007
+
+PASS heal/pages_EventsPage.ts.before -> heal/pages_EventsPage.ts.after (pages/EventsPage.ts)
+    (no changes)
+
+PASS heal/tests_ui_events.spec.ts.before -> heal/tests_ui_events.spec.ts.after (tests/ui/events.spec.ts)
+    (no changes)
+
+Heal attempts (max 3, from memory/heal-memory.json):
+PASS TC-EVENTHUB-007 (tests/ui/events.spec.ts): 1 attempt
+
+Result: PASS

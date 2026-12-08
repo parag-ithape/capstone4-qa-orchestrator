@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+playwright-report/
+test-results/
+blob-report/
+runs/*/artifacts/
+*.trace
+.auth/
+allure-results/
+allure-report/
+.playwright-mcp/
+qa-runs/*/executions/*/report/
+qa-runs/*/executions/*/traces/

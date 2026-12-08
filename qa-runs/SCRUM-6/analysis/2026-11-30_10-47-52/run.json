@@ -1,0 +1,67 @@
+{
+  "key": "SCRUM-6",
+  "type": "analysis",
+  "started": "2026-11-30T05:17:52.000Z",
+  "by": "paragithape",
+  "baseUrl": "https://eventhub.rahulshettyacademy.com",
+  "note": "Moved from work/SCRUM-6 on 2026-11-30; timestamp taken from the file times.",
+  "phases": {
+    "requirements": {
+      "start": "2026-11-30T05:17:05Z",
+      "end": "2026-11-30T05:18:27Z"
+    },
+    "testcases": {
+      "start": "2026-11-30T05:18:28Z",
+      "end": "2026-11-30T05:26:30Z"
+    }
+  },
+  "phasesNote": "Phase times backfilled on 2026-11-30 from the Claude Code session logs (command and file-write times).",
+  "tokens": {
+    "requirements": {
+      "calls": 7,
+      "input": 16,
+      "cacheWrite": 33362,
+      "cacheRead": 346650,
+      "output": 4379,
+      "total": 384407,
+      "models": {
+        "opus-5-5": 4379
+      },
+      "cost": {
+        "input": 0.000064,
+        "cacheWrite": 0.266896,
+        "cacheRead": 0.06933,
+        "output": 0.08757999999999999,
+        "total": 0.42387
+      },
+      "costByModel": {
+        "opus-5-5": 0.42387
+      },
+      "unpriced": 0
+    },
+    "testcases": {
+      "calls": 29,
+      "input": 72,
+      "cacheWrite": 43604,
+      "cacheRead": 1692372,
+      "output": 15365,
+      "total": 1751413,
+      "models": {
+        "sonnet-5-5 (agent)": 4117,
+        "opus-5-5": 11248
+      },
+      "cost": {
+        "input": 0.000264,
+        "cacheWrite": 0.22892649999999995,
+        "cacheRead": 0.33104390000000006,
+        "output": 0.26613000000000003,
+        "total": 0.8263644
+      },
+      "costByModel": {
+        "sonnet-5-5 (agent)": 0.10312699999999998,
+        "opus-5-5": 0.7232374
+      },
+      "unpriced": 0
+    }
+  }
+}

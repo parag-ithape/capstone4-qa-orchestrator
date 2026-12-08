@@ -1,0 +1,30 @@
+==============================================================================
+END-TO-END RUN for SCRUM-12: no human approval between phases. Outputs are marked APPROVED-AUTO.
+Started 12/3/2026, 5:05:59 PM · log: qa-runs/SCRUM-12/orchestrate.log
+==============================================================================
+[17:05:59 +0s] SCRUM-12: all phases are done. Checking the sources for changes…
+[17:05:59 +0s] Checking Jira SCRUM-12 for changes (read only)…
+[17:06:04 +5s] Jira check │ ToolSearch
+[17:06:06 +6s] Jira check │ Jira getAccessibleAtlassianResources
+[17:06:08 +9s] Jira check │ Jira getJiraIssue: SCRUM-12
+[17:06:13 +13s] Jira check │ 💬 {"summary": "EH-07: Auth API - register, log in and protect routes", "description": "```\nType: API\nPriority: High\nSt…
+[17:06:13 +14s] No change in the sources and every test case has a test. Re-running the existing tests only (no Claude)…
+
+Story SCRUM-12
+  analysis:  qa-runs/SCRUM-12/analysis/2026-12-03_16-49-55
+  execution: qa-runs/SCRUM-12/executions/2026-12-03_16-53-09
+  1 requirements APPROVED-AUTO
+  2 testcases    APPROVED-AUTO
+  3 automation   APPROVED-AUTO
+  4 healing      -
+  last result: 14 passed, 1 failed
+  next: run phase 4 (healing)
+Story SCRUM-12
+  analysis:  qa-runs/SCRUM-12/analysis/2026-12-03_16-49-55
+  execution: qa-runs/SCRUM-12/executions/2026-12-03_16-53-09
+  1 requirements APPROVED-AUTO
+  2 testcases    APPROVED-AUTO
+  3 automation   APPROVED-AUTO
+  4 healing      -
+  last result: 14 passed, 1 failed
+  next: run phase 4 (healing)

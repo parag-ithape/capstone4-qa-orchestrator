@@ -1,0 +1,26 @@
+check-heal-diff: SCRUM-6/2026-11-30_21-18-44
+
+PASS heal/pages_LoginPage.ts.before -> heal/pages_LoginPage.ts.after (pages/LoginPage.ts)
+    (no changes)
+
+PASS heal/pages_NavBar.ts.before -> heal/pages_NavBar.ts.after (pages/NavBar.ts)
+    @@ -18 +18 @@
+    -  manageEvents(): Locator { return this.root().getByRole('link', { name: 'Manage All Events' }); }
+    +  manageEvents(): Locator { return this.root().getByRole('link', { name: 'Manage Events', exact: true }); }
+
+PASS heal/pages_RegisterPage.ts.before -> heal/pages_RegisterPage.ts.after (pages/RegisterPage.ts)
+    (no changes)
+
+PASS heal/pages_flows.ts.before -> heal/pages_flows.ts.after (pages/flows.ts)
+    (no changes)
+
+PASS heal/support_messages.ts.before -> heal/support_messages.ts.after (support/messages.ts)
+    (no changes)
+
+PASS heal/tests_ui_navigation.spec.ts.before -> heal/tests_ui_navigation.spec.ts.after (tests/ui/navigation.spec.ts)
+    (no changes)
+
+Heal attempts (max 3, from memory/heal-memory.json):
+PASS TC-EVENTHUB-008 (tests/ui/navigation.spec.ts): 1 attempt
+
+Result: PASS

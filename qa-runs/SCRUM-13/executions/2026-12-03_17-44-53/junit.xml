@@ -1,0 +1,32 @@
+<testsuites id="" name="" tests="14" failures="0" skipped="0" errors="0" time="23.478776000000003">
+<testsuite name="api/events.spec.ts" timestamp="2026-12-03T12:16:52.420Z" hostname="chromium" tests="14" failures="0" skipped="0" time="22.688" errors="0">
+<testcase name="Events API › Valid scenarios › TC-SCRUM-13-001 Create an event returns 201 and availableSeats equals totalSeats" classname="api/events.spec.ts" time="2.676">
+</testcase>
+<testcase name="Events API › Valid scenarios › TC-SCRUM-13-002 Get an event by id returns 200 with all event fields and isStatic=false" classname="api/events.spec.ts" time="2.076">
+</testcase>
+<testcase name="Events API › Valid scenarios › TC-SCRUM-13-003 Price returned by GET matches the price sent" classname="api/events.spec.ts" time="1.696">
+</testcase>
+<testcase name="Events API › Valid scenarios › TC-SCRUM-13-004 Search by title returns the created event" classname="api/events.spec.ts" time="1.085">
+</testcase>
+<testcase name="Events API › Valid scenarios › TC-SCRUM-13-005 Category filter returns only events of that category" classname="api/events.spec.ts" time="1.039">
+</testcase>
+<testcase name="Events API › Valid scenarios › TC-SCRUM-13-006 City filter returns only events in that city" classname="api/events.spec.ts" time="1.119">
+</testcase>
+<testcase name="Events API › Valid scenarios › TC-SCRUM-13-007 List response has pagination with total, page, limit and totalPages" classname="api/events.spec.ts" time="0.974">
+</testcase>
+<testcase name="Events API › Valid scenarios › TC-SCRUM-13-008 Update the price with PUT and GET shows the new price" classname="api/events.spec.ts" time="1.056">
+</testcase>
+<testcase name="Events API › Valid scenarios › TC-SCRUM-13-013 Delete an event returns 200 and GET then returns 404" classname="api/events.spec.ts" time="1.045">
+</testcase>
+<testcase name="Events API › Valid scenarios › TC-SCRUM-13-014 Every Events API call responds within 2 seconds" classname="api/events.spec.ts" time="1.605">
+</testcase>
+<testcase name="Events API › Invalid scenarios › TC-SCRUM-13-009 Create without a required field returns 400 Validation failed naming the field" classname="api/events.spec.ts" time="2.982">
+</testcase>
+<testcase name="Events API › Invalid scenarios › TC-SCRUM-13-010 GET on an unknown id returns 404" classname="api/events.spec.ts" time="1.78">
+</testcase>
+<testcase name="Events API › Invalid scenarios › TC-SCRUM-13-011 PUT on an unknown id returns 404" classname="api/events.spec.ts" time="1.906">
+</testcase>
+<testcase name="Events API › Invalid scenarios › TC-SCRUM-13-012 DELETE on an unknown id returns 404" classname="api/events.spec.ts" time="1.649">
+</testcase>
+</testsuite>
+</testsuites>

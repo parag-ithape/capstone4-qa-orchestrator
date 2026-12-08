@@ -1,0 +1,93 @@
+[
+  {
+    "signature": "page.waitForURL: Test timeout of 30000ms exceeded|registerAccount waitForURL pathname !== /register|tests/ui/login.spec.ts|TC-EVENTHUB-010",
+    "run": "SCRUM-6/2026-11-30_12-07-21",
+    "attempt": 1,
+    "fix": "pages/flows.ts registerAccount: Promise.all([page.waitForResponse(POST /api/auth/register), register.submit()]) before waitForURL",
+    "result": "fail",
+    "note": "Reproduced in TC-EVENTHUB-009: no response from POST /api/auth/register within 15s. Waiting longer doesn't help; the API didn't answer. Reverted.",
+    "date": "2026-11-30"
+  },
+  {
+    "signature": "page.waitForURL: Test timeout of 30000ms exceeded|registerAccount waitForURL pathname !== /register|tests/ui/login.spec.ts|TC-EVENTHUB-010",
+    "run": "SCRUM-6/2026-11-30_12-07-21",
+    "attempt": 2,
+    "fix": "pages/flows.ts registerAccount: waitForRequest(POST /api/auth/register) instead of waitForResponse (diagnostic)",
+    "result": "fail",
+    "note": "3 full runs passed, failure didn't reproduce, nothing learned. Reverted. Trace of the original failure shows the POST was sent and got no response (status -1 after 10000 ms): ENVIRONMENT, not healable.",
+    "date": "2026-11-30"
+  },
+  {
+    "signature": "TimeoutError: locator.click: Timeout 15000ms exceeded|getByRole('button', { name: 'Clear all filters' })|tests/ui/events.spec.ts|TC-EVENTHUB-009",
+    "run": "SCRUM-7/2026-11-30_16-56-38",
+    "attempt": 1,
+    "fix": "none: healer MCP test runner had a stale API_BASE_URL (loaded before .env was fixed), so authApi login returned 404 and the test never reached the locator",
+    "result": "fail",
+    "date": "2026-11-30"
+  },
+  {
+    "signature": "TimeoutError: locator.click: Timeout 15000ms exceeded|getByRole('button', { name: 'Clear all filters' })|tests/ui/events.spec.ts|TC-EVENTHUB-009",
+    "run": "SCRUM-7/2026-11-30_16-56-38",
+    "attempt": 2,
+    "fix": "pages/EventsPage.ts clearFiltersButton(): name 'Clear all filters' -> 'Clear filters' (name taken from the failure snapshot error-context.md)",
+    "result": "pass",
+    "date": "2026-11-30"
+  },
+  {
+    "signature": "expect(locator).toBeVisible() failed|getByRole('navigation').getByRole('link', { name: 'Manage All Events' })|tests/ui/navigation.spec.ts|TC-EVENTHUB-008",
+    "run": "SCRUM-6/2026-11-30_21-18-44",
+    "attempt": 1,
+    "fix": "pages/NavBar.ts manageEvents(): link name 'Manage All Events' -> 'Manage Events', exact: true",
+    "result": "pass",
+    "date": "2026-11-30"
+  },
+  {
+    "signature": "expect(locator).toBeVisible() failed: strict mode violation|getByText('SOLD OUT') (EventDetailsPage.message)|tests/ui/bookings.spec.ts|TC-EVENTHUB-010",
+    "run": "SCRUM-8/2026-11-30_22-18-11",
+    "attempt": 1,
+    "fix": "healer: new EventDetailsPage.exactMessage() (getByText exact) + spec line 268 switched to it; spec edit blocked by guard heal-expect (expect line), not applied",
+    "result": "fail",
+    "date": "2026-11-30"
+  },
+  {
+    "signature": "expect(locator).toBeVisible() failed: strict mode violation|getByText('SOLD OUT') (EventDetailsPage.message)|tests/ui/bookings.spec.ts|TC-EVENTHUB-010",
+    "run": "SCRUM-8/2026-11-30_22-18-11",
+    "attempt": 2,
+    "fix": "pages/EventDetailsPage.ts message(): getByText(text) -> getByText(case-sensitive escaped RegExp), so 'SOLD OUT' no longer matches the 'Sold Out' button; unused exactMessage() removed",
+    "result": "pass",
+    "date": "2026-11-30"
+  },
+  {
+    "signature": "expect(locator).toBeVisible() failed|getByTestId('events-table-row').filter({ hasText: title }) (AdminEventsPage.row)|tests/ui/events.spec.ts|TC-EVENTHUB-004",
+    "run": "SCRUM-7/2026-12-02_20-11-05",
+    "attempt": 1,
+    "fix": "pages/AdminEventsPage.ts row(): getByTestId 'events-table-row' -> 'event-table-row' (test id from trace.zip DOM)",
+    "result": "pass",
+    "date": "2026-12-02"
+  },
+  {
+    "signature": "expect(page).toHaveURL(expected) failed|/city=Mumbai/ (data.events.nonMatchingCity)|tests/ui/events.spec.ts|TC-EVENTHUB-007",
+    "run": "SCRUM-7/2026-12-02_20-24-21",
+    "attempt": 1,
+    "fix": "config/testData.config.ts data.events.nonMatchingCity: 'Pune' -> 'Mumbai' (event is created in Pune; test case 2.3 step 2 says Mumbai)",
+    "result": "pass",
+    "date": "2026-12-02"
+  },
+  {
+    "signature": "expect(locator).toBeVisible() failed|getByRole('navigation').getByRole('link', { name: 'Manage All Events' })|tests/ui/navigation.spec.ts|TC-EVENTHUB-008",
+    "run": "SCRUM-6/2026-12-02_20-44-28",
+    "attempt": 1,
+    "fix": "pages/NavBar.ts manageEvents(): link name 'Manage All Events' -> 'Manage Events', exact: true",
+    "result": "pass",
+    "date": "2026-12-02",
+    "from_memory": "SCRUM-6/2026-11-30_21-18-44"
+  },
+  {
+    "signature": "expect(locator).toBeVisible() failed: strict mode violation|getByTestId('event-card').filter({hasText}).getByText('SOLD OUT', {exact:true}) (EventsPage.soldOutBadge)|tests/ui/bookings.spec.ts|TC-SCRUM8-013",
+    "run": "SCRUM-8/2026-12-03_21-21-31",
+    "attempt": 1,
+    "fix": "pages/EventsPage.ts soldOutBadge(): card(title).getByText('SOLD OUT', {exact:true}) -> card(title).locator('span.bg-red-600').filter({ hasText: 'SOLD OUT' }) (the card has a badge and a small label with the same text)",
+    "result": "pass",
+    "date": "2026-12-03"
+  }
+]

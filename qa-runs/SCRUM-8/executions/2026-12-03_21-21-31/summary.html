@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run summary SCRUM-8</title>
+<style>
+:root { --bg:#f6f7f9; --surface:#ffffff; --text:#191919; --muted:#666666; --line:#e3e5e8;
+  --good:#0aac23; --critical:#dc3c3d; --warning:#fbb315; --accent:#257de0; }
+@media (prefers-color-scheme: dark) { :root { --bg:#111214; --surface:#191919; --text:#efefef; --muted:#9c9c9c; --line:#2c2e31; --accent:#338ced; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:14px/1.5 system-ui, -apple-system, "Segoe UI", Arial, sans-serif; }
+main { max-width:1100px; margin:0 auto; padding:24px 16px 48px; }
+h1 { font-size:22px; margin:0 0 4px; } h2 { font-size:16px; margin:28px 0 10px; } h3 { font-size:14px; margin:0 0 8px; }
+a { color:var(--accent); } .muted { color:var(--muted); } .small { font-size:12px; } .nowrap { white-space:nowrap; }
+.meta { display:flex; flex-wrap:wrap; gap:4px 18px; color:var(--muted); margin:6px 0 0; }
+.card { background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:16px; }
+.tiles { display:grid; grid-template-columns:repeat(auto-fit, minmax(140px, 1fr)); gap:12px; margin-top:20px; }
+.tile { background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:12px 14px; border-top:3px solid var(--line); }
+.tile.good { border-top-color:var(--good); } .tile.critical { border-top-color:var(--critical); }
+.tile-label { color:var(--muted); font-size:12px; } .tile-value { font-size:26px; font-weight:650; } .tile-note { color:var(--muted); font-size:12px; }
+.grid2 { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:12px; }
+.bar-row { display:grid; grid-template-columns:150px 1fr 56px; align-items:center; gap:10px; padding:5px 0; }
+.bar-label { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; } .bar-value { text-align:right; color:var(--muted); font-variant-numeric:tabular-nums; }
+.bar-track { display:flex; gap:2px; height:14px; }
+.seg { height:100%; } .seg:last-child { border-radius:0 4px 4px 0; } .seg.good { background:var(--good); } .seg.critical { background:var(--critical); }
+.bar-row:hover .bar-track { opacity:.85; }
+.legend { display:flex; gap:16px; color:var(--muted); font-size:12px; margin-bottom:6px; }
+.legend i { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:6px; vertical-align:-1px; }
+table { width:100%; border-collapse:collapse; background:var(--surface); }
+th, td { text-align:left; vertical-align:top; padding:8px 10px; border-bottom:1px solid var(--line); }
+th { font-size:12px; color:var(--muted); font-weight:600; background:var(--surface); position:sticky; top:0; }
+.table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:10px; }
+.badge { display:inline-flex; gap:4px; align-items:center; font-weight:600; font-size:12px; }
+.badge.good span { color:var(--good); } .badge.critical span { color:var(--critical); } .badge.warning span { color:var(--warning); } .badge.muted { color:var(--muted); }
+.failure { background:var(--surface); border:1px solid var(--line); border-left:3px solid var(--critical); border-radius:10px; padding:14px 16px; margin-bottom:12px; }
+.failure dl { display:grid; grid-template-columns:110px 1fr; gap:4px 12px; margin:0 0 10px; } .failure dt { color:var(--muted); } .failure dd { margin:0; }
+.failure code { white-space:pre-wrap; word-break:break-word; font-size:12px; }
+.failure img { display:block; max-width:min(100%, 560px); max-height:360px; object-fit:contain; object-position:left top; border:1px solid var(--line); border-radius:6px; }
+.num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.tbar { display:inline-block; height:8px; background:var(--accent); border-radius:0 4px 4px 0; margin-right:8px; vertical-align:0; }
+tr.sum td { font-weight:650; }
+.auto-warn { background:#fff4d6; color:#191919; border-left:4px solid var(--warning); padding:8px 12px; margin:12px 0; border-radius:4px; }
+footer { margin-top:28px; color:var(--muted); font-size:12px; }
+@media (max-width:600px) { .bar-row { grid-template-columns:100px 1fr 48px; } .failure dl { grid-template-columns:1fr; } }
+</style></head>
+<body><main>
+<h1>Run summary: SCRUM-8</h1>
+
+<div>SCRUM-8 – EH-03: Book a ticket </div>
+<div class="meta">
+  <span>Run 2026-12-03 21:21:31</span>
+  <span>By paragithape</span>
+  <span>App https://eventhub.rahulshettyacademy.com</span>
+  <span>chromium · Playwright 1.65.1</span>
+  <span>Duration 9m 29s</span>
+  <span>Test cases from analysis 2026-12-03 21:16:38</span>
+</div>
+
+<section class="tiles" aria-label="Results">
+  <div class="tile "><div class="tile-label">Test cases</div><div class="tile-value">13</div></div>
+  <div class="tile good"><div class="tile-label"><span aria-hidden="true" style="color:var(--good)">✓</span> Passed</div><div class="tile-value">11</div></div>
+  <div class="tile critical"><div class="tile-label"><span aria-hidden="true" style="color:var(--critical)">✕</span> Failed</div><div class="tile-value">2</div></div>
+  <div class="tile "><div class="tile-label">Pass rate</div><div class="tile-value">85%</div><div class="tile-note">of 13 run</div></div>
+  <div class="tile "><div class="tile-label">Requirements covered</div><div class="tile-value">12/12</div></div>
+  <div class="tile "><div class="tile-label">Automated</div><div class="tile-value">13/13</div></div>
+  <div class="tile "><div class="tile-label">Tokens (all phases)</div><div class="tile-value">5.47M</div><div class="tile-note">63.4k output</div></div>
+</section>
+
+<div class="grid2" style="margin-top:12px">
+  <section class="card"><h2 style="margin-top:0">By module</h2>
+    <div class="legend"><span><i style="background:var(--good)"></i>Passed</span><span><i style="background:var(--critical)"></i>Failed</span></div>
+    <div class="bar-row" title="Bookings: 11 passed, 2 failed">
+    <div class="bar-label">Bookings</div>
+    <div class="bar-track"><div class="seg good" style="width:84.61538461538461%"></div><div class="seg critical" style="width:15.384615384615385%"></div></div>
+    <div class="bar-value">11 / 13</div></div></section>
+  <section class="card"><h2 style="margin-top:0">Valid / invalid scenarios</h2>
+    <div class="legend"><span><i style="background:var(--good)"></i>Passed</span><span><i style="background:var(--critical)"></i>Failed</span></div>
+    <div class="bar-row" title="Valid: 8 passed, 1 failed">
+    <div class="bar-label">Valid</div>
+    <div class="bar-track"><div class="seg good" style="width:88.88888888888889%"></div><div class="seg critical" style="width:11.11111111111111%"></div></div>
+    <div class="bar-value">8 / 9</div></div><div class="bar-row" title="Invalid: 3 passed, 1 failed">
+    <div class="bar-label">Invalid</div>
+    <div class="bar-track"><div class="seg good" style="width:33.33333333333333%"></div><div class="seg critical" style="width:11.11111111111111%"></div></div>
+    <div class="bar-value">3 / 4</div></div></section>
+</div>
+
+<h2>Failures</h2>
+
+  <article class="failure">
+    <h3><span class="badge critical"><span aria-hidden="true">✕</span> Failed</span> TC-SCRUM8-005 Summary shows price x tickets</h3>
+    <dl>
+      <dt>Where</dt><dd>tests/ui/bookings.spec.ts (Bookings · Valid)</dd>
+      <dt>Error</dt><dd><code>Error: expect(locator).toBeVisible() failed</code></dd>
+      <dt>Likely cause</dt><dd>UNKNOWN</dd>
+      <dt>Healing</dt><dd>not healed (cause not healable) (cause: UNKNOWN)</dd>
+    </dl>
+    <a href="traces/ui-bookings-Bookings-Valid-7a7ba-mmary-shows-price-x-tickets-chromium/test-failed-1.png"><img src="traces/ui-bookings-Bookings-Valid-7a7ba-mmary-shows-price-x-tickets-chromium/test-failed-1.png" alt="Screenshot when TC-SCRUM8-005 failed" loading="lazy"></a>
+  </article>
+  <article class="failure">
+    <h3><span class="badge critical"><span aria-hidden="true">✕</span> Failed</span> TC-SCRUM8-013 Event with 0 seats left shows SOLD OUT</h3>
+    <dl>
+      <dt>Where</dt><dd>tests/ui/bookings.spec.ts (Bookings · Invalid)</dd>
+      <dt>Error</dt><dd><code>Error: expect(locator).toBeVisible() failed</code></dd>
+      <dt>Likely cause</dt><dd>LOCATOR</dd>
+      <dt>Healing</dt><dd>healed (3/3 passes with --repeat-each=3) (cause: LOCATOR)</dd>
+    </dl>
+    <a href="traces/ui-bookings-Bookings-Inval-25a4d-0-seats-left-shows-SOLD-OUT-chromium/test-failed-1.png"><img src="traces/ui-bookings-Bookings-Inval-25a4d-0-seats-left-shows-SOLD-OUT-chromium/test-failed-1.png" alt="Screenshot when TC-SCRUM8-013 failed" loading="lazy"></a>
+  </article>
+
+<h2>Traceability: requirement → test case → result</h2>
+<div class="table-wrap"><table>
+  <thead><tr><th>Requirement</th><th>What it says</th><th>Test case</th><th>Title</th><th>Automated in</th><th>Result</th></tr></thead>
+  <tbody><tr><td rowspan="1" class="nowrap">REQ-SCRUM8-01</td><td rowspan="1">&quot;Book Now&quot; on an event card opens that event's page (/events/{id})</td>
+    <td class="nowrap">TC-SCRUM8-001</td><td>Book Now opens the event page</td>
+    <td>Bookings · Valid<br><span class="muted small">tests/ui/bookings.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">5.9s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-SCRUM8-02</td><td rowspan="1">The ticket quantity - / + stepper starts at 1</td>
+    <td class="nowrap">TC-SCRUM8-002</td><td>Quantity stepper starts at 1</td>
+    <td>Bookings · Valid<br><span class="muted small">tests/ui/bookings.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">4.7s</span></td></tr><tr><td rowspan="2" class="nowrap">REQ-SCRUM8-03</td><td rowspan="2">The stepper stops at &quot;(max N)&quot;, where N is the lower of 10 and the seats left</td>
+    <td class="nowrap">TC-SCRUM8-003</td><td>Stepper stops at max (lower of 10 and seats left)</td>
+    <td>Bookings · Valid<br><span class="muted small">tests/ui/bookings.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">5.4s</span></td></tr><tr>
+    <td class="nowrap">TC-SCRUM8-004</td><td>Stepper stops at seats left when below 10</td>
+    <td>Bookings · Valid<br><span class="muted small">tests/ui/bookings.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">6.4s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-SCRUM8-04</td><td rowspan="1">The booking summary shows &quot;$price x N tickets&quot;</td>
+    <td class="nowrap">TC-SCRUM8-005</td><td>Summary shows price x tickets</td>
+    <td>Bookings · Valid<br><span class="muted small">tests/ui/bookings.spec.ts</span></td>
+    <td class="nowrap"><span class="badge critical"><span aria-hidden="true">✕</span> Failed</span><br><span class="muted small">16.2s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-SCRUM8-05</td><td rowspan="1">The summary Total equals price x quantity</td>
+    <td class="nowrap">TC-SCRUM8-006</td><td>Summary total equals price x quantity</td>
+    <td>Bookings · Valid<br><span class="muted small">tests/ui/bookings.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">6.2s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-SCRUM8-06</td><td rowspan="1">Submitting with an invalid name shows &quot;Name must be at least 2 chars&quot;</td>
+    <td class="nowrap">TC-SCRUM8-007</td><td>Invalid name shows error</td>
+    <td>Bookings · Invalid<br><span class="muted small">tests/ui/bookings.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">6.1s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-SCRUM8-07</td><td rowspan="1">Submitting with an invalid email shows &quot;Enter a valid email&quot;</td>
+    <td class="nowrap">TC-SCRUM8-008</td><td>Invalid email shows error</td>
+    <td>Bookings · Invalid<br><span class="muted small">tests/ui/bookings.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">9.0s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-SCRUM8-08</td><td rowspan="1">Submitting with an invalid phone shows &quot;Enter a valid 10-digit phone&quot;</td>
+    <td class="nowrap">TC-SCRUM8-009</td><td>Invalid phone shows error</td>
+    <td>Bookings · Invalid<br><span class="muted small">tests/ui/bookings.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">5.0s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-SCRUM8-09</td><td rowspan="1">A valid booking shows &quot;Booking Confirmed!&quot; with a Booking Ref, the customer, the ticket count and the total</td>
+    <td class="nowrap">TC-SCRUM8-010</td><td>Valid booking shows confirmation</td>
+    <td>Bookings · Valid<br><span class="muted small">tests/ui/bookings.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">5.8s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-SCRUM8-10</td><td rowspan="1">&quot;View My Bookings&quot; shows a booking card with the same Booking Ref and total</td>
+    <td class="nowrap">TC-SCRUM8-011</td><td>View My Bookings shows matching booking card</td>
+    <td>Bookings · Valid<br><span class="muted small">tests/ui/bookings.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">7.3s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-SCRUM8-11</td><td rowspan="1">Back on the event page, the available seats dropped by the quantity booked</td>
+    <td class="nowrap">TC-SCRUM8-012</td><td>Available seats drop by quantity booked</td>
+    <td>Bookings · Valid<br><span class="muted small">tests/ui/bookings.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">5.5s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-SCRUM8-12</td><td rowspan="1">An event with 0 seats left shows &quot;SOLD OUT&quot; and cannot be booked</td>
+    <td class="nowrap">TC-SCRUM8-013</td><td>Event with 0 seats left shows SOLD OUT</td>
+    <td>Bookings · Invalid<br><span class="muted small">tests/ui/bookings.spec.ts</span></td>
+    <td class="nowrap"><span class="badge critical"><span aria-hidden="true">✕</span> Failed</span><br><span class="muted small">5.7s</span></td></tr></tbody>
+</table></div>
+
+<h2>Token usage (Claude)</h2>
+
+  <div class="table-wrap"><table>
+    <thead><tr><th>Phase</th><th class="num">Claude calls</th><th class="num">New input</th><th class="num">Cache read</th><th class="num">Output</th><th class="num">Total</th><th class="num">Cost</th><th>Output by model</th></tr></thead>
+    <tbody><tr><td>1 Requirements</td><td class="num">6</td><td class="num">8.2k</td>
+      <td class="num">332.5k</td><td class="num"><span class="tbar" style="width:6.561115668580804px" title="3,999 output tokens"></span>4.0k</td>
+      <td class="num">344.7k</td><td class="num"><span title="input $0.000 · cache write $0.065 · cache read $0.066 · output $0.080">$0.212</span></td><td class="small muted">opus-5-5: 4.0k</td></tr><tr><td>2 Test cases</td><td class="num">10</td><td class="num">37.5k</td>
+      <td class="num">375.6k</td><td class="num"><span class="tbar" style="width:27.44380639868745px" title="16,727 output tokens"></span>16.7k</td>
+      <td class="num">429.8k</td><td class="num"><span title="input $0.000 · cache write $0.168 · cache read $0.065 · output $0.229">$0.463</span></td><td class="small muted">sonnet-5-5 (agent): 10.5k<br>opus-5-5: 6.2k</td></tr><tr><td>3 Automate + run</td><td class="num">56</td><td class="num">102.7k</td>
+      <td class="num">3.50M</td><td class="num"><span class="tbar" style="width:60px" title="36,570 output tokens"></span>36.6k</td>
+      <td class="num">3.64M</td><td class="num"><span title="input $0.000 · cache write $0.531 · cache read $0.595 · output $0.569">$1.70</span></td><td class="small muted">sonnet-5-5 (agent): 16.2k<br>opus-5-5: 20.4k</td></tr><tr><td>4 Heal</td><td class="num">10</td><td class="num">28.2k</td>
+      <td class="num">1.02M</td><td class="num"><span class="tbar" style="width:10.082034454470879px" title="6,145 output tokens"></span>6.1k</td>
+      <td class="num">1.05M</td><td class="num"><span title="input $0.000 · cache write $0.112 · cache read $0.201 · output $0.107">$0.421</span></td><td class="small muted">sonnet-5-5 (agent): 1.6k<br>opus-5-5: 4.6k</td></tr>
+      <tr class="sum"><td>All phases</td><td class="num">82</td><td class="num">176.5k</td><td class="num">5.23M</td><td class="num">63.4k</td><td class="num">5.47M</td><td class="num">$2.79</td><td></td></tr>
+    </tbody></table></div>
+  <p class="small muted">Counted from Claude Code's local logs: every Claude call (main conversation and Playwright agents) between each phase's start and end.
+  New input = fresh input + cache writes. Cache reads are re-read conversation context and are billed far below normal input.
+  Cost = tokens × Anthropic API list price (qa.config.json "pricesUsdPerMTok"); hover a cost for its split. On a Claude subscription this is the API-equivalent cost, not the bill.</p>
+
+<h2>Trend (all test runs of SCRUM-8)</h2>
+<section class="card">
+  <div class="legend"><span><i style="background:var(--good)"></i>Passed</span><span><i style="background:var(--critical)"></i>Failed</span></div>
+  <div class="bar-row" title="2026-12-03 21:21:31: 0 passed, 0 failed">
+    <div class="bar-label">2026-12-03 21:21:31</div>
+    <div class="bar-track"></div>
+    <div class="bar-value">0 / 0</div></div><div class="bar-row" title="2026-12-03 21:21:31: 11 passed, 2 failed">
+    <div class="bar-label">2026-12-03 21:21:31</div>
+    <div class="bar-track"><div class="seg good" style="width:84.61538461538461%"></div><div class="seg critical" style="width:15.384615384615385%"></div></div>
+    <div class="bar-value">11 / 13</div></div>
+</section>
+
+<footer><a href="report/index.html">Full Playwright report</a> · <a href="03-run-results.md">03 Run results</a> · <a href="04-heal-report.md">04 Heal report</a> · <a href="junit.xml">JUnit XML</a> · <a href="results.json">results.json</a><br>Generated 2026-12-03 21:41 by tools/run-summary.mjs from qa-runs/SCRUM-8/executions/2026-12-03_21-21-31.</footer>
+</main></body></html>

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run summary SCRUM-7</title>
+<style>
+:root { --bg:#f6f7f9; --surface:#ffffff; --text:#191919; --muted:#666666; --line:#e3e5e8;
+  --good:#0aac23; --critical:#dc3c3d; --warning:#fbb315; --accent:#257de0; }
+@media (prefers-color-scheme: dark) { :root { --bg:#111214; --surface:#191919; --text:#efefef; --muted:#9c9c9c; --line:#2c2e31; --accent:#338ced; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:14px/1.5 system-ui, -apple-system, "Segoe UI", Arial, sans-serif; }
+main { max-width:1100px; margin:0 auto; padding:24px 16px 48px; }
+h1 { font-size:22px; margin:0 0 4px; } h2 { font-size:16px; margin:28px 0 10px; } h3 { font-size:14px; margin:0 0 8px; }
+a { color:var(--accent); } .muted { color:var(--muted); } .small { font-size:12px; } .nowrap { white-space:nowrap; }
+.meta { display:flex; flex-wrap:wrap; gap:4px 18px; color:var(--muted); margin:6px 0 0; }
+.card { background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:16px; }
+.tiles { display:grid; grid-template-columns:repeat(auto-fit, minmax(140px, 1fr)); gap:12px; margin-top:20px; }
+.tile { background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:12px 14px; border-top:3px solid var(--line); }
+.tile.good { border-top-color:var(--good); } .tile.critical { border-top-color:var(--critical); }
+.tile-label { color:var(--muted); font-size:12px; } .tile-value { font-size:26px; font-weight:650; } .tile-note { color:var(--muted); font-size:12px; }
+.grid2 { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:12px; }
+.bar-row { display:grid; grid-template-columns:150px 1fr 56px; align-items:center; gap:10px; padding:5px 0; }
+.bar-label { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; } .bar-value { text-align:right; color:var(--muted); font-variant-numeric:tabular-nums; }
+.bar-track { display:flex; gap:2px; height:14px; }
+.seg { height:100%; } .seg:last-child { border-radius:0 4px 4px 0; } .seg.good { background:var(--good); } .seg.critical { background:var(--critical); }
+.bar-row:hover .bar-track { opacity:.85; }
+.legend { display:flex; gap:16px; color:var(--muted); font-size:12px; margin-bottom:6px; }
+.legend i { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:6px; vertical-align:-1px; }
+table { width:100%; border-collapse:collapse; background:var(--surface); }
+th, td { text-align:left; vertical-align:top; padding:8px 10px; border-bottom:1px solid var(--line); }
+th { font-size:12px; color:var(--muted); font-weight:600; background:var(--surface); position:sticky; top:0; }
+.table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:10px; }
+.badge { display:inline-flex; gap:4px; align-items:center; font-weight:600; font-size:12px; }
+.badge.good span { color:var(--good); } .badge.critical span { color:var(--critical); } .badge.warning span { color:var(--warning); } .badge.muted { color:var(--muted); }
+.failure { background:var(--surface); border:1px solid var(--line); border-left:3px solid var(--critical); border-radius:10px; padding:14px 16px; margin-bottom:12px; }
+.failure dl { display:grid; grid-template-columns:110px 1fr; gap:4px 12px; margin:0 0 10px; } .failure dt { color:var(--muted); } .failure dd { margin:0; }
+.failure code { white-space:pre-wrap; word-break:break-word; font-size:12px; }
+.failure img { display:block; max-width:min(100%, 560px); max-height:360px; object-fit:contain; object-position:left top; border:1px solid var(--line); border-radius:6px; }
+.num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.tbar { display:inline-block; height:8px; background:var(--accent); border-radius:0 4px 4px 0; margin-right:8px; vertical-align:0; }
+tr.sum td { font-weight:650; }
+footer { margin-top:28px; color:var(--muted); font-size:12px; }
+@media (max-width:600px) { .bar-row { grid-template-columns:100px 1fr 48px; } .failure dl { grid-template-columns:1fr; } }
+</style></head>
+<body><main>
+<h1>Run summary: SCRUM-7</h1>
+<div>SCRUM-7 (EH-02 Create an event and find it) </div>
+<div class="meta">
+  <span>Run 2026-11-30 16:56:38</span>
+  <span>By paragithape</span>
+  <span>App https://eventhub.rahulshettyacademy.com</span>
+  <span>chromium · Playwright 1.65.1</span>
+  <span>Duration 3m 57s</span>
+  <span>Test cases from analysis 2026-11-30 13:52:07</span>
+</div>
+
+<section class="tiles" aria-label="Results">
+  <div class="tile "><div class="tile-label">Test cases</div><div class="tile-value">11</div></div>
+  <div class="tile good"><div class="tile-label"><span aria-hidden="true" style="color:var(--good)">✓</span> Passed</div><div class="tile-value">10</div></div>
+  <div class="tile critical"><div class="tile-label"><span aria-hidden="true" style="color:var(--critical)">✕</span> Failed</div><div class="tile-value">1</div></div>
+  <div class="tile "><div class="tile-label">Pass rate</div><div class="tile-value">91%</div><div class="tile-note">of 11 run</div></div>
+  <div class="tile "><div class="tile-label">Requirements covered</div><div class="tile-value">12/12</div></div>
+  <div class="tile "><div class="tile-label">Automated</div><div class="tile-value">11/11</div></div>
+  <div class="tile "><div class="tile-label">Tokens (all phases)</div><div class="tile-value">4.69M</div><div class="tile-note">35.6k output</div></div>
+</section>
+
+<div class="grid2" style="margin-top:12px">
+  <section class="card"><h2 style="margin-top:0">By module</h2>
+    <div class="legend"><span><i style="background:var(--good)"></i>Passed</span><span><i style="background:var(--critical)"></i>Failed</span></div>
+    <div class="bar-row" title="Events: 9 passed, 1 failed">
+    <div class="bar-label">Events</div>
+    <div class="bar-track"><div class="seg good" style="width:90%"></div><div class="seg critical" style="width:10%"></div></div>
+    <div class="bar-value">9 / 10</div></div><div class="bar-row" title="Events API: 1 passed, 0 failed">
+    <div class="bar-label">Events API</div>
+    <div class="bar-track"><div class="seg good" style="width:10%"></div></div>
+    <div class="bar-value">1 / 1</div></div></section>
+  <section class="card"><h2 style="margin-top:0">Valid / invalid scenarios</h2>
+    <div class="legend"><span><i style="background:var(--good)"></i>Passed</span><span><i style="background:var(--critical)"></i>Failed</span></div>
+    <div class="bar-row" title="Valid: 7 passed, 1 failed">
+    <div class="bar-label">Valid</div>
+    <div class="bar-track"><div class="seg good" style="width:87.5%"></div><div class="seg critical" style="width:12.5%"></div></div>
+    <div class="bar-value">7 / 8</div></div><div class="bar-row" title="Invalid: 3 passed, 0 failed">
+    <div class="bar-label">Invalid</div>
+    <div class="bar-track"><div class="seg good" style="width:37.5%"></div></div>
+    <div class="bar-value">3 / 3</div></div></section>
+</div>
+
+<h2>Failures</h2>
+
+  <article class="failure">
+    <h3><span class="badge critical"><span aria-hidden="true">✕</span> Failed</span> TC-EVENTHUB-009 &quot;Clear filters&quot; brings back the full list</h3>
+    <dl>
+      <dt>Where</dt><dd>tests/ui/events.spec.ts (Events · Valid)</dd>
+      <dt>Error</dt><dd><code>TimeoutError: locator.click: Timeout 15000ms exceeded.</code></dd>
+      <dt>Likely cause</dt><dd>LOCATOR</dd>
+      <dt>Healing</dt><dd>Healed (3/3 passes) (cause: LOCATOR)</dd>
+    </dl>
+    <a href="traces/ui-events-Events-Valid-sce-4f529-s-brings-back-the-full-list-chromium/test-failed-1.png"><img src="traces/ui-events-Events-Valid-sce-4f529-s-brings-back-the-full-list-chromium/test-failed-1.png" alt="Screenshot when TC-EVENTHUB-009 failed" loading="lazy"></a>
+  </article>
+
+<h2>Traceability: requirement → test case → result</h2>
+<div class="table-wrap"><table>
+  <thead><tr><th>Requirement</th><th>What it says</th><th>Test case</th><th>Title</th><th>Automated in</th><th>Result</th></tr></thead>
+  <tbody><tr><td rowspan="1" class="nowrap">REQ-EVENTHUB-01</td><td rowspan="1">Admin &gt; Manage Events (/admin/events) shows the &quot;+ New Event&quot; form with Title, Description, Category, City, Venue, Event Date &amp; Time, Price ($), Total Seats and Image URL (optional)</td>
+    <td class="nowrap">TC-EVENTHUB-001</td><td>New Event form shows all fields</td>
+    <td>Events · Valid<br><span class="muted small">tests/ui/events.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">5.8s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-EVENTHUB-02</td><td rowspan="1">Submitting the empty form shows &quot;Title is required&quot;, &quot;Venue is required&quot;, &quot;City is required&quot; and &quot;Event date is required&quot;</td>
+    <td class="nowrap">TC-EVENTHUB-002</td><td>Empty form shows the required-field messages</td>
+    <td>Events · Invalid<br><span class="muted small">tests/ui/events.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">5.6s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-EVENTHUB-03</td><td rowspan="1">A past Event Date &amp; Time shows &quot;Must be a future date&quot;</td>
+    <td class="nowrap">TC-EVENTHUB-003</td><td>Past date shows &quot;Must be a future date&quot;</td>
+    <td>Events · Invalid<br><span class="muted small">tests/ui/events.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">5.8s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-EVENTHUB-04</td><td rowspan="1">A valid event (unique title, category Workshop, city Pune, future date, 20 seats) shows &quot;Event created!&quot;</td>
+    <td class="nowrap">TC-EVENTHUB-004</td><td>Valid event is created and listed with seats 20/20</td>
+    <td>Events · Valid<br><span class="muted small">tests/ui/events.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">7.6s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-EVENTHUB-05</td><td rowspan="1">The created event appears in the All Events table with seats 20/20</td>
+    <td class="nowrap">TC-EVENTHUB-004</td><td>Valid event is created and listed with seats 20/20</td>
+    <td>Events · Valid<br><span class="muted small">tests/ui/events.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">7.6s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-EVENTHUB-06</td><td rowspan="1">On Events (/events), typing part of the event title into &quot;Search events, venues…&quot; shows only that event; results update about 300 ms after typing stops</td>
+    <td class="nowrap">TC-EVENTHUB-005</td><td>Search by part of the title shows only that event</td>
+    <td>Events · Valid<br><span class="muted small">tests/ui/events.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">10.6s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-EVENTHUB-07</td><td rowspan="1">With the search, Category Workshop plus City Pune still shows the event</td>
+    <td class="nowrap">TC-EVENTHUB-006</td><td>Search plus Category Workshop and City Pune still shows the event</td>
+    <td>Events · Valid<br><span class="muted small">tests/ui/events.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">9.8s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-EVENTHUB-08</td><td rowspan="1">A filter combination that doesn't match shows &quot;No events found&quot;</td>
+    <td class="nowrap">TC-EVENTHUB-007</td><td>Non-matching filters show &quot;No events found&quot;</td>
+    <td>Events · Invalid<br><span class="muted small">tests/ui/events.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">9.6s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-EVENTHUB-09</td><td rowspan="1">The filters are kept in the URL (search, category, city), so a reload shows the same results</td>
+    <td class="nowrap">TC-EVENTHUB-008</td><td>Filters are kept in the URL and survive a reload</td>
+    <td>Events · Valid<br><span class="muted small">tests/ui/events.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">10.5s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-EVENTHUB-10</td><td rowspan="1">&quot;Clear filters&quot; brings back the full list</td>
+    <td class="nowrap">TC-EVENTHUB-009</td><td>&quot;Clear filters&quot; brings back the full list</td>
+    <td>Events · Valid<br><span class="muted small">tests/ui/events.spec.ts</span></td>
+    <td class="nowrap"><span class="badge critical"><span aria-hidden="true">✕</span> Failed</span><br><span class="muted small">24.6s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-EVENTHUB-11</td><td rowspan="1">Opening the event (/events/{id}) shows the same title, venue, city and date, &quot;Price per ticket&quot; and &quot;20 / 20 seats&quot;</td>
+    <td class="nowrap">TC-EVENTHUB-010</td><td>Event details match the created event</td>
+    <td>Events · Valid<br><span class="muted small">tests/ui/events.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">10.0s</span></td></tr><tr><td rowspan="1" class="nowrap">REQ-EVENTHUB-12</td><td rowspan="1">Cleanup: the created event is deleted through the API (DELETE /events/{id} returns 200)</td>
+    <td class="nowrap">TC-EVENTHUB-011</td><td>Cleanup deletes the created event through the API</td>
+    <td>Events API · Valid<br><span class="muted small">tests/api/events.spec.ts</span></td>
+    <td class="nowrap"><span class="badge good"><span aria-hidden="true">✓</span> Passed</span><br><span class="muted small">3.3s</span></td></tr></tbody>
+</table></div>
+
+<h2>Token usage (Claude)</h2>
+
+  <div class="table-wrap"><table>
+    <thead><tr><th>Phase</th><th class="num">Claude calls</th><th class="num">New input</th><th class="num">Cache read</th><th class="num">Output</th><th class="num">Total</th><th class="num">Cost</th><th>Output by model</th></tr></thead>
+    <tbody><tr><td>1 Requirements</td><td class="num">29</td><td class="num">33.9k</td>
+      <td class="num">2.01M</td><td class="num"><span class="tbar" style="width:49.620682347955075px" title="11,708 output tokens"></span>11.7k</td>
+      <td class="num">2.05M</td><td class="num"><span title="input $0.000 · cache write $0.270 · cache read $0.401 · output $0.234">$0.906</span></td><td class="small muted">opus-5-5: 11.7k</td></tr><tr><td>2 Test cases</td><td class="num">11</td><td class="num">33.2k</td>
+      <td class="num">573.7k</td><td class="num"><span class="tbar" style="width:60px" title="14,157 output tokens"></span>14.2k</td>
+      <td class="num">621.0k</td><td class="num"><span title="input $0.000 · cache write $0.133 · cache read $0.104 · output $0.201">$0.439</span></td><td class="small muted">sonnet-5-5 (agent): 8.2k<br>opus-5-5: 5.9k</td></tr><tr><td>3 Automate + run</td><td class="num">2</td><td class="num">5.5k</td>
+      <td class="num">315.4k</td><td class="num"><span class="tbar" style="width:10.80737444373808px" title="2,550 output tokens"></span>2.5k</td>
+      <td class="num">323.5k</td><td class="num"><span title="input $0.000 · cache write $0.044 · cache read $0.063 · output $0.051">$0.158</span></td><td class="small muted">opus-5-5: 2.5k</td></tr><tr><td>4 Heal</td><td class="num">16</td><td class="num">35.7k</td>
+      <td class="num">1.65M</td><td class="num"><span class="tbar" style="width:30.57851239669422px" title="7,215 output tokens"></span>7.2k</td>
+      <td class="num">1.69M</td><td class="num"><span title="input $0.000 · cache write $0.135 · cache read $0.318 · output $0.118">$0.571</span></td><td class="small muted">sonnet-5-5 (agent): 2.7k<br>opus-5-5: 4.5k</td></tr>
+      <tr class="sum"><td>All phases</td><td class="num">58</td><td class="num">108.2k</td><td class="num">4.55M</td><td class="num">35.6k</td><td class="num">4.69M</td><td class="num">$2.07</td><td></td></tr>
+    </tbody></table></div>
+  <p class="small muted">Counted from Claude Code's local logs: every Claude call (main conversation and Playwright agents) between each phase's start and end.
+  New input = fresh input + cache writes. Cache reads are re-read conversation context and are billed far below normal input.
+  Cost = tokens × Anthropic API list price (qa.config.json "pricesUsdPerMTok"); hover a cost for its split. On a Claude subscription this is the API-equivalent cost, not the bill.</p>
+
+<h2>Trend (all test runs of SCRUM-7)</h2>
+<section class="card">
+  <div class="legend"><span><i style="background:var(--good)"></i>Passed</span><span><i style="background:var(--critical)"></i>Failed</span></div>
+  <div class="bar-row" title="2026-11-30 14:03:27: 11 passed, 0 failed">
+    <div class="bar-label">2026-11-30 14:03:27</div>
+    <div class="bar-track"><div class="seg good" style="width:100%"></div></div>
+    <div class="bar-value">11 / 11</div></div><div class="bar-row" title="2026-11-30 16:56:38: 10 passed, 1 failed">
+    <div class="bar-label">2026-11-30 16:56:38</div>
+    <div class="bar-track"><div class="seg good" style="width:90.9090909090909%"></div><div class="seg critical" style="width:9.090909090909092%"></div></div>
+    <div class="bar-value">10 / 11</div></div><div class="bar-row" title="2026-11-30 17:10:50: 10 passed, 1 failed">
+    <div class="bar-label">2026-11-30 17:10:50</div>
+    <div class="bar-track"><div class="seg good" style="width:90.9090909090909%"></div><div class="seg critical" style="width:9.090909090909092%"></div></div>
+    <div class="bar-value">10 / 11</div></div><div class="bar-row" title="2026-11-30 17:12:47: 11 passed, 0 failed">
+    <div class="bar-label">2026-11-30 17:12:47</div>
+    <div class="bar-track"><div class="seg good" style="width:100%"></div></div>
+    <div class="bar-value">11 / 11</div></div><div class="bar-row" title="2026-11-30 21:14:53: 11 passed, 0 failed">
+    <div class="bar-label">2026-11-30 21:14:53</div>
+    <div class="bar-track"><div class="seg good" style="width:100%"></div></div>
+    <div class="bar-value">11 / 11</div></div>
+</section>
+
+<footer><a href="report/index.html">Full Playwright report</a> · <a href="03-run-results.md">03 Run results</a> · <a href="04-heal-report.md">04 Heal report</a> · <a href="junit.xml">JUnit XML</a> · <a href="results.json">results.json</a><br>Generated 2026-12-03 14:40 by tools/run-summary.mjs from qa-runs/SCRUM-7/executions/2026-11-30_16-56-38.</footer>
+</main></body></html>

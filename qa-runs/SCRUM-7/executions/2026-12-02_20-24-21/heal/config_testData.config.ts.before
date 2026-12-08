@@ -1,0 +1,52 @@
+// Test input data (config/testData.config.ts), in one place. Values come from qa-runs/<KEY>/analysis/<latest>/02-test-cases.md.
+// Never put the .env test account here; use the `user` fixture.
+
+/** A new email for each call, for tests that register an account (format from SCRUM-6 preconditions). */
+export function uniqueEmail(): string {
+  return `qa+${Date.now()}${Math.floor(Math.random() * 1000)}@test.com`;
+}
+
+/** A unique event title per call (SCRUM-7: unique titles so search never matches leftovers). */
+export function uniqueEventTitle(prefix = 'QA EH02'): { title: string; stamp: string } {
+  const stamp = `${Date.now()}${Math.floor(Math.random() * 1000)}`;
+  return { title: `${prefix} ${stamp}`, stamp };
+}
+
+/** A date one year ahead at 10:00, as a datetime-local value (`YYYY-MM-DDTHH:mm`) and as a Date. */
+export function futureEventDate(): { input: string; date: Date } {
+  const date = new Date();
+  date.setFullYear(date.getFullYear() + 1);
+  const pad = (n: number) => String(n).padStart(2, '0');
+  const input = `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}T10:00`;
+  return { input, date: new Date(`${input}:00`) };
+}
+
+export const data = {
+  events: {
+    // SCRUM-7 TC-EVENTHUB-003..010: Workshop, Pune, 20 seats
+    default: { category: 'Workshop', city: 'Pune', venue: 'QA Hall', price: 100, totalSeats: 20 },
+    pastDate: '2020-01-15T10:00', // TC-EVENTHUB-003
+    nonMatchingCity: 'Pune', // TC-EVENTHUB-007
+  },
+  booking: {
+    // SCRUM-8 preconditions: custom events created through the API with a known price
+    titlePrefix: 'QA EH03',
+    price: 100,
+    totalSeats: 20, // TC-EVENTHUB-001..003, 005..009
+    fewSeats: 5, // TC-EVENTHUB-004
+    soldOutSeats: 1, // TC-EVENTHUB-010 (that seat is booked through the API)
+    summaryQuantity: 3, // TC-EVENTHUB-005
+    bookQuantity: 2, // TC-EVENTHUB-007..009
+    customer: { name: 'Qa Tester', phone: '9876543210' }, // TC-EVENTHUB-007..009 (email from uniqueEmail())
+    badDetails: { name: 'A', email: 'bad', phone: '123' }, // TC-EVENTHUB-006
+  },
+  register: {
+    validPassword: 'Test@12345', // SCRUM-6 test data
+    weakPassword: 'abc', // TC-EVENTHUB-003
+    otherPassword: 'Test@99999', // TC-EVENTHUB-004
+  },
+  login: {
+    wrongPassword: 'Wrong@12345', // TC-EVENTHUB-010
+    badEmail: 'not-an-email', // TC-EVENTHUB-011
+  },
+} as const;

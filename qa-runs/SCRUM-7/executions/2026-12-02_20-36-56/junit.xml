@@ -1,0 +1,76 @@
+<testsuites id="" name="" tests="11" failures="1" skipped="0" errors="0" time="65.831924">
+<testsuite name="api/events.spec.ts" timestamp="2026-12-02T15:06:57.596Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.793" errors="0">
+<testcase name="Events API › Valid scenarios › TC-EVENTHUB-011 Cleanup deletes the created event through the API" classname="api/events.spec.ts" time="1.793">
+</testcase>
+</testsuite>
+<testsuite name="ui/events.spec.ts" timestamp="2026-12-02T15:06:57.596Z" hostname="chromium" tests="10" failures="1" skipped="0" time="60.085" errors="0">
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-001 New Event form shows all fields" classname="ui/events.spec.ts" time="2.903">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-004 Valid event is created and listed with seats 20/20" classname="ui/events.spec.ts" time="4.75">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-005 Search by part of the title shows only that event" classname="ui/events.spec.ts" time="5.704">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-006 Search plus Category Workshop and City Pune still shows the event" classname="ui/events.spec.ts" time="5.602">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-008 Filters are kept in the URL and survive a reload" classname="ui/events.spec.ts" time="7.662">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-009 &quot;Clear filters&quot; brings back the full list" classname="ui/events.spec.ts" time="5.087">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-010 Event details match the created event" classname="ui/events.spec.ts" time="5.647">
+</testcase>
+<testcase name="Events › Invalid scenarios › TC-EVENTHUB-002 Empty form shows the required-field messages" classname="ui/events.spec.ts" time="3.178">
+</testcase>
+<testcase name="Events › Invalid scenarios › TC-EVENTHUB-003 Past date shows &quot;Must be a future date&quot;" classname="ui/events.spec.ts" time="3.612">
+</testcase>
+<testcase name="Events › Invalid scenarios › TC-EVENTHUB-007 Non-matching filters show &quot;No events found&quot;" classname="ui/events.spec.ts" time="15.94">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|ui-events-Events-Invalid-s-7f284-lters-show-No-events-found--chromium/test-failed-1.png]]
+
+[[ATTACHMENT|ui-events-Events-Invalid-s-7f284-lters-show-No-events-found--chromium/error-context.md]]
+
+[[ATTACHMENT|ui-events-Events-Invalid-s-7f284-lters-show-No-events-found--chromium/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [chromium] › ui/events.spec.ts:279:5 › Events › Invalid scenarios › TC-EVENTHUB-007 Non-matching filters show "No events found" @ui @smoke @SCRUM-7 @exclusive 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'No matching events found' })
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'No matching events found' }) with timeout 10000ms
+      - waiting for getByRole('heading', { name: 'No matching events found' })
+
+
+      294 |
+      295 |       // Expected: "No events found" is shown.
+    > 296 |       await expect(events.noEventsFound(messages.pageText.events.noEventsFound)).toBeVisible();
+          |                                                                                  ^
+      297 |     });
+      298 |   });
+      299 | });
+        at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:296:82
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/ui-events-Events-Invalid-s-7f284-lters-show-No-events-found--chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/ui-events-Events-Invalid-s-7f284-lters-show-No-events-found--chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/ui-events-Events-Invalid-s-7f284-lters-show-No-events-found--chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/ui-events-Events-Invalid-s-7f284-lters-show-No-events-found--chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>

@@ -1,0 +1,943 @@
+{
+  "config": {
+    "argv": [
+      "/home/paragithape/.nvm/versions/node/v24.12.0/bin/node",
+      "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/node_modules/.bin/playwright",
+      "test",
+      "--grep",
+      "@SCRUM-8\\b",
+      "--retries=0"
+    ],
+    "configFile": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/playwright.config.ts",
+    "rootDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "snapshotDir": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://eventhub.rahulshettyacademy.com",
+          "headless": true,
+          "actionTimeout": 15000,
+          "navigationTimeout": 30000,
+          "screenshot": "only-on-failure",
+          "video": "retain-on-failure",
+          "trace": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "playwright-report"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "test-results/junit.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "ui/bookings.spec.ts",
+      "file": "ui/bookings.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Bookings",
+          "file": "ui/bookings.spec.ts",
+          "line": 48,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Valid scenarios",
+              "file": "ui/bookings.spec.ts",
+              "line": 49,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-SCRUM8-001 Book Now opens the event page",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-8",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 5939,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /events and find the event-card of the created event.",
+                              "duration": 3418
+                            },
+                            {
+                              "title": "2. Click its book-now-btn.",
+                              "duration": 74
+                            }
+                          ],
+                          "startTime": "2026-12-03T15:59:20.567Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-c091f4daea629986d04e",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 53,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM8-002 Quantity stepper starts at 1",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-8",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 4653,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open the created event page (/events/{id}).",
+                              "duration": 2736
+                            },
+                            {
+                              "title": "2. Read the ticket quantity next to the - / + stepper.",
+                              "duration": 16
+                            }
+                          ],
+                          "startTime": "2026-12-03T15:59:30.586Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-901a2a33746022aa85fa",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 73,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM8-003 Stepper stops at max (lower of 10 and seats left)",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-8",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 5419,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open the created event page (20 seats).",
+                              "duration": 2709
+                            },
+                            {
+                              "title": "2. Click + repeatedly (more than 10 times).",
+                              "duration": 724
+                            },
+                            {
+                              "title": "3. Read the quantity and the \"(max N)\" label.",
+                              "duration": 41
+                            }
+                          ],
+                          "startTime": "2026-12-03T15:59:35.262Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-d4a866f4fce5a883d517",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 88,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM8-004 Stepper stops at seats left when below 10",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-8",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 6434,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Through the API, book seats on the event so that fewer than 10 are left (one booking of 10 and one of 5, leaving 5).",
+                              "duration": 206
+                            },
+                            {
+                              "title": "2. Open the event page.",
+                              "duration": 3967
+                            },
+                            {
+                              "title": "3. Click + repeatedly.",
+                              "duration": 376
+                            },
+                            {
+                              "title": "4. Read the quantity and the \"(max N)\" label.",
+                              "duration": 37
+                            }
+                          ],
+                          "startTime": "2026-12-03T15:59:40.698Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-aa7094a454825d6f727c",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 110,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM8-005 Summary shows price x tickets",
+                  "ok": false,
+                  "tags": [
+                    "ui",
+                    "SCRUM-8",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 16198,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('$100 x 3 tickets', { exact: true })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('$100 x 3 tickets', { exact: true }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByText('$100 x 3 tickets', { exact: true })\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('$100 x 3 tickets', { exact: true })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('$100 x 3 tickets', { exact: true }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByText('$100 x 3 tickets', { exact: true })\u001b[22m\n\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:151:122\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:149:7",
+                            "location": {
+                              "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts",
+                              "column": 122,
+                              "line": 151
+                            },
+                            "snippet": " \u001b[90m 149 |\u001b[39m       \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'3. Read the booking summary.'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 150 |\u001b[39m         \u001b[90m// Expected: the booking summary shows \"$price x N tickets\" (known price, N = 3).\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 151 |\u001b[39m         \u001b[36mawait\u001b[39m expect(details\u001b[33m.\u001b[39msummaryLine(messages\u001b[33m.\u001b[39mpageText\u001b[33m.\u001b[39mbooking\u001b[33m.\u001b[39msummaryLine(booking\u001b[33m.\u001b[39mprice\u001b[33m,\u001b[39m booking\u001b[33m.\u001b[39msummaryQuantity)))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                                                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 152 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 153 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 154 |\u001b[39m"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts",
+                                "column": 122,
+                                "line": 151
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('$100 x 3 tickets', { exact: true })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('$100 x 3 tickets', { exact: true }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByText('$100 x 3 tickets', { exact: true })\u001b[22m\n\n\n  149 |       await test.step('3. Read the booking summary.', async () => {\n  150 |         // Expected: the booking summary shows \"$price x N tickets\" (known price, N = 3).\n> 151 |         await expect(details.summaryLine(messages.pageText.booking.summaryLine(booking.price, booking.summaryQuantity))).toBeVisible();\n      |                                                                                                                          ^\n  152 |       });\n  153 |     });\n  154 |\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:151:122\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:149:7"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open the created event page.",
+                              "duration": 2871
+                            },
+                            {
+                              "title": "2. Click + so the quantity is 3.",
+                              "duration": 203
+                            },
+                            {
+                              "title": "3. Read the booking summary.",
+                              "duration": 10029,
+                              "error": {
+                                "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('$100 x 3 tickets', { exact: true })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('$100 x 3 tickets', { exact: true }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByText('$100 x 3 tickets', { exact: true })\u001b[22m\n",
+                                "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('$100 x 3 tickets', { exact: true })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('$100 x 3 tickets', { exact: true }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByText('$100 x 3 tickets', { exact: true })\u001b[22m\n\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:151:122\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:149:7",
+                                "location": {
+                                  "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts",
+                                  "column": 122,
+                                  "line": 151
+                                },
+                                "snippet": " \u001b[90m 149 |\u001b[39m       \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'3. Read the booking summary.'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 150 |\u001b[39m         \u001b[90m// Expected: the booking summary shows \"$price x N tickets\" (known price, N = 3).\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 151 |\u001b[39m         \u001b[36mawait\u001b[39m expect(details\u001b[33m.\u001b[39msummaryLine(messages\u001b[33m.\u001b[39mpageText\u001b[33m.\u001b[39mbooking\u001b[33m.\u001b[39msummaryLine(booking\u001b[33m.\u001b[39mprice\u001b[33m,\u001b[39m booking\u001b[33m.\u001b[39msummaryQuantity)))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                                                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 152 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 153 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 154 |\u001b[39m"
+                              }
+                            }
+                          ],
+                          "startTime": "2026-12-03T15:59:47.147Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-bookings-Bookings-Valid-7a7ba-mmary-shows-price-x-tickets-chromium/test-failed-1.png"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-bookings-Bookings-Valid-7a7ba-mmary-shows-price-x-tickets-chromium/error-context.md"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-bookings-Bookings-Valid-7a7ba-mmary-shows-price-x-tickets-chromium/trace.zip"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts",
+                            "column": 122,
+                            "line": 151
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-2b9412939f92037a4903",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 137,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM8-006 Summary total equals price x quantity",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-8",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 6221,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open the created event page.",
+                              "duration": 4186
+                            },
+                            {
+                              "title": "2. Click + so the quantity is 3.",
+                              "duration": 180
+                            },
+                            {
+                              "title": "3. Read the Total in the summary.",
+                              "duration": 20
+                            }
+                          ],
+                          "startTime": "2026-12-03T16:00:04.395Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-8d48fe1524d0372e603d",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 156,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM8-010 Valid booking shows confirmation",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-8",
+                    "exclusive",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 5786,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open the created event page.",
+                              "duration": 3393
+                            },
+                            {
+                              "title": "2. Click + so the quantity is 2.",
+                              "duration": 108
+                            },
+                            {
+                              "title": "3. Enter a valid Full Name, a valid customer-email and a valid Phone Number (10 digits).",
+                              "duration": 86
+                            },
+                            {
+                              "title": "4. Click Confirm Booking.",
+                              "duration": 88
+                            }
+                          ],
+                          "startTime": "2026-12-03T16:00:15.320Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-3b2de49ff109e29ac327",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 175,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM8-011 View My Bookings shows matching booking card",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-8",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 7303,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open the created event page, set quantity 2, fill valid details and click Confirm Booking.",
+                              "duration": 4836
+                            },
+                            {
+                              "title": "2. Note the Booking Ref and total on the confirmation.",
+                              "duration": 39
+                            },
+                            {
+                              "title": "3. Click \"View My Bookings\" (/bookings).",
+                              "duration": 66
+                            },
+                            {
+                              "title": "4. Find the booking-card with the same booking-id.",
+                              "duration": 243
+                            }
+                          ],
+                          "startTime": "2026-12-03T16:00:21.128Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-0363c9783b81f4b1931a",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 205,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM8-012 Available seats drop by quantity booked",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-8",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 5515,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open the created event page and note the available seats (20).",
+                              "duration": 2785
+                            },
+                            {
+                              "title": "2. Set quantity 2, fill valid details and click Confirm Booking.",
+                              "duration": 591
+                            },
+                            {
+                              "title": "3. Return to the event page (/events/{id}).",
+                              "duration": 433
+                            }
+                          ],
+                          "startTime": "2026-12-03T16:00:28.451Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-001b297affa86547287e",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 240,
+                  "column": 5
+                }
+              ]
+            },
+            {
+              "title": "Invalid scenarios",
+              "file": "ui/bookings.spec.ts",
+              "line": 530,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-SCRUM8-007 Invalid name shows error",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-8",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 6122,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open the created event page.",
+                              "duration": 3985
+                            },
+                            {
+                              "title": "2. Enter a 1-character Full Name, a valid email and a valid 10-digit phone.",
+                              "duration": 71
+                            },
+                            {
+                              "title": "3. Click Confirm Booking.",
+                              "duration": 81
+                            }
+                          ],
+                          "startTime": "2026-12-03T16:00:33.982Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-7e9f720d862d2b5f8b96",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 534,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM8-008 Invalid email shows error",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-8",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 8999,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open the created event page.",
+                              "duration": 4849
+                            },
+                            {
+                              "title": "2. Enter a valid Full Name, an invalid customer-email (e.g. \"abc\") and a valid 10-digit phone.",
+                              "duration": 79
+                            },
+                            {
+                              "title": "3. Click Confirm Booking.",
+                              "duration": 91
+                            }
+                          ],
+                          "startTime": "2026-12-03T16:00:40.119Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-ef599ae057dc36a895a4",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 556,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM8-009 Invalid phone shows error",
+                  "ok": true,
+                  "tags": [
+                    "ui",
+                    "SCRUM-8",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 4995,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open the created event page.",
+                              "duration": 2878
+                            },
+                            {
+                              "title": "2. Enter a valid Full Name, a valid email and a Phone Number with fewer than 10 digits (e.g. \"12345\").",
+                              "duration": 76
+                            },
+                            {
+                              "title": "3. Click Confirm Booking.",
+                              "duration": 82
+                            }
+                          ],
+                          "startTime": "2026-12-03T16:00:49.132Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-e37c36cea372f4781edd",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 578,
+                  "column": 5
+                },
+                {
+                  "title": "TC-SCRUM8-013 Event with 0 seats left shows SOLD OUT",
+                  "ok": false,
+                  "tags": [
+                    "ui",
+                    "SCRUM-8",
+                    "exclusive"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 5713,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('event-card').filter({ hasText: 'QA EH03 179631365496752' }).getByText('SOLD OUT', { exact: true })\nExpected: visible\nError: strict mode violation: getByTestId('event-card').filter({ hasText: 'QA EH03 179631365496752' }).getByText('SOLD OUT', { exact: true }) resolved to 2 elements:\n    1) <span class=\"bg-red-600 text-white text-sm font-bold px-4 py-1.5 rounded-full\">SOLD OUT</span> aka getByText('SOLD OUT').first()\n    2) <span class=\"text-xs font-bold text-red-600\">SOLD OUT</span> aka getByText('SOLD OUT').nth(1)\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('event-card').filter({ hasText: 'QA EH03 179631365496752' }).getByText('SOLD OUT', { exact: true }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('event-card').filter({ hasText: 'QA EH03 179631365496752' }).getByText('SOLD OUT', { exact: true })\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('event-card').filter({ hasText: 'QA EH03 179631365496752' }).getByText('SOLD OUT', { exact: true })\nExpected: visible\nError: strict mode violation: getByTestId('event-card').filter({ hasText: 'QA EH03 179631365496752' }).getByText('SOLD OUT', { exact: true }) resolved to 2 elements:\n    1) <span class=\"bg-red-600 text-white text-sm font-bold px-4 py-1.5 rounded-full\">SOLD OUT</span> aka getByText('SOLD OUT').first()\n    2) <span class=\"text-xs font-bold text-red-600\">SOLD OUT</span> aka getByText('SOLD OUT').nth(1)\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('event-card').filter({ hasText: 'QA EH03 179631365496752' }).getByText('SOLD OUT', { exact: true }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('event-card').filter({ hasText: 'QA EH03 179631365496752' }).getByText('SOLD OUT', { exact: true })\u001b[22m\n\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:609:50\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:606:7",
+                            "location": {
+                              "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts",
+                              "column": 50,
+                              "line": 609
+                            },
+                            "snippet": " \u001b[90m 607 |\u001b[39m         \u001b[36mawait\u001b[39m events\u001b[33m.\u001b[39mgoto()\u001b[33m;\u001b[39m\n \u001b[90m 608 |\u001b[39m         \u001b[90m// Expected: \"SOLD OUT\" is shown and the card's booking link is disabled.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 609 |\u001b[39m         \u001b[36mawait\u001b[39m expect(events\u001b[33m.\u001b[39msoldOutBadge(title))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 610 |\u001b[39m         \u001b[36mawait\u001b[39m expect(events\u001b[33m.\u001b[39mbookNowButton(title))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'aria-disabled'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'true'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 611 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 612 |\u001b[39m"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts",
+                                "column": 50,
+                                "line": 609
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('event-card').filter({ hasText: 'QA EH03 179631365496752' }).getByText('SOLD OUT', { exact: true })\nExpected: visible\nError: strict mode violation: getByTestId('event-card').filter({ hasText: 'QA EH03 179631365496752' }).getByText('SOLD OUT', { exact: true }) resolved to 2 elements:\n    1) <span class=\"bg-red-600 text-white text-sm font-bold px-4 py-1.5 rounded-full\">SOLD OUT</span> aka getByText('SOLD OUT').first()\n    2) <span class=\"text-xs font-bold text-red-600\">SOLD OUT</span> aka getByText('SOLD OUT').nth(1)\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('event-card').filter({ hasText: 'QA EH03 179631365496752' }).getByText('SOLD OUT', { exact: true }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('event-card').filter({ hasText: 'QA EH03 179631365496752' }).getByText('SOLD OUT', { exact: true })\u001b[22m\n\n\n  607 |         await events.goto();\n  608 |         // Expected: \"SOLD OUT\" is shown and the card's booking link is disabled.\n> 609 |         await expect(events.soldOutBadge(title)).toBeVisible();\n      |                                                  ^\n  610 |         await expect(events.bookNowButton(title)).toHaveAttribute('aria-disabled', 'true');\n  611 |       });\n  612 |\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:609:50\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:606:7"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "steps": [
+                            {
+                              "title": "1. Open /events and find the event-card of the sold-out event.",
+                              "duration": 3579,
+                              "error": {
+                                "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('event-card').filter({ hasText: 'QA EH03 179631365496752' }).getByText('SOLD OUT', { exact: true })\nExpected: visible\nError: strict mode violation: getByTestId('event-card').filter({ hasText: 'QA EH03 179631365496752' }).getByText('SOLD OUT', { exact: true }) resolved to 2 elements:\n    1) <span class=\"bg-red-600 text-white text-sm font-bold px-4 py-1.5 rounded-full\">SOLD OUT</span> aka getByText('SOLD OUT').first()\n    2) <span class=\"text-xs font-bold text-red-600\">SOLD OUT</span> aka getByText('SOLD OUT').nth(1)\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('event-card').filter({ hasText: 'QA EH03 179631365496752' }).getByText('SOLD OUT', { exact: true }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('event-card').filter({ hasText: 'QA EH03 179631365496752' }).getByText('SOLD OUT', { exact: true })\u001b[22m\n",
+                                "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('event-card').filter({ hasText: 'QA EH03 179631365496752' }).getByText('SOLD OUT', { exact: true })\nExpected: visible\nError: strict mode violation: getByTestId('event-card').filter({ hasText: 'QA EH03 179631365496752' }).getByText('SOLD OUT', { exact: true }) resolved to 2 elements:\n    1) <span class=\"bg-red-600 text-white text-sm font-bold px-4 py-1.5 rounded-full\">SOLD OUT</span> aka getByText('SOLD OUT').first()\n    2) <span class=\"text-xs font-bold text-red-600\">SOLD OUT</span> aka getByText('SOLD OUT').nth(1)\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('event-card').filter({ hasText: 'QA EH03 179631365496752' }).getByText('SOLD OUT', { exact: true }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('event-card').filter({ hasText: 'QA EH03 179631365496752' }).getByText('SOLD OUT', { exact: true })\u001b[22m\n\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:609:50\n    at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts:606:7",
+                                "location": {
+                                  "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts",
+                                  "column": 50,
+                                  "line": 609
+                                },
+                                "snippet": " \u001b[90m 607 |\u001b[39m         \u001b[36mawait\u001b[39m events\u001b[33m.\u001b[39mgoto()\u001b[33m;\u001b[39m\n \u001b[90m 608 |\u001b[39m         \u001b[90m// Expected: \"SOLD OUT\" is shown and the card's booking link is disabled.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 609 |\u001b[39m         \u001b[36mawait\u001b[39m expect(events\u001b[33m.\u001b[39msoldOutBadge(title))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 610 |\u001b[39m         \u001b[36mawait\u001b[39m expect(events\u001b[33m.\u001b[39mbookNowButton(title))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'aria-disabled'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'true'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 611 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 612 |\u001b[39m"
+                              }
+                            }
+                          ],
+                          "startTime": "2026-12-03T16:00:54.152Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-bookings-Bookings-Inval-25a4d-0-seats-left-shows-SOLD-OUT-chromium/test-failed-1.png"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-bookings-Bookings-Inval-25a4d-0-seats-left-shows-SOLD-OUT-chromium/error-context.md"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/test-results/ui-bookings-Bookings-Inval-25a4d-0-seats-left-shows-SOLD-OUT-chromium/trace.zip"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/bookings.spec.ts",
+                            "column": 50,
+                            "line": 609
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "49de217b85ef188bfa0d-1c7c5da7e7ca1b456f46",
+                  "file": "ui/bookings.spec.ts",
+                  "line": 600,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-03T15:59:19.711Z",
+    "duration": 100495.16,
+    "expected": 11,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

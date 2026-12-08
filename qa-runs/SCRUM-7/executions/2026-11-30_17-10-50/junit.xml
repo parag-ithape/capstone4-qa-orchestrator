@@ -1,0 +1,73 @@
+<testsuites id="" name="" tests="11" failures="0" skipped="0" errors="1" time="93.174697">
+<testsuite name="api/events.spec.ts" timestamp="2026-11-30T11:40:52.249Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.968" errors="0">
+<testcase name="Events API › Valid scenarios › TC-EVENTHUB-011 Cleanup deletes the created event through the API" classname="api/events.spec.ts" time="2.968">
+</testcase>
+</testsuite>
+<testsuite name="ui/events.spec.ts" timestamp="2026-11-30T11:40:52.249Z" hostname="chromium" tests="10" failures="0" skipped="0" time="81.345" errors="1">
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-001 New Event form shows all fields" classname="ui/events.spec.ts" time="4.72">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-004 Valid event is created and listed with seats 20/20" classname="ui/events.spec.ts" time="6.653">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-005 Search by part of the title shows only that event" classname="ui/events.spec.ts" time="6.758">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-006 Search plus Category Workshop and City Pune still shows the event" classname="ui/events.spec.ts" time="7.526">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-008 Filters are kept in the URL and survive a reload" classname="ui/events.spec.ts" time="8.123">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-009 &quot;Clear filters&quot; brings back the full list" classname="ui/events.spec.ts" time="24.189">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|ui-events-Events-Valid-sce-4f529-s-brings-back-the-full-list-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|ui-events-Events-Valid-sce-4f529-s-brings-back-the-full-list-chromium/error-context.md]]
+
+[[ATTACHMENT|ui-events-Events-Valid-sce-4f529-s-brings-back-the-full-list-chromium/trace.zip]]
+]]>
+</system-out>
+<error message="apiRequestContext.delete: Timeout 15000ms exceeded." type="TimeoutError">
+<![CDATA[  [chromium] › ui/events.spec.ts:178:5 › Events › Valid scenarios › TC-EVENTHUB-009 "Clear filters" brings back the full list @ui @smoke @SCRUM-7 @exclusive 
+
+    TimeoutError: apiRequestContext.delete: Timeout 15000ms exceeded.
+    Call log:
+      - → DELETE https://api.eventhub.rahulshettyacademy.com/api/events/81107
+        - user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36
+        - accept: */*
+        - accept-encoding: gzip,deflate,br
+        - Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjI3Mzk3LCJlbWFpbCI6InBhcmFnQHlvcG1haWwuY29tIiwiaWF0IjoxNzk2MDM4ODk0LCJleHAiOjE3OTY2NDM2OTR9.PgbZ3DlFXbXkMlKtLHu2iWqNeNrgZnxRyxJHadoL9kA
+
+
+      13 |
+      14 | test.afterEach(async ({ authApi }) => {
+    > 15 |   for (const id of createdIds) await authApi.delete(`events/${id}`);
+         |                                                    ^
+      16 |   createdIds = [];
+      17 | });
+      18 |
+        at /home/paragithape/Downloads/capstone4-qa-orchestrator-starter/capstone4-qa-orchestrator/tests/ui/events.spec.ts:15:52
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/ui-events-Events-Valid-sce-4f529-s-brings-back-the-full-list-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/ui-events-Events-Valid-sce-4f529-s-brings-back-the-full-list-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/ui-events-Events-Valid-sce-4f529-s-brings-back-the-full-list-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/ui-events-Events-Valid-sce-4f529-s-brings-back-the-full-list-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Events › Valid scenarios › TC-EVENTHUB-010 Event details match the created event" classname="ui/events.spec.ts" time="7.421">
+</testcase>
+<testcase name="Events › Invalid scenarios › TC-EVENTHUB-002 Empty form shows the required-field messages" classname="ui/events.spec.ts" time="4.269">
+</testcase>
+<testcase name="Events › Invalid scenarios › TC-EVENTHUB-003 Past date shows &quot;Must be a future date&quot;" classname="ui/events.spec.ts" time="4.834">
+</testcase>
+<testcase name="Events › Invalid scenarios › TC-EVENTHUB-007 Non-matching filters show &quot;No events found&quot;" classname="ui/events.spec.ts" time="6.852">
+</testcase>
+</testsuite>
+</testsuites>

@@ -1,0 +1,100 @@
+{
+  "key": "SCRUM-10",
+  "type": "execution",
+  "started": "2026-12-03T16:23:31.595Z",
+  "by": "paragithape",
+  "phases": {
+    "automation": {
+      "start": "2026-12-03T16:23:31.595Z",
+      "end": "2026-12-03T16:35:44.777Z"
+    },
+    "healing": {
+      "start": "2026-12-03T16:37:09.144Z",
+      "end": "2026-12-03T16:37:31.813Z"
+    }
+  },
+  "baseUrl": "https://eventhub.rahulshettyacademy.com",
+  "analysis": "2026-12-03_21-47-47",
+  "playwright": "Version 1.65.1",
+  "browser": "chromium",
+  "finished": "2026-12-03T16:47:58.108Z",
+  "result": {
+    "passed": 13,
+    "failed": 1,
+    "flaky": 0,
+    "skipped": 0
+  },
+  "tokens": {
+    "automation": {
+      "calls": 67,
+      "input": 136,
+      "cacheWrite": 129889,
+      "cacheRead": 4769257,
+      "output": 46664,
+      "total": 4945946,
+      "models": {
+        "sonnet-5-5 (agent)": 25054,
+        "opus-5-5": 21610
+      },
+      "cost": {
+        "input": 0.00036399999999999963,
+        "cacheWrite": 0.6571645000000002,
+        "cacheRead": 0.7536245000000001,
+        "output": 0.68274,
+        "total": 2.0938929999999996
+      },
+      "costByModel": {
+        "sonnet-5-5 (agent)": 0.6245594,
+        "opus-5-5": 1.4693336000000001
+      },
+      "unpriced": 0
+    },
+    "healing": {
+      "calls": 3,
+      "input": 6,
+      "cacheWrite": 2374,
+      "cacheRead": 489849,
+      "output": 2216,
+      "total": 494445,
+      "models": {
+        "opus-5-5": 2216
+      },
+      "cost": {
+        "input": 0.000024,
+        "cacheWrite": 0.018992000000000002,
+        "cacheRead": 0.0979698,
+        "output": 0.04432,
+        "total": 0.1613058
+      },
+      "costByModel": {
+        "opus-5-5": 0.1613058
+      },
+      "unpriced": 0
+    }
+  },
+  "jira": {
+    "published": "2026-12-03T16:40:57.896Z",
+    "confirmedBy": "user",
+    "story": "SCRUM-10",
+    "commentId": "10002",
+    "attachments": [
+      {
+        "id": "10004",
+        "file": "SCRUM-10.xlsx"
+      },
+      {
+        "id": "10005",
+        "file": "summary.html"
+      }
+    ],
+    "bugs": [
+      {
+        "key": "SCRUM-24",
+        "test": "TC-SCRUM10-006",
+        "type": "Bug",
+        "link": "Relates",
+        "new": true
+      }
+    ]
+  }
+}
