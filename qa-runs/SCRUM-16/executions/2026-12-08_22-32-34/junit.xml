@@ -1,0 +1,16 @@
+<testsuites id="" name="" tests="5" failures="0" skipped="0" errors="0" time="23.709688">
+<testsuite name="api/events.spec.ts" timestamp="2026-12-08T17:05:41.196Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.751" errors="0">
+<testcase name="Events API › Valid scenarios › TC-SCRUM-16-011 limit caps the number of returned events" classname="api/events.spec.ts" time="2.751">
+</testcase>
+</testsuite>
+<testsuite name="ui/events.spec.ts" timestamp="2026-12-08T17:05:41.196Z" hostname="chromium" tests="4" failures="0" skipped="0" time="16.229" errors="0">
+<testcase name="Events › Valid scenarios › TC-SCRUM-16-001 Events list shows title, city, date and price for each event" classname="ui/events.spec.ts" time="3.331">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-SCRUM-16-002 Events page title and page size" classname="ui/events.spec.ts" time="3.252">
+</testcase>
+<testcase name="Events › Valid scenarios › TC-SCRUM-16-004 Search by a keyword that is only in an event venue" classname="ui/events.spec.ts" time="4.86">
+</testcase>
+<testcase name="Events › Invalid scenarios › TC-SCRUM-16-006 No-match search shows the empty state" classname="ui/events.spec.ts" time="4.786">
+</testcase>
+</testsuite>
+</testsuites>

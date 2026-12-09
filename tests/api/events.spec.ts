@@ -1,5 +1,5 @@
 // Module: Events API (/events)
-// Stories: SCRUM-7, SCRUM-12, SCRUM-13 (test cases in qa-runs/<JIRA-KEY>/analysis/<latest>/02-test-cases.md)
+// Stories: SCRUM-7, SCRUM-12, SCRUM-13, SCRUM-16 (test cases in qa-runs/<JIRA-KEY>/analysis/<latest>/02-test-cases.md)
 import type { APIRequestContext } from '@playwright/test';
 import { endpoints } from '../../config/endpoints.config';
 import { messages } from '../../config/messages.config';
@@ -267,6 +267,20 @@ test.describe('Events API', () => {
         expect(result.status()).toBe(200);
         expect(ms).toBeLessThanOrEqual(max);
       });
+    });
+
+    // Jira: SCRUM-16 | Covers: REQ-SCRUM-16-10
+    test('TC-SCRUM-16-011 limit caps the number of returned events', { tag: ['@api', '@SCRUM-16'] }, async ({ authApi }) => {
+      const [first, second] = data.eventsPage.limits;
+      for (const [n, limit] of [[1, first], [2, second]]) {
+        await test.step(`${n}. Send GET /events?limit=${limit}.`, async () => {
+          const response = await authApi.get(endpoints.events.list, { params: { limit } });
+          expect(response.status()).toBe(200);
+          const events = ((await response.json()) as { data: Event[] }).data;
+          // Expected: the number of returned events is not more than the limit sent.
+          expect(events.length).toBeLessThanOrEqual(limit);
+        });
+      }
     });
   });
 

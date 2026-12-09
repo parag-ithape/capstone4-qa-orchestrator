@@ -8,7 +8,8 @@ Arguments: `$ARGUMENTS`. The first word is `<KEY>` (a Jira key like `SCRUM-6`, o
 `<analysis>` = `node tools/qa-run.mjs path analysis <KEY>` (the latest approved test cases).
 Optional `only:<TC-ID>,<TC-ID>,...` (only the end-to-end run passes this): generate tests only for these test cases; `only:-` means generate none.
 Tests that already exist for this story are never rewritten or added a second time, and a test case that an existing test in the same
-module already checks is not added again (say which one in 03). Steps 6-8 (run, results, 03) are done as usual.
+module already checks is not added again. List it in 03 as a table row `| <TC-ID> ... | <covering TC-ID> ... | <module file> |`
+(the end-to-end check reads that row, so it doesn't stop on a test case with no test of its own). Steps 6-8 (run, results, 03) are done as usual.
 
 1. Check `<analysis>/02-test-cases.md` says `Status: APPROVED` (`APPROVED-AUTO` from an end-to-end run counts too). If not, stop and say so.
    Then run `node tools/qa-run.mjs start execution <KEY>`. It creates `qa-runs/<KEY>/executions/<timestamp>/` (a new one

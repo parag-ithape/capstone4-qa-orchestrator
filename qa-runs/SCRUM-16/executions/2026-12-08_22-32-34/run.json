@@ -1,0 +1,66 @@
+{
+  "key": "SCRUM-16",
+  "type": "execution",
+  "started": "2026-12-08T17:02:34.806Z",
+  "by": "paragithape",
+  "phases": {
+    "automation": {
+      "start": "2026-12-08T17:02:34.806Z",
+      "end": "2026-12-08T17:07:25.522Z"
+    }
+  },
+  "baseUrl": "https://eventhub.rahulshettyacademy.com",
+  "analysis": "2026-12-08_22-28-23",
+  "playwright": "Version 1.65.1",
+  "browser": "chromium",
+  "finished": "2026-12-08T17:06:09.363Z",
+  "result": {
+    "passed": 5,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0
+  },
+  "tokens": {
+    "automation": {
+      "calls": 33,
+      "input": 64,
+      "cacheWrite": 86496,
+      "cacheRead": 1499787,
+      "output": 20107,
+      "total": 1606454,
+      "models": {
+        "sonnet-5-5 (agent)": 7418,
+        "opus-5-5": 12689
+      },
+      "cost": {
+        "input": 0.00019200000000000006,
+        "cacheWrite": 0.5171064999999999,
+        "cacheRead": 0.2635921,
+        "output": 0.32796,
+        "total": 1.1088506
+      },
+      "costByModel": {
+        "sonnet-5-5 (agent)": 0.1900918,
+        "opus-5-5": 0.9187588000000001
+      },
+      "unpriced": 0
+    }
+  },
+  "jira": {
+    "published": "2026-12-08T17:11:25.239Z",
+    "confirmedBy": "user",
+    "story": "SCRUM-16",
+    "commentId": "10004",
+    "attachments": [
+      {
+        "id": "10008",
+        "file": "SCRUM-16.xlsx"
+      },
+      {
+        "id": "10009",
+        "file": "summary.html"
+      }
+    ],
+    "bugs": []
+  }
+}

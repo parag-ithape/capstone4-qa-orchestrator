@@ -1,5 +1,5 @@
 // Module: Events (/admin/events, /events, /events/{id})
-// Stories: SCRUM-7, SCRUM-10 (test cases in qa-runs/<KEY>/analysis/<latest>/02-test-cases.md)
+// Stories: SCRUM-7, SCRUM-10, SCRUM-16 (test cases in qa-runs/<KEY>/analysis/<latest>/02-test-cases.md)
 import type { APIRequestContext } from '@playwright/test';
 import { endpoints } from '../../config/endpoints.config';
 import { test, expect, uniqueEmail } from '../../support/fixtures';
@@ -19,8 +19,8 @@ test.afterEach(async ({ authApi }) => {
 });
 
 /** Precondition for TC-EVENTHUB-005..010: an event (Workshop, Pune, future date, 20 seats) created with POST /events. */
-async function createEvent(authApi: APIRequestContext, title: string, date: Date): Promise<number> {
-  const { category, city, venue, price, totalSeats } = data.events.default;
+async function createEvent(authApi: APIRequestContext, title: string, date: Date, venue: string = data.events.default.venue): Promise<number> {
+  const { category, city, price, totalSeats } = data.events.default;
   const response = await authApi.post(endpoints.events.create, {
     data: { title, description: '', category, city, venue, price, totalSeats, eventDate: date.toISOString() },
   });
@@ -527,9 +527,88 @@ test.describe('Events', () => {
         await expect(admin.row(stamp)).toHaveCount(manageEvents.customEventLimit);
       });
     });
+
+    // Jira: SCRUM-16 | Covers: REQ-SCRUM-16-01
+    test('TC-SCRUM-16-001 Events list shows title, city, date and price for each event', { tag: ['@ui', '@SCRUM-16', '@smoke'] }, async ({ signedInPage }) => {
+      const events = new EventsPage(signedInPage);
+
+      await test.step('1. Open /events.', async () => {
+        await events.goto();
+        // Expected: the page lists upcoming events.
+        await expect(events.cards()).not.toHaveCount(0);
+      });
+
+      await test.step('2. Look at every event card.', async () => {
+        // Expected: each event card shows its title, city, date and price.
+        for (const card of await events.cards().all()) {
+          await expect(events.cardTitle(card)).not.toBeEmpty();
+          await expect(events.cardLocation(card)).toBeVisible();
+          await expect(events.cardDate(card)).toBeVisible();
+          await expect(events.cardPrice(card)).toBeVisible();
+        }
+      });
+    });
+
+    // Jira: SCRUM-16 | Covers: REQ-SCRUM-16-02
+    test('TC-SCRUM-16-002 Events page title and page size', { tag: ['@ui', '@SCRUM-16'] }, async ({ signedInPage }) => {
+      const events = new EventsPage(signedInPage);
+
+      await test.step('1. Open /events.', async () => {
+        await events.goto();
+        // Expected: the page is titled "Upcoming Events".
+        await expect(events.heading(messages.pageText.events.heading)).toBeVisible();
+      });
+
+      await test.step('2. Count the event cards on the first page.', async () => {
+        await expect(events.cards()).not.toHaveCount(0);
+        // Expected: no more than 12 event cards are shown on the page.
+        expect(await events.cards().count()).toBeLessThanOrEqual(data.eventsPage.pageSize);
+      });
+    });
+
+    // Jira: SCRUM-16 | Covers: REQ-SCRUM-16-03
+    test('TC-SCRUM-16-004 Search by a keyword that is only in an event venue', { tag: ['@ui', '@SCRUM-16', '@exclusive'] }, async ({ signedInPage, authApi }) => {
+      const events = new EventsPage(signedInPage);
+      const { title, stamp } = uniqueEventTitle(data.eventsPage.titlePrefix);
+      const venue = `${data.eventsPage.venuePrefix}${stamp}`;
+      await createEvent(authApi, title, futureEventDate().date, venue);
+
+      await test.step('1. Open /events.', async () => {
+        await events.goto();
+      });
+
+      await test.step('2. Type the venue keyword into the search box "Search events, venues…".', async () => {
+        await events.search(venue);
+        await expect(signedInPage).toHaveURL(/search=/);
+      });
+
+      // Expected: only events whose title or venue matches the keyword are shown (the keyword is in no other title or venue).
+      await expect(events.cards()).toHaveCount(1);
+      // Expected: the created event is shown.
+      await expect(events.card(title)).toBeVisible();
+    });
   });
 
   test.describe('Invalid scenarios', () => {
+    // Jira: SCRUM-16 | Covers: REQ-SCRUM-16-05
+    test('TC-SCRUM-16-006 No-match search shows the empty state', { tag: ['@ui', '@SCRUM-16'] }, async ({ signedInPage }) => {
+      const events = new EventsPage(signedInPage);
+
+      await test.step('1. Open /events.', async () => {
+        await events.goto();
+      });
+
+      await test.step('2. Type a made-up keyword that matches nothing into the search box.', async () => {
+        await events.search(data.eventsPage.noMatchKeyword);
+      });
+
+      // Expected: the empty state "No events found" is shown.
+      await expect(events.noEventsFound(messages.pageText.events.noEventsFound)).toBeVisible();
+      await expect(events.cards()).toHaveCount(0);
+      // Expected: no error is shown.
+      await expect(events.errorAlerts()).toHaveCount(0);
+    });
+
     // Jira: SCRUM-7 | Covers: REQ-EVENTHUB-02
     test('TC-EVENTHUB-002 Empty form shows the required-field messages', { tag: ['@ui', '@SCRUM-7'] }, async ({ signedInPage }) => {
       const admin = new AdminEventsPage(signedInPage);

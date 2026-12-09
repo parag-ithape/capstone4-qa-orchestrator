@@ -19,6 +19,7 @@
     "export:testcases": "node tools/export-test-cases.mjs",
     "usage": "node tools/token-usage.mjs",
     "dashboard": "node tools/dashboard.mjs",
+    "dashboard:open": "node tools/dashboard.mjs && xdg-open qa-runs/dashboard.html",
     "qa:run": "node tools/run-tests.mjs",
     "qa:e2e": "node tools/orchestrate.mjs --auto",
     "qa:step": "node tools/qa-step.mjs"
