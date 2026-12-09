@@ -51,6 +51,19 @@ export class EventsPage extends BasePage {
   /** The "SOLD OUT" badge on an event card (recorded by the generator, SCRUM-8 2026-12-03). */
   soldOutBadge(title: string): Locator { return this.card(title).locator('span.bg-red-600').filter({ hasText: 'SOLD OUT' }); }
 
+  // Page heading and card fields (SCRUM-16). Recorded live by the Playwright generator, 2026-12-08.
+  // Date, location and price on a card have no role, label or test id, so the generator matched them by their text format.
+  heading(name: string): Locator { return this.page.getByRole('heading', { name }); }
+  cardTitle(card: Locator): Locator { return card.getByRole('heading', { level: 3 }); }
+  /** "<venue>, <city>", e.g. "Pragati Maidan Exhibition Grounds, Delhi". */
+  cardLocation(card: Locator): Locator { return card.getByText(/^.+, [A-Za-z][A-Za-z ]*$/); }
+  /** e.g. "Tue, 20 Oct" (no year). */
+  cardDate(card: Locator): Locator { return card.getByText(/^(Mon|Tue|Wed|Thu|Fri|Sat|Sun), \d{1,2} [A-Z][a-z]{2}$/); }
+  /** e.g. "$1,500". */
+  cardPrice(card: Locator): Locator { return card.getByText(/^\$[\d,]+(\.\d+)?$/); }
+  /** Alerts with text. The page always has one empty role=alert (the route announcer), so empty ones are ignored. */
+  errorAlerts(): Locator { return this.page.getByRole('alert').filter({ hasText: /\S/ }); }
+
   async bookNow(title: string): Promise<void> {
     await this.bookNowButton(title).click();
   }

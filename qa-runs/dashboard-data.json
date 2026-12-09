@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-08 22:00",
+  "generated": "2026-12-09 12:04",
   "totals": {
-    "stories": 8,
-    "testCases": 105,
-    "automated": 91,
-    "passed": 98,
+    "stories": 9,
+    "testCases": 120,
+    "automated": 96,
+    "passed": 103,
     "failed": 7,
     "healed": 2,
     "reported": 5,
-    "tokens": 45487825,
-    "output": 463944,
+    "tokens": 48405528,
+    "output": 505976,
     "cost": {
-      "input": 0.004363999999999998,
-      "cacheWrite": 7.2854355,
-      "cacheRead": 8.024401000000001,
-      "output": 7.4776,
-      "total": 22.7918005
+      "input": 0.004775999999999998,
+      "cacheWrite": 8.4038745,
+      "cacheRead": 8.516221000000002,
+      "output": 8.18701,
+      "total": 25.111881500000003
     },
-    "minutes": 125,
-    "passRate": 93
+    "minutes": 133,
+    "passRate": 94
   },
   "stories": [
     {
@@ -4531,6 +4531,468 @@
         {
           "run": "2026-12-04_10-01-24",
           "passed": 0,
+          "failed": 0
+        }
+      ]
+    },
+    {
+      "key": "SCRUM-16",
+      "scope": "SCRUM-16 – Browse and search upcoming events",
+      "jiraUrl": "",
+      "analysisRun": "2026-12-08_22-28-23",
+      "executionRun": "2026-12-08_22-32-34",
+      "resultsFrom": [
+        "2026-12-08_22-32-34"
+      ],
+      "analyses": 1,
+      "executions": 1,
+      "summaryPage": "SCRUM-16/executions/2026-12-08_22-32-34/summary.html",
+      "excel": "../test-cases/SCRUM-16.xlsx",
+      "phases": {
+        "requirements": {
+          "status": "APPROVED-AUTO",
+          "requirements": 13,
+          "conflicts": 0,
+          "ms": 121070,
+          "tokens": {
+            "calls": 19,
+            "input": 40,
+            "cacheWrite": 56316,
+            "cacheRead": 936459,
+            "output": 10800,
+            "total": 1003615,
+            "models": {
+              "opus-5-5": 10800
+            },
+            "cost": {
+              "input": 0.00016,
+              "cacheWrite": 0.45052800000000004,
+              "cacheRead": 0.18729180000000006,
+              "output": 0.21600000000000003,
+              "total": 0.8539798
+            },
+            "costByModel": {
+              "opus-5-5": 0.8539798
+            },
+            "unpriced": 0
+          }
+        },
+        "testcases": {
+          "status": "APPROVED-AUTO",
+          "testCases": 15,
+          "automated": 5,
+          "ms": 94138,
+          "tokens": {
+            "calls": 11,
+            "input": 22,
+            "cacheWrite": 35816,
+            "cacheRead": 260671,
+            "output": 11125,
+            "total": 307634,
+            "models": {
+              "sonnet-5-5 (agent)": 5705,
+              "opus-5-5": 5420
+            },
+            "cost": {
+              "input": 0.00005999999999999999,
+              "cacheWrite": 0.1508045,
+              "cacheRead": 0.0409361,
+              "output": 0.16545,
+              "total": 0.35725060000000003
+            },
+            "costByModel": {
+              "sonnet-5-5 (agent)": 0.12996860000000002,
+              "opus-5-5": 0.22728199999999998
+            },
+            "unpriced": 0
+          }
+        },
+        "automation": {
+          "status": "APPROVED",
+          "passed": 5,
+          "failed": 0,
+          "flaky": 0,
+          "notRun": 10,
+          "ms": 290716,
+          "tokens": {
+            "calls": 33,
+            "input": 64,
+            "cacheWrite": 86496,
+            "cacheRead": 1499787,
+            "output": 20107,
+            "total": 1606454,
+            "models": {
+              "sonnet-5-5 (agent)": 7418,
+              "opus-5-5": 12689
+            },
+            "cost": {
+              "input": 0.00019200000000000006,
+              "cacheWrite": 0.5171064999999999,
+              "cacheRead": 0.2635921,
+              "output": 0.32796,
+              "total": 1.1088506
+            },
+            "costByModel": {
+              "sonnet-5-5 (agent)": 0.1900918,
+              "opus-5-5": 0.9187588000000001
+            },
+            "unpriced": 0
+          }
+        },
+        "healing": {
+          "status": "NOT NEEDED",
+          "attempted": 0,
+          "healed": 0,
+          "notHealed": 0,
+          "ms": 0,
+          "tokens": null
+        }
+      },
+      "coverage": {
+        "covered": 13,
+        "total": 13
+      },
+      "testCases": [
+        {
+          "id": "TC-SCRUM-16-001",
+          "title": "Events list shows title, city, date and price for each event",
+          "covers": "REQ-SCRUM-16-01",
+          "priority": "High",
+          "module": "Events",
+          "scenario": "Valid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-08_22-32-34",
+          "cause": "",
+          "error": "",
+          "duration": 3331,
+          "steps": [
+            {
+              "title": "1. Open /events.",
+              "duration": 2292,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Look at every event card.",
+              "duration": 206,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-16-002",
+          "title": "Events page title and page size",
+          "covers": "REQ-SCRUM-16-02",
+          "priority": "Medium",
+          "module": "Events",
+          "scenario": "Valid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-08_22-32-34",
+          "cause": "",
+          "error": "",
+          "duration": 3252,
+          "steps": [
+            {
+              "title": "1. Open /events.",
+              "duration": 2417,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Count the event cards on the first page.",
+              "duration": 102,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-16-003",
+          "title": "Search by a keyword that is only in an event title",
+          "covers": "REQ-SCRUM-16-03",
+          "priority": "High",
+          "module": "",
+          "scenario": "",
+          "file": "",
+          "result": "not run",
+          "resultRun": "",
+          "cause": "",
+          "error": "",
+          "duration": 0,
+          "steps": [],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-16-004",
+          "title": "Search by a keyword that is only in an event venue",
+          "covers": "REQ-SCRUM-16-03",
+          "priority": "High",
+          "module": "Events",
+          "scenario": "Valid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-08_22-32-34",
+          "cause": "",
+          "error": "",
+          "duration": 4860,
+          "steps": [
+            {
+              "title": "1. Open /events.",
+              "duration": 2652,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Type the venue keyword into the search box \"Search events, venues…\".",
+              "duration": 849,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-16-005",
+          "title": "Results update after typing stops, without extra action",
+          "covers": "REQ-SCRUM-16-04",
+          "priority": "Low",
+          "module": "",
+          "scenario": "",
+          "file": "",
+          "result": "not run",
+          "resultRun": "",
+          "cause": "",
+          "error": "",
+          "duration": 0,
+          "steps": [],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-16-006",
+          "title": "No-match search shows the empty state",
+          "covers": "REQ-SCRUM-16-05",
+          "priority": "High",
+          "module": "Events",
+          "scenario": "Invalid",
+          "file": "tests/ui/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-08_22-32-34",
+          "cause": "",
+          "error": "",
+          "duration": 4786,
+          "steps": [
+            {
+              "title": "1. Open /events.",
+              "duration": 3161,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Type a made-up keyword that matches nothing into the search box.",
+              "duration": 14,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-16-007",
+          "title": "Search is kept in the URL and survives reload",
+          "covers": "REQ-SCRUM-16-06",
+          "priority": "Medium",
+          "module": "",
+          "scenario": "",
+          "file": "",
+          "result": "not run",
+          "resultRun": "",
+          "cause": "",
+          "error": "",
+          "duration": 0,
+          "steps": [],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-16-008",
+          "title": "Clear filters restores the full list",
+          "covers": "REQ-SCRUM-16-07",
+          "priority": "Medium",
+          "module": "",
+          "scenario": "",
+          "file": "",
+          "result": "not run",
+          "resultRun": "",
+          "cause": "",
+          "error": "",
+          "duration": 0,
+          "steps": [],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-16-009",
+          "title": "Filter events by city",
+          "covers": "REQ-SCRUM-16-08",
+          "priority": "High",
+          "module": "",
+          "scenario": "",
+          "file": "",
+          "result": "not run",
+          "resultRun": "",
+          "cause": "",
+          "error": "",
+          "duration": 0,
+          "steps": [],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-16-010",
+          "title": "Filter events by category",
+          "covers": "REQ-SCRUM-16-09",
+          "priority": "High",
+          "module": "",
+          "scenario": "",
+          "file": "",
+          "result": "not run",
+          "resultRun": "",
+          "cause": "",
+          "error": "",
+          "duration": 0,
+          "steps": [],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-16-011",
+          "title": "limit caps the number of returned events",
+          "covers": "REQ-SCRUM-16-10",
+          "priority": "High",
+          "module": "Events API",
+          "scenario": "Valid",
+          "file": "tests/api/events.spec.ts",
+          "result": "passed",
+          "resultRun": "2026-12-08_22-32-34",
+          "cause": "",
+          "error": "",
+          "duration": 2751,
+          "steps": [
+            {
+              "title": "1. Send GET /events?limit=2.",
+              "duration": 947,
+              "error": "",
+              "steps": []
+            },
+            {
+              "title": "2. Send GET /events?limit=1.",
+              "duration": 145,
+              "error": "",
+              "steps": []
+            }
+          ],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-16-012",
+          "title": "Response has pagination fields",
+          "covers": "REQ-SCRUM-16-11",
+          "priority": "Medium",
+          "module": "",
+          "scenario": "",
+          "file": "",
+          "result": "not run",
+          "resultRun": "",
+          "cause": "",
+          "error": "",
+          "duration": 0,
+          "steps": [],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-16-013",
+          "title": "Search by title returns the matching event",
+          "covers": "REQ-SCRUM-16-12",
+          "priority": "Medium",
+          "module": "",
+          "scenario": "",
+          "file": "",
+          "result": "not run",
+          "resultRun": "",
+          "cause": "",
+          "error": "",
+          "duration": 0,
+          "steps": [],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-16-014",
+          "title": "Request without a token is rejected",
+          "covers": "REQ-SCRUM-16-13",
+          "priority": "Medium",
+          "module": "",
+          "scenario": "",
+          "file": "",
+          "result": "not run",
+          "resultRun": "",
+          "cause": "",
+          "error": "",
+          "duration": 0,
+          "steps": [],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        },
+        {
+          "id": "TC-SCRUM-16-015",
+          "title": "Request with a bad token is rejected",
+          "covers": "REQ-SCRUM-16-13",
+          "priority": "Medium",
+          "module": "",
+          "scenario": "",
+          "file": "",
+          "result": "not run",
+          "resultRun": "",
+          "cause": "",
+          "error": "",
+          "duration": 0,
+          "steps": [],
+          "beforeHeal": "",
+          "heal": "",
+          "healCause": ""
+        }
+      ],
+      "history": [
+        {
+          "run": "2026-12-08_22-32-34",
+          "passed": 5,
           "failed": 0
         }
       ]

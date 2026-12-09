@@ -79,6 +79,14 @@ export const data = {
     badToken: 'bad', // TC-SCRUM-12-010, 012, 014 (`Authorization: Bearer bad`)
     maxResponseMs: 2000, // TC-SCRUM-12-015 (REQ-SCRUM-12-12: within 2 seconds)
   },
+  eventsPage: {
+    // SCRUM-16 (browse and search events)
+    pageSize: 12, // TC-SCRUM-16-002 (at most 12 cards per page)
+    titlePrefix: 'QA EH16', // TC-SCRUM-16-004 (unique made-up title)
+    venuePrefix: 'QA16Arena', // TC-SCRUM-16-004 (unique venue keyword, in no title)
+    noMatchKeyword: 'zzqq-no-such-event-98765', // TC-SCRUM-16-006
+    limits: [2, 1], // TC-SCRUM-16-011 (GET /events?limit=2, then limit=1)
+  },
   eventsApi: {
     // SCRUM-13 (Events API). Title from uniqueEventTitle(), eventDate from futureEventDate().
     default: { category: 'Conference', venue: 'QA Hall', city: 'Mumbai', price: 500, totalSeats: 20 }, // TC-SCRUM-13-001..008, 013, 014

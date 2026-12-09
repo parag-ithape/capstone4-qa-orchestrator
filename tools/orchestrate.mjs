@@ -5,6 +5,8 @@
 // Usage:
 //   npm run qa:e2e -- <KEY or Jira URL>                       end to end, no human gates (= node tools/orchestrate.mjs --auto <KEY>)
 //   node tools/orchestrate.mjs <KEY> --status                 where the story is; no Claude calls
+//   node tools/orchestrate.mjs <KEY> --heal-failed            run the story's existing tests; failures -> /classify-failures -> /heal-tests
+//                                                            (no human gates, APPROVED-AUTO; used by tools/smoke-heal.mjs)
 //   node tools/orchestrate.mjs <KEY>                          gated: run the next allowed phase, then stop for human review
 //   options: --feature <name>  inputs/<name>/ for phase 1 (default: from 01-requirements.md, or the only folder in inputs/)
 //            --dry-run         print what would run; no Claude calls, no file changes
@@ -18,11 +20,11 @@
 //     ("AUTO RUN ... Please check the outputs"), and run.json gets orchestrator.mode = "auto". qa-run.mjs accepts APPROVED-AUTO
 //     (it starts with APPROVED); the dashboard, summary.html and the Excel file show the warning.
 //   - No duplicates: test cases and tests that already exist for the story are kept as they are; only missing ones are added
-//     (create-testcases previous:<ts>, automate-tests only:<TC-IDs>). The script checks it: every test case has exactly one test,
+//     (create-testcases previous:<ts>, automate-tests only:<TC-IDs>). The script checks it: every test case has exactly one test (or a row in 03 naming the existing test that covers it; logged, not a stop),
 //     no TC-ID twice, no two tests with the same title in one module file, and kept test cases are unchanged.
 //   - Re-run of a finished story: compares the Jira issue and inputs/<feature>/ with the fingerprint of the last finished run
 //     (qa-runs/<KEY>/orchestrate.json).
-//       unchanged, nothing missing -> only re-runs the story's tests (tools/run-tests.mjs, no Claude)
+//       unchanged, nothing missing -> re-runs the story's tests; if any fail: classify + heal (same as --heal-failed)
 //       unchanged, tests missing   -> phase 3 for the missing test cases only
 //       changed                    -> phase 1 again (same REQ-IDs kept); only NEW requirements get test cases and tests.
 //                                     A changed or removed requirement stops the run for a human (it would change an expect()).
@@ -164,6 +166,21 @@ function printStatus(s) {
   if (s.result) log(`  last result: ${s.result.passed} passed, ${s.result.failed} failed`);
   const n = nextStep(s);
   log(`  next: ${n.phase ? `run phase ${PHASES[n.phase].n} (${n.phase})` : n.wait ? `review ${PHASES[n.wait].file} and set Status: APPROVED` : 'nothing, all phases done'}`);
+}
+
+/** Test cases that 03 says are covered by an existing test of another story (no duplicates), as { caseId: coveringId }.
+ *  03 lists them as table rows "| <TC-ID> ... | <covering TC-ID> ... |"; only counted if the covering test really exists. */
+function coveredElsewhere(md, inv) {
+  const allIds = new Set(inv.map((t) => t.id).filter(Boolean));
+  const out = {};
+  for (const line of (md || '').split('\n')) {
+    const cells = line.split('|').slice(1, -1);
+    const id = cells.length > 1 && (cells[0].match(TC_ID) || [])[0];
+    if (!id || out[id]) continue;
+    const cover = cells.slice(1).map((c) => (c.match(TC_ID) || [])[0]).find((x) => x && x !== id && allIds.has(x));
+    if (cover) out[id] = cover;
+  }
+  return out;
 }
 
 // ---------- the story's automated tests (for the duplicate checks) ----------
@@ -374,7 +391,12 @@ async function checkPhase(name, s, ctx) {
     }
     const inv = await testInventory();
     const mine = new Set(inv.filter((t) => t.story && t.id).map((t) => t.id));
-    for (const c of parseTestCases(f.testcases)) if (!mine.has(c.id)) problems.push(`${c.id} has no automated test`);
+    const covered = { ...(ctx.covered || {}), ...coveredElsewhere(f.automation, inv) };
+    for (const c of parseTestCases(f.testcases)) {
+      if (mine.has(c.id)) continue;
+      if (covered[c.id]) step(`  ${c.id}: no new test, already covered by existing test ${covered[c.id]} (listed in 03)`);
+      else problems.push(`${c.id} has no automated test`);
+    }
     for (const id of ctx.testsBefore || []) if (!mine.has(id)) problems.push(`${id} had a test before this run and it is gone`);
     problems.push(...duplicateProblems(inv));
   }
@@ -458,7 +480,7 @@ async function pipeline(s, ctx = {}) {
         const inv = await testInventory();
         ctx.testsBefore = [...new Set(inv.filter((t) => t.story && t.id).map((t) => t.id))];
         const cases = DRY && !s.files.testcases ? [] : parseTestCases(s.files.testcases || '');
-        const missing = cases.map((c) => c.id).filter((id) => !ctx.testsBefore.includes(id));
+        const missing = cases.map((c) => c.id).filter((id) => !ctx.testsBefore.includes(id) && !ctx.covered?.[id]);
         if (ctx.testsBefore.length) {
           extra = `only:${missing.join(',') || '-'}`;
           step(`${KEY} already has ${ctx.testsBefore.length} test(s); automating only the missing ones: ${missing.join(', ') || 'none'}`);
@@ -536,15 +558,17 @@ async function rerunFinishedStory(s) {
   const changes = old ? whatChanged(old, now) : [];
   if (!changes.length) {
     const cases = parseTestCases(s.files.testcases);
-    const have = new Set((await testInventory()).filter((t) => t.story && t.id).map((t) => t.id));
-    const missing = cases.map((c) => c.id).filter((id) => !have.has(id));
+    const inv = await testInventory();
+    const have = new Set(inv.filter((t) => t.story && t.id).map((t) => t.id));
+    const covered = coveredElsewhere(s.files.automation, inv);
+    const missing = cases.map((c) => c.id).filter((id) => !have.has(id) && !covered[id]);
+    if (Object.keys(covered).length) log(`${Object.keys(covered).length} test case(s) are covered by existing tests of other stories (see 03), not missing.`);
     if (!missing.length) {
-      step('No change in the sources and every test case has a test. Re-running the existing tests only (no Claude)…\n');
-      const r = spawnSync('node', ['tools/run-tests.mjs', KEY], { stdio: 'inherit' });
-      process.exit(r.status ?? 1);
+      step('No change in the sources and every test case has a test. Re-running the existing tests; failures are classified and healed.');
+      process.exit(await healFailed());
     }
     log(`No change in the sources, but ${missing.length} test case(s) have no test yet: ${missing.join(', ')}`);
-    return pipeline({ ...s, execution: '', files: { requirements: s.files.requirements, testcases: s.files.testcases } }, { fingerprint: now });
+    return pipeline({ ...s, execution: '', files: { requirements: s.files.requirements, testcases: s.files.testcases } }, { fingerprint: now, covered });
   }
   log(`Changed: ${changes.join('; ')}`);
   log('Running phase 1 again (existing REQ-IDs kept); only new requirements get test cases and tests.');
@@ -553,9 +577,66 @@ async function rerunFinishedStory(s) {
   return pipeline({ analysis: '', execution: '', files: {} }, ctx);
 }
 
+// ---------- heal failed tests of existing scripts ----------
+// Runs the story's existing tests (tests-only run, no Claude). If any fail: /classify-failures -> checks -> APPROVED-AUTO ->
+// /heal-tests (LOCATOR / TIMING / TEST_DATA only) -> heal check -> APPROVED-AUTO. APP_BUG / ENVIRONMENT / UNKNOWN are reported, not healed.
+// The skills and qa-run.mjs work on the run in LATEST.json, so it points to this run while they work and is restored afterwards
+// (same as tools/run-fault.mjs): the reviewed phase 3/4 run stays the story's current one.
+async function healFailed() {
+  const latestFile = path.join(storyDir, 'LATEST.json');
+  const latestBefore = await readText(latestFile);
+  step(`Running ${KEY}'s existing tests (no Claude)…`);
+  const env = { ...process.env, QA_TESTS_ONLY: '1' };
+  const dir = execFileSync('node', ['tools/qa-run.mjs', 'start', 'execution', KEY], { env, stdio: ['ignore', 'pipe', 'inherit'] }).toString().trim();
+  const ts = path.basename(dir);
+  spawnSync('npx', ['playwright', 'test', '--grep', `@${KEY}\\b`, '--retries=0'], { stdio: ['ignore', QUIET ? 'ignore' : 'inherit', 'inherit'] });
+  node(['tools/qa-run.mjs', 'finish', 'execution', KEY, ts]);
+  const result = (await readJson(path.join(dir, 'run.json'), {})).result || {};
+  step(`Tests: ${result.passed ?? 0} passed, ${result.failed ?? 0} failed (run ${dir})`);
+  if (!result.failed) { step('Nothing failed, nothing to heal.'); return 0; }
+
+  const restore = async () => { if (latestBefore) await writeFile(latestFile, latestBefore); node(['tools/dashboard.mjs']); };
+  const stop = async (msg) => { await restore(); stopForHuman(msg); };
+  await writeFile(latestFile, JSON.stringify({ ...(latestBefore ? JSON.parse(latestBefore) : {}), execution: ts }, null, 2) + '\n');
+  const run = async (label, prompt) => {
+    step(`▶ ${label}: claude -p "${prompt}"`);
+    const t0 = Date.now();
+    const r = await claude(prompt, PHASE_TOOLS, label);
+    step(`${r.ok ? '✔' : '✖'} ${label} finished in ${dur(Date.now() - t0)} · ${r.calls} tool calls${r.cost !== undefined ? ` · $${r.cost.toFixed(2)}` : ''}`);
+    if (!r.ok) await stop(`${label} ended with an error. ${short(r.text, 300)}`);
+  };
+
+  await run('Classify', `/classify-failures ${KEY} ${ts}`);
+  const s03 = { execution: dir, files: { automation: await readText(path.join(dir, PHASES.automation.file)) } };
+  if (!s03.files.automation) await stop(`03-run-results.md was not written in ${dir}`);
+  await autoApprove('automation', s03);
+  const healable = failureRows(s03.files.automation, HEALABLE, 'all');
+  const notHealable = failureRows(s03.files.automation, NOT_HEALABLE, 'all');
+  if (notHealable.length) step(`Not healed (APP_BUG / ENVIRONMENT / UNKNOWN): ${notHealable.length}. See ${dir}/03-run-results.md`);
+  if (!healable.length) { await restore(); step('No LOCATOR / TIMING / TEST_DATA failure: nothing to heal.'); return 1; }
+
+  step(`Healing ${healable.length} failure(s) marked LOCATOR / TIMING / TEST_DATA…`);
+  await run('Heal', `/heal-tests ${KEY} ${ts}`);
+  const s04 = { execution: dir, files: { healing: await readText(path.join(dir, PHASES.healing.file)) } };
+  const problems = await checkPhase('healing', s04, {});
+  if (problems.length) await stop(`heal checks failed:\n  - ${problems.join('\n  - ')}\nReview ${dir}/04-heal-report.md (left as DRAFT).`);
+  await autoApprove('healing', s04);
+  await restore();
+  const rerun = (s04.files.healing.match(/Rerun after heal:\s*(\d+) passed,\s*(\d+) failed/) || []);
+  step(`■ ${KEY}: heal finished.${rerun.length ? ` Rerun after heal: ${rerun[1]} passed, ${rerun[2]} failed.` : ''}`);
+  log(`\n⚠ AUTO HEAL: please check ${dir}/03-run-results.md, ${dir}/04-heal-report.md and the page object changes (git diff).`);
+  return rerun.length && rerun[2] === '0' && !notHealable.length ? 0 : 1;
+}
+
 // ---------- main ----------
 const s = await readState();
 if (flag('--status')) { printStatus(s); process.exit(0); }
+if (flag('--heal-failed')) {
+  log(`${'='.repeat(78)}\nHEAL FAILED TESTS for ${KEY}: classify + heal without human approval. Outputs are marked ${AUTO_STATUS}.`
+    + `\nStarted ${new Date().toLocaleString()}${DRY ? ' (dry run)' : ` · log: ${LOG_FILE}`}\n${'='.repeat(78)}`);
+  if (DRY) { log('(dry run: would run the tests, then /classify-failures and /heal-tests if anything fails)'); process.exit(0); }
+  process.exit(await healFailed());
+}
 
 if (!AUTO) {
   const n = nextStep(s);

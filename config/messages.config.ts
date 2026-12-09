@@ -62,7 +62,8 @@ const pageText = {
     readOnly: 'Read-only', // SCRUM-10 REQ-SCRUM10-11
   },
   events: {
-    noEventsFound: 'No events found', // SCRUM-7 REQ-EVENTHUB-08
+    noEventsFound: 'No events found', // SCRUM-7 REQ-EVENTHUB-08, SCRUM-16 REQ-SCRUM-16-05
+    heading: 'Upcoming Events', // SCRUM-16 REQ-SCRUM-16-02
   },
   eventDetails: {
     pricePerTicket: 'Price per ticket', // SCRUM-7 REQ-EVENTHUB-11

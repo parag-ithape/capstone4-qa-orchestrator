@@ -334,6 +334,6 @@
     "unexpectedFailures": [],
     "correct": true,
     "fixOk": true,
-    "note": "path restored in AdminEventsPage.ts; one fix healed all 4 tests, 1 attempt"
+    "note": "path restored in AdminEventsPage.ts; one fix healed all 4 tests, 1 attempt. Check of other AdminEventsPage tests: SCRUM-10 TC-006 still fails on the known dialog text (APP_BUG, SCRUM-24), TC-003/014 on cleanup ECONNRESET; not caused by the fix, not healed"
   }
 ]

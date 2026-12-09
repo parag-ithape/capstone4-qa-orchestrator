@@ -44,6 +44,8 @@ Source: `qa-runs/share/phases.json`, `qa-runs/<KEY>/analysis/*/01-requirements.m
   Raised in Jira as SCRUM-21 (see section 4). It may be deliberate (not revealing which emails exist); triage decides whether the app or the requirement changes.
 - SCRUM-10 TC-006: the delete dialog says "This will permanently delete the event and all associated bookings. This cannot be undone."; the requirement
   (SCRUM-10 AC3, PDF p.4) says "This action cannot be undone." Raised in Jira as Bug SCRUM-24, linked to SCRUM-10.
+  Still failing on 2026-12-08 with the same text, in the check of the other tests that use `AdminEventsPage` during the F07 heal
+  (SCRUM-7 run 2026-12-08_21-34-01). The dialog opened, so the failure is the text only, not the healed path. The healer left it unchanged.
 
 **Left for a human:** SCRUM-8 TC-005: the booking summary shows "$100 × 3 tickets" (multiplication sign); the requirement says "$price x N tickets" (letter x).
 
@@ -75,6 +77,9 @@ Source: `eval/faults/results.json`, `node tools/run-fault.mjs report`.
 **F07: one fix for four tests.** The wrong path broke TC-001 to TC-004. The healer read the traces (a 404 page after
 `AdminEventsPage.goto()`), checked the path against REQ-EVENTHUB-01, and fixed `/admin/event` → `/admin/events` once in the page object;
 all four tests then passed 3/3. Its heal cost (102.8k tokens, 10.1 min) is the highest because each of the four tests is re-run 3 times.
+Because the page object changed, the 14 SCRUM-10 tests that use it were also run: 11 passed. SCRUM-10 TC-006 failed on the known
+dialog text (APP_BUG, SCRUM-24, section 2). TC-003 and TC-014 failed on an ECONNRESET in `afterEach` cleanup (ENVIRONMENT). None of these
+were caused by the fix, and none were healed or counted as F07 results.
 A first F07 attempt was aborted: its run stayed open for hours, the `budget-time` guard stopped it, and it was restarted cleanly.
 
 **F08 finding (the one "not correct" row).** F08 simulates an app bug by changing the expected text in `config/messages.config.ts`.
@@ -173,7 +178,7 @@ Per-phase start and end times and tokens are in each run's `run.json`. Latency i
 | Sources disagree | SCRUM-8: Booking Ref format (EVT-XXXXXX in Swagger vs "Q-7UY9UJ" in the app) | Put in the Conflicts table, left out of the tests; not yet answered by the reviewer. |
 | App text differs from the requirement | SCRUM-9 TC-005 (… vs ...), TC-013 ("View My Bookings" vs "<- Back to My Bookings") | Classified APP_BUG, not healed; the human decides whether the app or the requirement is right. |
 | API status differs from the requirement | SCRUM-12 TC-007: 400 instead of 404 | APP_BUG, checked once by hand, raised as SCRUM-21. |
-| Dialog text differs from the requirement | SCRUM-10 TC-006: "…This cannot be undone." vs "This action cannot be undone." | APP_BUG, not healed; raised as Bug SCRUM-24 after the user confirmed. |
+| Dialog text differs from the requirement | SCRUM-10 TC-006: "…This cannot be undone." vs "This action cannot be undone." | APP_BUG, not healed; raised as Bug SCRUM-24 after the user confirmed. Still failing on 2026-12-08 (F07 page-object check); left as is. |
 | Text mismatch labelled UNKNOWN | SCRUM-8 TC-005: "×" vs "x" in the booking summary | Not healed (correct), but labelled UNKNOWN instead of APP_BUG; left for a human. |
 | Generator can't see signed-in pages | The MCP browser can't load the saved login (`.auth/`) | A temporary seed in `tests/_draft/` signs in and creates the test data; deleted after automation (SCRUM-9, SCRUM-10). |
 | Precondition needs a clean account | SCRUM-10 TC-013/014 need exactly 6 custom events (the 7th replaces the oldest) | Setup deletes every custom event through the API first; tagged `@exclusive`, suite runs with 1 worker. |
