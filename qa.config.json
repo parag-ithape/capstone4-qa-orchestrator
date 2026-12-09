@@ -1,20 +1,20 @@
 {
   "phases": {
     "requirements": {
-      "maxTokens": 1000000,
-      "maxMinutes": 25
+      "maxTokens": 3000000,
+      "maxMinutes": 45
     },
     "testcases": {
-      "maxTokens": 500000,
-      "maxMinutes": 15
+      "maxTokens": 2000000,
+      "maxMinutes": 30
     },
     "automation": {
-      "maxTokens": 1800000,
-      "maxMinutes": 25
+      "maxTokens": 5000000,
+      "maxMinutes": 60
     },
     "healing": {
-      "maxTokens": 700000,
-      "maxMinutes": 15
+      "maxTokens": 3000000,
+      "maxMinutes": 45
     }
   },
   "cacheReadWeight": 0.1,

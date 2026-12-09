@@ -18,10 +18,13 @@ const { booking, manageBookings } = data;
 let createdIds: number[] = [];
 let clearBookingsAfter = false;
 
+// Cleanup only: a dropped connection here (seen on CI as ECONNRESET) must not fail a test whose checks passed.
 test.afterEach(async ({ authApi }) => {
   if (clearBookingsAfter) await authApi.delete(endpoints.bookings.clearAll);
   clearBookingsAfter = false;
-  for (const id of createdIds) await authApi.delete(endpoints.events.byId(id));
+  for (const id of createdIds) {
+    await authApi.delete(endpoints.events.byId(id)).catch((e: Error) => console.warn(`cleanup: DELETE event ${id} failed: ${e.message.split('\n')[0]}`));
+  }
   createdIds = [];
 });
 

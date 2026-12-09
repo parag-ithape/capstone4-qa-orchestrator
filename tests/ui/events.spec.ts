@@ -13,8 +13,11 @@ import { BookingsPage } from '../../pages/BookingsPage';
 // Events created by a test are deleted through the API afterwards (SCRUM-7 REQ-EVENTHUB-12).
 let createdIds: number[] = [];
 
+// Cleanup only: a dropped connection here (seen on CI as ECONNRESET) must not fail a test whose checks passed.
 test.afterEach(async ({ authApi }) => {
-  for (const id of createdIds) await authApi.delete(endpoints.events.byId(id));
+  for (const id of createdIds) {
+    await authApi.delete(endpoints.events.byId(id)).catch((e: Error) => console.warn(`cleanup: DELETE event ${id} failed: ${e.message.split('\n')[0]}`));
+  }
   createdIds = [];
 });
 
